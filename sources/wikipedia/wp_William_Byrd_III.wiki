@@ -1,0 +1,99 @@
+{{Short description|American planter, politician and military officer (1728–1777)}}
+{{Infobox person
+| honorific_prefix   = [[Colonel]]
+| name               = William Byrd III
+| image              = WILLIAM BYRD III (1728-1777).jpg
+| caption            = Portrait, {{circa|1747–1750}}
+| birth_date         = {{Birth date|1728|09|06}}
+| birth_place        = [[Charles City, Virginia]]
+| death_date         = January 1/2, 1777 (aged 48)
+| death_place        = Charles City, Virginia
+| resting_place      = [[Westover Church]]
+| education          = [[Middle Temple]]
+| occupation         = {{Flatlist|
+* Planter
+* politician
+* military officer
+}}
+| spouse             = {{marriage|Elizabeth Hill Carter|1748|1760|reason=died}}<br/>[[Mary Willing]]
+| children           = 15
+| parents            = [[William Byrd II]] <br /> [[Maria Taylor Byrd]]
+| module          = {{Infobox military person
+| embed      = yes
+| allegiance = [[Colony of Virginia|Virginia]]
+| branch     = [[Provincial troops in the French and Indian Wars#Virginia|Virginia Provincial Forces]]
+| units      = [[Virginia Regiment|Second Virginia Regiment]]
+| rank       = [[Colonel]]
+| battles    = [[French and Indian War]]
+}}
+}}
+
+[[Colonel]] '''William Byrd III''' (September 6, 1728 – January 1/2, 1777) was an American planter, politician and military officer who was a member of the [[House of Burgesses]].<ref name=EV>{{cite web|last1=Evans|first1=Emory G.|title=William Byrd (1728–1777)|url=http://www.encyclopediavirginia.org/Byrd_William_1728-1777|publisher=Encyclopedia Virginia|accessdate=15 July 2015}}</ref>
+
+==Life==
+
+He was son of [[William Byrd II]] and [[Maria Taylor Byrd]], and the grandson of [[William Byrd I]]. Byrd inherited his family's estate of approximately 179,000 acres of land in Virginia and continued their tradition of serving as a member of the [[Virginia House of Burgesses]]. He chose to fight in the [[French and Indian War]] rather than spend much time in Richmond. In 1756 he was colonel of the Second [[Virginia Regiment]].<ref name=":0">{{Cite web |title=Off to the Races |first=John|last=Eisenberg|url=https://www.smithsonianmag.com/history/off-to-the-races-2266179/ |access-date=2024-08-29 |website=Smithsonian Magazine |language=en}}</ref>
+
+At age 18, Byrd was sent to London to study law.<ref name=":0" /> There, he began to build a reputation as a notorious gambler.<ref name="richmond.com">{{Cite web|title=A gambler's tale: The son of Richmond's founder had quite a life - and death|url=https://richmond.com/news/state-and-regional/a-gamblers-tale-the-son-of-richmonds-founder-had-quite-a-life---and/article_e02dd4b8-2cc7-5f8b-9a18-e6a1b2d614c6.html|access-date=2021-06-10|website=Richmond Times-Dispatch|date=13 February 2021 |language=en}}</ref>  In 1752, he imported a chestnut horse from England, Tryall. That year, he initiated what was said to have been the first major horse race in the New World, involving fellow Virginia planters [[John Tayloe II]], Francis Thornton, and [[Samuel Ogle]] & [[Benjamin Tasker Jr.]] of [[Maryland]]. Byrd offered 500 Spanish [[pistole]]s for any horse in the land to race Tryall, with the winner taking the lot.<ref>{{Cite journal |last=S. |first=W. G. |date=1895 |title=Racing in Colonial Virginia |url=https://www.jstor.org/stable/4241820 |journal=The Virginia Magazine of History and Biography |volume=2 |issue=3 |pages=293–305 |jstor=4241820 |issn=0042-6636}}</ref> Tryall lost to Tasker's mare [[Selima (horse)|Selima]], who would go on to become one of the foundation mares of American thoroughbreds.<ref name=":0" />
+
+By 1755, Byrd was in a dire financial situation.<ref name=":1">{{Cite web |title=William Byrd III |archive-url=https://web.archive.org/web/20240829185844/https://www.slaveryandremembrance.org/almanack/people/bios/biowbyrd.cfm |url=https://www.slaveryandremembrance.org/almanack/people/bios/biowbyrd.cfm/https://www.slaveryandremembrance.org/almanack/people/bios/biowbyrd.cfm |archive-date=2024-08-29 |website=www.slaveryandremembrance.org |url-status=dead |language=en}}</ref> After he squandered the Byrd fortune on building a magnificent mansion at [[Westover Plantation]], gambling, and bad investments, Byrd parceled up much of the land he had inherited from his father and sold it off to raise money to pay his debts.  He also sold the enslaved African laborers who had worked on his estate plantation.{{Citation needed|date=August 2024}} Despite his debts, Byrd continued horseracing. In 1766, his horse Valiant Tryall, would lose to Tayloe's horse Hero.<ref>{{Cite news |date=1766-10-24 |title=something about byrd's horse? |url=https://www.newspapers.com/article/the-virginia-gazette-something-about-byr/36002421/ |access-date=2024-08-29 |work=The Virginia Gazette |pages=2}}</ref>
+
+Although his sale of property in assets of land, and enslaved, generated a huge sum, it still was not enough to pay off his creditors.  Later, Byrd resorted to a lottery, the prizes of which would come from his estate, Belvidere, at the falls of the [[James River]]. However the lottery failed to generate sufficient revenue.<ref>{{cite book|last=Dabney|first=Virginius|url=https://books.google.com/books?id=Auw-cdKZmnoC&pg=PA19|title=Richmond: The Story of a City: Revised and Expanded Edition|page=19|year=1990|location=[[Charlottesville, Virginia]]|publisher=University Press of Virginia|isbn=0813912741|oclc=20263021}} At [[Google Books]].</ref> Byrd was unable to retire his debts. Despondent and nearly broke, Byrd killed himself on January 1 or 2, 1777.  He was buried in the cemetery at the old [[Westover Church]].<ref name=":1" />
+
+== Marriage and family==
+[[File:Coat of Arms of William Byrd.svg|thumb|upright|Byrd's coat of arms]]
+In 1748, Byrd married {{Interlanguage link|Elizabeth Hill Carter Byrd|lt=Elizabeth Hill Carter|qid=Q87813482}}, daughter of [[Robert Carter I]], who had recently died. An excellent political match, as her father had been the colony's richest man, gaining his wealth as a prominent plantation owner, and enslaver. He served in the House of Burgesses and then the colony's Governor's Council (eventually becoming its president by seniority). Together they had five children, 4 sons and 1 daughter.
+
+* John Carter Byrd Sr.
+* {{Interlanguage link|Thomas Taylor Byrd|qid=Q87812333}}
+* {{Interlanguage link|Elizabeth Hill Byrd Skipwith|qid=Q76337678}}
+* {{Interlanguage link|Francis Otway Byrd|qid=Q107131954}}
+
+In 1756, Byrd left his wife,<ref name=":0" /> sent his younger children to England and volunteered for military service.<ref name=":1" />
+
+Elizabeth Carter died on July 25, 1760 when she was 28 years old in a probable suicide.<ref name="richmond.com"/>
+
+[[File:MARY WILLING BYRD (MRS. WILLIAM BYRD III, 1740-1814).jpg|thumb|right|Portrait of [[Mary Willing]] by [[Matthew Pratt]], {{circa|1773}}]]
+Byrd remarried, and fathered ten more children with his second wife, [[Mary Willing]], daughter of [[Charles Willing]] of [[Philadelphia]].
+
+The 10 children of his second marriage (to [[Mary Willing]]) were:
+
+* Maria Horsmanden Byrd
+* {{Interlanguage link|Evelyn Taylor Byrd|qid=Q87813924}}
+* Charles Willing Byrd (died as child)
+* Abby Byrd
+* Anne Willing Byrd
+* William Boyd Byrd
+* [[Charles Willing Byrd]]
+* Dorothy Byrd (died as child)
+* Jane Byrd
+* Richard Willing Byrd
+
+==References==
+{{Reflist}}
+
+==External links==
+*[http://www.history.org/almanack/people/bios/biowbyrd.cfm William Byrd III] at History.org
+*{{find a Grave|40885971}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Byrd, William III}}
+[[Category:1728 births]]
+[[Category:1777 deaths]]
+[[Category:18th-century American politicians]]
+[[Category:18th-century suicides]]
+[[Category:18th-century owners of plantations in the Thirteen Colonies]]
+[[Category:American politicians who died by suicide]]
+[[Category:American racehorse owners and breeders]]
+[[Category:Slave owners from the Thirteen Colonies]]
+[[Category:Slave owners from Virginia]]
+[[Category:British America army officers]]
+[[Category:Byrd family (Virginia)|William Byrd III]]
+[[Category:18th-century House of Burgesses members]]
+[[Category:18th-century people from Maryland]]
+[[Category:People of Virginia in the French and Indian War]]
+[[Category:Suicides in Virginia]]
+[[Category:Suicides by firearm in Virginia]]
+[[Category:American gamblers]]
+[[Category:Owners of plantations in colonial Virginia]]

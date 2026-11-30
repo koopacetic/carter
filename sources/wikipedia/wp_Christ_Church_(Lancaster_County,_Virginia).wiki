@@ -1,0 +1,80 @@
+{{short description|Historic church in Virginia, United States}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=August 2023}}
+{{Infobox NRHP
+ | name = Christ Church
+ | nrhp_type = nhl
+ | designated_other1 = Virginia Landmarks Register
+ | designated_other1_date = September 9, 1969<ref name=register>{{cite web|title=Virginia Landmarks Register|url=http://www.dhr.virginia.gov/registers/register_counties_cities.htm|publisher=Virginia Department of Historic Resources|accessdate=5 June 2013|archive-url=https://web.archive.org/web/20130921053819/http://www.dhr.virginia.gov/registers/register_counties_cities.htm|archive-date=21 September 2013|url-status=dead}}</ref>
+ | designated_other1_number = 051-0004
+ | designated_other1_num_position = bottom
+ | image = Christ church lancaster front.jpg
+ | caption = Photograph taken during the early stages of the restoration of Christ Church
+ | location = 420 Christ Church Road,<br/>[[Weems, Virginia]]
+ | coordinates = {{coord|37|40|36.5|N|76|25|7|W|display=inline,title}}
+ | pushpin_map = Virginia#USA
+ | area = {{convert|13|acre|ha}}
+ | built = {{start date|1735}}
+ | architect =
+ | architecture = Georgian
+ | designated_nrhp_type= May 30, 1961<ref name="nhlsum">{{cite web|url=http://tps.cr.nps.gov/nhl/detail.cfm?ResourceId=640&ResourceType=Building|title=Christ Church (Lancaster County)|accessdate=2008-06-23|work=National Historic Landmark summary listing|publisher=National Park Service|archive-url=https://web.archive.org/web/20071226214926/http://tps.cr.nps.gov/nhl/detail.cfm?ResourceId=640&ResourceType=Building|archive-date=2007-12-26|url-status=dead}}</ref>
+ | added = October 15, 1966
+ | ref_num = 66000841<ref name="nris">{{NRISref|2007a}}</ref>
+}}
+
+'''Christ Church''' is a historic [[Episcopal Church in the United States of America|Episcopal]] [[church (building)|church]] in [[Lancaster County, Virginia|Lancaster County]], [[Virginia]], north of [[Irvington, Virginia|Irvington]].  Built in 1732–35, it is notable for its unique [[Georgian architecture|Georgian]] design, and is one of the best-preserved colonial churches in the southern United States.  The church is the only colonial Virginia church that still has its original high-backed [[pew]]s and one of two that has maintained its original three-tiered [[pulpit]].
+
+==History==
+The first church erected at the site was a wooden building, the construction of which was funded by powerful landowner John Carter in 1670.  Carter died before the construction was completed, but was buried on the church grounds alongside four of his five wives.
+John Carter's son [[Robert “King” Carter|Robert]], a wealthy [[vestry]]man and planter, decided that the parish deserved a more substantial place of worship and, in 1730, funded and supervised the construction of a brick building on the approximate foundations of the old wooden church.  Christ Church was connected to Robert Carter's [[Corotoman]] mansion by way of a cedar-lined road, in order to emphasize the importance of the benefactor and his family.
+
+The church thrived until the [[Disestablishment#Disestablishment|disestablishment]] of the Anglican church in Virginia in 1786.  This event, coupled with the Glebe Act of 1802, which authorized the state to seize church property, crippled the Anglican (now Episcopal) church in the state, and Christ Church lost both money and parishioners.  Operating only intermittently in the 19th century, the church fell into disrepair; the Carter family tombs in the yard were subject to weathering and neglect, and vandals stole bricks from the exterior.  Still, the church fared better than many other colonial churches, and in 1927 the [[Association for the Preservation of Virginia Antiquities]] began work on restoration of the site.
+
+==Architecture==
+The unknown original architect endowed the structure with many of the hallmarks of the [[Georgian architecture|Georgian]] style, including a formal, symmetrical layout, [[pediment]]ed facades, and [[classical architecture|classical]] detail.
+
+Among the more noted features of the church's interior are its high-backed [[box pews]], which held entire families at service. Its unique wineglass pulpit is located in the building's center and the three levels of lecterns were intended to show the relative importance of the readings delivered there. The bottom tier was for community announcements, the middle for the gospel, and the top tier was reserved for the delivery of the sermon.
+
+==Current use==
+Today, Christ Church is owned and operated as a museum by the non-profit Foundation for Historic Christ Church, which has almost completely restored its 18th-century appearance. The church was designated a [[National Historic Landmark]] in 1961. Religious services are still held at 8:00 a.m on Sundays in the summer months in cooperation with nearby [[Grace Church (Kilmarnock, Virginia)|Grace Church]].<ref>{{Cite web|url=http://www.graceepiscopalkilmarnock.com/history|title = History}}</ref>
+
+==Gallery==
+<gallery>
+Christ church lancaster pulpit photo.jpg|Pulpit of Christ Church
+Christ Church - Lancaster.jpg|Christ Church with graveyard and restored brick wall in foreground
+Christ church lancaster walkway.jpg|Cedar-lined road to Robert Carter's Corotoman plantation
+Christ church lancaster doorway.jpg|Main entrance, showing decorative brickwork
+Christ church lancaster soundboard.jpg|Intricate woodwork on the sounding board above the pulpit
+</gallery>
+
+==See also==
+*[[List of National Historic Landmarks in Virginia]]
+*[[National Register of Historic Places listings in Lancaster County, Virginia]]
+
+==References==
+{{reflist}}
+
+== External links ==
+{{commons category|Christ Church (Lancaster)}}
+* [https://www.christchurch1735.org/ Church website run by Historic Christ Church Foundation]
+* [https://web.archive.org/web/20051018064858/http://www.virginia.org/site/description.asp?AttrID=17092&MGrp=1&MCat=2 Church at Virginia.org]
+* [http://digitallibrary.hsp.org/index.php/Detail/Object/Show/object_id/1429 "Christ Church, Lancaster Co., Virginia"] at the Historical Society of Pennsylvania
+*[https://www.loc.gov/pictures/item/va0686/ Christ Church, State Route 3, Kilmarnock, Lancaster County, VA]: 16 photos, 28 measured drawings, and 3 data pages at [[Historic American Buildings Survey]]
+
+{{NHLs in VA}}
+{{National Register of Historic Places in Virginia}}
+
+[[Category:Brick churches in Virginia]]
+[[Category:Historic American Buildings Survey in Virginia]]
+[[Category:National Historic Landmarks in Virginia]]
+[[Category:Georgian architecture in Virginia]]
+[[Category:Churches on the National Register of Historic Places in Virginia]]
+[[Category:Episcopal church buildings in Virginia]]
+[[Category:Museums in Lancaster County, Virginia]]
+[[Category:Churches completed in 1712]]
+[[Category:History museums in Virginia]]
+[[Category:Religious museums in Virginia]]
+[[Category:Churches in Lancaster County, Virginia]]
+[[Category:18th-century Episcopal church buildings]]
+[[Category:National Register of Historic Places in Lancaster County, Virginia]]
+[[Category:Northern Neck]]

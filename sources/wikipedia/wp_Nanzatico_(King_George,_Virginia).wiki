@@ -1,0 +1,41 @@
+{{short description|Historic house in Virginia, United States}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=February 2025}}
+{{Infobox NRHP
+| name                     = Nanzatico
+| nrhp_type                = 
+| designated_other1        = Virginia Landmarks Register
+| designated_other1_date   = May 13, 1969<ref name=register>{{cite web|title=Virginia Landmarks Register|url=http://www.dhr.virginia.gov/registers/register_counties_cities.htm|publisher=Virginia Department of Historic Resources|accessdate=5 June 2013}}</ref>
+| designated_other1_number = 048-0015
+| designated_other1_num_position = bottom
+| image                    = NANZATICO KING GEORGE COUNTY, VA.jpg
+| caption                  = 
+| location                 = S of jct. of SR 650 and 625, [[King George, Virginia|King George Court House, Virginia]]
+| coordinates              = {{coord|38|10|11|N|77|07|34|W|display=inline,title}}
+| pushpin_map              = Virginia#USA
+| built                    = c. {{Start date|1770}}
+| architecture             = Colonial
+| added                    = November 12, 1969
+| area                     = {{convert|340|acre}}
+| ref_num                  = 69000250<ref name="nris">{{NRISref|version=2010a}}</ref>
+}}
+
+'''Nanzatico''' is a historic [[Plantation house in the Southern United States|plantation house]] located at [[King George, Virginia|King George Court House]], [[King George County, Virginia]]. It was built about 1770, and is a frame, two-story structure, seven-bays wide, with a hipped roof, and two interior end chimneys. The front facade features an engaged [[portico]] consisting of heroic pilasters, entablature, and bulls-eye pediment.  Also on the property are the contributing square frame smokehouse, a frame summer kitchen, and a frame schoolhouse or office. Next to [[Mount Vernon]], Nanzatico is probably the most formal frame [[Colonial architecture|colonial]] mansion in Virginia.<ref name="vaNRHPnom">{{cite web |url=http://www.dhr.virginia.gov/registers/Counties/KingGeorge/048-0015_Nanzatico_1969_Final_Nomination.pdf|title=National Register of Historic Places Inventory/Nomination: Nanzatico|author=Virginia Historic Landmarks Commission staff| date=n.d.|publisher=Virginia Department of Historic Resources}} and [http://www.dhr.virginia.gov/registers/Counties/KingGeorge/Nanzatico_photo.htm ''Accompanying photo'']</ref>
+
+It was listed on the [[National Register of Historic Places]] in 1969.<ref name=nris/>
+
+==References==
+{{reflist}}
+
+{{National Register of Historic Places in Virginia}}
+
+[[Category:Plantation houses in Virginia]]
+[[Category:Houses on the National Register of Historic Places in Virginia]]
+[[Category:Colonial architecture in Virginia]]
+[[Category:Houses completed in 1770]]
+[[Category:Houses in King George County, Virginia]]
+[[Category:National Register of Historic Places in King George County, Virginia]]
+[[Category:Northern Neck]]
+[[Category:1770 establishments in the Colony of Virginia]]
+
+{{KingGeorgeCountyVA-NRHP-stub}}

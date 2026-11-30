@@ -1,0 +1,42 @@
+from_id,from_name,relationship,to_id,to_name,date,confidence
+john1,John Carter (the immigrant),parent_of,rkc,"Robert ""King"" Carter",,documented
+sarah_ludlow,Sarah Ludlow Carter,parent_of,rkc,"Robert ""King"" Carter",,documented
+john1,John Carter (the immigrant),spouse_of,sarah_ludlow,Sarah Ludlow Carter,,documented
+rkc,"Robert ""King"" Carter",spouse_of,judith_armistead,Judith Armistead Carter,1688,documented
+rkc,"Robert ""King"" Carter",spouse_of,betty_landon,Elizabeth Landon Willis Carter,c. 1701,documented
+rkc,"Robert ""King"" Carter",parent_of,john_sec,"John Carter (""Secretary"")",,documented
+judith_armistead,Judith Armistead Carter,parent_of,john_sec,"John Carter (""Secretary"")",,documented
+rkc,"Robert ""King"" Carter",parent_of,charles_cleve,Charles Carter of Cleve,,documented
+betty_landon,Elizabeth Landon Willis Carter,parent_of,charles_cleve,Charles Carter of Cleve,,documented
+rkc,"Robert ""King"" Carter",parent_of,landon,Landon Carter of Sabine Hall,,documented
+john_sec,"John Carter (""Secretary"")",spouse_of,elizabeth_hill,Elizabeth Hill Carter (later Cocke),1723-10-03,documented
+charles_cleve,Charles Carter of Cleve,spouse_of,mary_walker_sr,Mary Walker Carter,1728,documented
+john_sec,"John Carter (""Secretary"")",parent_of,charles_shirley,Charles (Hill) Carter of Corotoman and Shirley,,documented
+elizabeth_hill,Elizabeth Hill Carter (later Cocke),parent_of,charles_shirley,Charles (Hill) Carter of Corotoman and Shirley,,documented
+john_sec,"John Carter (""Secretary"")",parent_of,eliz_hill_carter_byrd,Elizabeth Hill Carter Byrd,,conflicting
+charles_cleve,Charles Carter of Cleve,parent_of,mary_walker_carter,Mary Walker Carter,,documented
+mary_walker_sr,Mary Walker Carter,parent_of,mary_walker_carter,Mary Walker Carter,,documented
+charles_shirley,Charles (Hill) Carter of Corotoman and Shirley,spouse_of,mary_walker_carter,Mary Walker Carter,mid-1750s,documented
+byrd3,William Byrd III,spouse_of,eliz_hill_carter_byrd,Elizabeth Hill Carter Byrd,1748,documented
+charles_shirley,Charles (Hill) Carter of Corotoman and Shirley,parent_of,george,George Carter of Corotoman,,documented
+mary_walker_carter,Mary Walker Carter,parent_of,george,George Carter of Corotoman,,documented
+charles_shirley,Charles (Hill) Carter of Corotoman and Shirley,parent_of,edward_cloverland,Edward Carter of Cloverland,,documented
+mary_walker_carter,Mary Walker Carter,parent_of,edward_cloverland,Edward Carter of Cloverland,,documented
+charles_shirley,Charles (Hill) Carter of Corotoman and Shirley,parent_of,anne_hill_carter_lee,Ann Hill Carter Lee,,documented
+byrd3,William Byrd III,parent_of,eliz_hill_byrd_farley,Elizabeth Hill Byrd Farley,,reported
+eliz_hill_carter_byrd,Elizabeth Hill Carter Byrd,parent_of,eliz_hill_byrd_farley,Elizabeth Hill Byrd Farley,,reported
+jp_farley,James Parke Farley,spouse_of,eliz_hill_byrd_farley,Elizabeth Hill Byrd Farley,,reported
+george,George Carter of Corotoman,spouse_of,lelia,Lelia Skipwith Carter Tucker,c. 1784,documented
+george,George Carter of Corotoman,parent_of,dr_charles,Dr. Charles Carter of Corotoman,,documented
+lelia,Lelia Skipwith Carter Tucker,parent_of,dr_charles,Dr. Charles Carter of Corotoman,,documented
+george,George Carter of Corotoman,parent_of,polly,"Mary Walker ""Polly"" Carter Cabell",,documented
+lelia,Lelia Skipwith Carter Tucker,parent_of,polly,"Mary Walker ""Polly"" Carter Cabell",,documented
+polly,"Mary Walker ""Polly"" Carter Cabell",spouse_of,jc_cabell,Joseph Carrington Cabell,1807,documented
+jp_farley,James Parke Farley,parent_of,rebecca_corbin,Rebecca Parke Farley Corbin,,reported
+eliz_hill_byrd_farley,Elizabeth Hill Byrd Farley,parent_of,rebecca_corbin,Rebecca Parke Farley Corbin,,reported
+richard_corbin,Richard Corbin of Laneville,spouse_of,rebecca_corbin,Rebecca Parke Farley Corbin,1794,documented
+rebecca_corbin,Rebecca Parke Farley Corbin,parent_of,mother,Elizabeth Farley [Corbin?] Carter,,hypothesis
+richard_corbin,Richard Corbin of Laneville,parent_of,mother,Elizabeth Farley [Corbin?] Carter,,hypothesis
+dr_charles,Dr. Charles Carter of Corotoman,spouse_of,mother,Elizabeth Farley [Corbin?] Carter,,reported
+dr_charles,Dr. Charles Carter of Corotoman,parent_of,rebecca,"Rebecca Parke Farley Carter (""Parke"")",,reported
+mother,Elizabeth Farley [Corbin?] Carter,parent_of,rebecca,"Rebecca Parke Farley Carter (""Parke"")",,reported

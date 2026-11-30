@@ -1,0 +1,139 @@
+{{Short description|American planter, merchant, and colonial administrator (1664–1732)}}
+{{Use British English|date=October 2010}}
+{{Use dmy dates|date=December 2020}}
+{{Infobox officeholder
+| name         = Robert Carter I
+| image        = Robert King Carter (NPG).jpg
+| caption      = Portrait, {{circa|1720}}
+| order        = 
+| office       = [[List of colonial governors of Virginia|Governor of Virginia]]
+| term_start   = 1726
+| term_end     = 1727
+| lieutenant   = 
+| predecessor  = [[Hugh Drysdale]]
+| successor    = [[Sir William Gooch, 1st Baronet|Sir William Gooch]]
+| order2       = 25th
+| office2      = Speaker of the Virginia House of Burgesses
+| term_start2  = 1696
+| term_end2    = 1697
+| predecessor2 = [[Philip Ludwell]]
+| successor2   = [[William Randolph]]
+| term_start3  = 1699
+| term_end3    = 1699
+| predecessor3 = William Randolph
+| successor3   = [[Peter Beverley]]
+| birth_date   = {{circa|1664}}
+| birth_place  = [[Corotoman|Corotoman Plantation]], [[Lancaster County, Virginia|Lancaster County]], [[Colony of Virginia|Virginia]], [[British America|English America]]
+| death_date   = {{death date|df=yes|1732|8|4}} (aged 67–68)
+| death_place  = Lancaster County, Virginia, British America
+| spouse       = Judith Armistead<br/>Elizabeth "Betty" Landon Willis
+| children     = 15, including [[Landon Carter]], [[Charles Carter (of Cleve)]]
+| profession   = 
+| nickname     = King Carter
+}}
+
+'''Robert Carter I''' ({{circa|1664}} – 4 August 1732) was an American planter, merchant, and colonial administrator who served as the acting [[List of colonial governors of Virginia|governor of Virginia]] from 1726 to 1727. An agent for the [[Northern Neck Proprietary]], Carter emerged as the wealthiest settler in the British [[colony of Virginia]] and received the [[sobriquet]] "King Carter" from his contemporaries connoting his autocratic approach and political influence. He also served as [[List of speakers of the Virginia House of Burgesses|speaker]] of the [[House of Burgesses]] and president of the [[Virginia Governor's Council]].<ref name="DVB">{{cite book |last1=Berkeley |first1=Edmund |entry=Robert Carter (ca. 1664-August 1732) |date=2006 |title=Dictionary of Virginia Biography |volume=3 |page=84}} also available at https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/</ref>
+
+Born around 1664 at [[Corotoman]] in [[Lancaster County, Virginia|Lancaster County]], Carter received a classical education and studied the [[Tobacco in the American colonies|tobacco trade]] in London.<ref name=":0">{{Cite journal |last=Mesrobian |first=Jamie Elizabeth |date=2009-01-01 |title=An Analysis of Primary Resources Used as Tools for Discovery and Research at Archaeological Sites: Nomini Hall Case Study |url=https://digitalcommons.longwood.edu/etd/42 |journal=Theses, Dissertations & Honors Papers |pages=4–5}}</ref> After returning to Virginia, he was elected a [[List of members of the Virginia House of Burgesses|burgess]] in 1691 and represented the electoral constituency of Lancaster County consecutively during the 1695 to 1699 assemblies. He served as Speaker from 1696 to 1697 and in 1699 and Treasurer of Virginia from 1699 to 1705. Appointed to the Governor's Council by [[Francis Nicholson]] in 1699, Carter opposed Nicholson's policies in 1704 and influenced the governor's removal in 1705.
+
+Carter was appointed agent of the Northern Neck Proprietary in 1702 though lost the lease to his political opponent, [[Edmund Jenings (governor)|Edmund Jenings]], in 1711.<ref>{{Cite web |last=Knight |first=Thomas Daniel |date=2021 |title=Edmund Jenings (1659–1727) |url=https://encyclopediavirginia.org/entries/jenings-edmund-1659-1727/ |access-date=2023-07-24 |website=Encyclopedia Virginia |language=en-US}}</ref> He regained the proprietary in 1722 and was involved in the dismissal of [[Alexander Spotswood]]. In 1726, he was designated President of the Governor's Council and appointed Acting Governor when [[Hugh Drysdale|his predecessor]] died in office.<ref>Brock, Robert Alonzo (1888). ''Virginia and Virginians'', Vol. I, p. 40. Richmond and Toledo: H.H. Hardesty.</ref> Afflicted with [[gout]] in later life, Carter died on August 4, 1732, at Corotoman.
+
+== Early life and education ==
+Robert Carter I was born around 1664 at [[Corotoman]] in [[Lancaster County, Virginia|Lancaster County]], [[Colony of Virginia|Virginia]].<ref name="DVB"/> Carter's father was [[John Carter Sr.]], a merchant, councillor, and burgess who emigrated from London to Virginia in 1635 and settled in [[Upper Norfolk County, Virginia|Upper Norfolk County]] by 1640.<ref name=":1">{{Cite book |last=Brown |first=Katharine |title=Robert "King" Carter: Builder of Christ Church |publisher=Foundation for Historic Christ Church, Inc. |year=1986 |pages=1–4}}</ref> His mother was Sarah Ludlow Carter, John Carter's fourth wife, who died in 1668.<ref>{{Cite web |last=Bradley |first=Richard C. |date=2018-09-13 |title=327 Years Ago in 1691... |url=http://www.jamestowne.org/1/post/2018/09/327-years-ago-in-1691.html |access-date=2023-07-24 |website=Jamestowne Society |language=en}}</ref> His father died the following year, bequeathing most of his landholdings to Carter's elder half-brother, [[John Carter Jr. (burgess)|John Carter Jr.]], under [[primogeniture]].<ref name=":2">{{Cite web |last=Berkeley |first=Edmund |title=The Diary, Correspondence, and Papers of Robert 'King' Carter of Virginia, 1701-1732 |url=https://christchurch1735.org/robert-king-carter-papers/index.html#Short%20Life |access-date=2023-07-24 |website=christchurch1735.org |publication-date=2015-11-10}}</ref> Carter inherited {{cvt|1000|acre|spell=in}} in Lancaster County, one-third of his personal estate, and several of his father's [[theology]] books.<ref name=":0"/>
+
+Carter's father arranged provisions for a formal education and noted his second son should study [[Latin]] with guidance from a private tutor.<ref name=":1"/> John Carter Jr. adhered to his father's instructions and sent his younger half-brother to London about 1673. Placed under the direction of Arthur Bailey, a tobacco merchant and John Carter Sr.'s agent, he received a religious and classical education, gained awareness of the [[tobacco trade]] from Bailey, and observed architectural advancements in London engendered by the [[Great Fire of London|Great Fire]] in 1666.<ref name=":0"/>
+
+After living in London for six years, Carter returned to Virginia between 1678 and 1679 and resided at Corotoman with John Carter Jr. and his wife, Elizabeth Travers Carter.<ref name=":2"/><ref name=":0"/> When his elder half-brother died in 1690, he inherited his landholdings, managed his niece's properties, and obtained a portion from a younger half-brother. On June 10, 1690, he became [[justice of the peace]] for Lancaster County, and on November 8, 1690, he was elected as a [[vestryman]] for Christ Church Parish.<ref name="DVB"/> He engaged as [[churchwarden]] about 1691, a capacity he would occupy until his death.<ref name=":2"/> In 1688, he married Judith Armistead of [[Hesse (Blakes, Virginia)|Hesse]], the daughter of [[Planter class|planter]] and councillor [[John Armistead]] (1635–1698), then in [[Gloucester County, Virginia|Gloucester County]] and currently in [[Mathews County, Virginia|Mathews County]], and wife Judith Hone (?-1700).<ref name="FHCC">{{cite web |author=Foundation for Historic Christ Church |title=History: Robert "King" Carter of Corotoman (1663-1732) |url=http://www.christchurch1735.org/history/robert_carter.html |url-status=dead |archive-url=https://web.archive.org/web/20031017121816/http://www.christchurch1735.org/history/robert_carter.html |archive-date=2003-10-17 |access-date=22 December 2010 |work=Historic Christ Church |location=Lancaster County, Virginia}}</ref><ref>{{Cite book |last=Garber |first=Virginia Armistead |url=http://archive.org/details/armisteadfamily100garb |title=The Armistead Family, 1635-1910 |publisher=Whittet & Shepperson |others=New York Public Library |year=1910 |location=Richmond}}</ref> They had five children, three of whom survived infancy, including [[John Carter (Virginia colonial secretary)|John]]. Following her death in 1699, Carter married the widow Elizabeth "Betty" Landon Willis, the daughter of Thomas Landon, in 1701.<ref>{{Cite web |title=Robert "King" Carter (1663-1732) - HouseHistree |url=https://househistree.com/people/robert-carter-i-1663-1732 |access-date=2023-07-26 |website=househistree.com}}</ref> They had five daughters and five sons, seven of whom reached adulthood.<ref>Jett p. 63</ref>[[File:Nomini Hall Westmoreland County Virginia.jpg|thumb|left|200px|''Nomini Hall'' – Carter family plantation in [[Westmoreland County, Virginia|Westmoreland County]], built in 1730 by Robert Carter II on land purchased by Robert Carter I and main residence for Robert Carter III]]
+
+== Career ==
+At age 28, shortly after his elder half-brother, John Carter Jr., died, Robert Carter entered the [[General Assembly of Virginia]] as a Burgess representing Lancaster County. He would serve part-time in 1690–1691, and then for five consecutive years (1695 through 1699) before being promoted (by the British Privy Council on the recommendation of Governor Francis Nicholson) to the [[Governor's Council]] (also the higher chamber of the Virginia General Assembly). While in the House of Burgesses, Carter served on two important committees (for Elections and Privileges and for Examination of Propositions and Grievances). In the session which began in September 1696, Carter defeated four other burgesses for the position of Speaker, and also served as Speaker for the October 1687 session, but was not re-elected in a five-candidate field in September 1698. However, the House of Burgesses appointed him as the colony's treasurer, thus giving him responsibility of monies raised by assembly-levied taxes in the colony, and assembly-mandated spending. Meanwhile, Carter also became a vestryman of Lancaster County's Christ Church Parish in 1690, and the following year became one of the justices of the peace for Lancaster County (the justices jointly in that era also administering the county, with social services provided by the vestry). He would also command the militias of Lancaster and adjacent Northumberland Counties, and secured appointment as the naval officer of the Rappahannock River region (which secured customs duties).<ref name="DVB"/>
+
+Ultimately, Carter would become as influential a member of the Governor's Council as he had been in the colony's legislature. He was among the majority of Councillors who opposed Nicholson in 1704, which led indirectly to that governor's dismissal. A decade later, in the controversy between resident Lieutenant Governor Alexander Spotswood and the great planters, Carter sided with his fellow planters opposing Spotswood. After the death of Governor Hugh Drysdale in 1726, as the council's President (by seniority after the death of Edmund Jenings and despite his own poor health), Carter served as acting [[Governor of Virginia]] until Lieutenant Governor William Gooch took office on 11 September 1727. Carter continued to attend Council meetings until the General Assembly adjourned on 1 July 1732, five weeks until his death.<ref name="DVB"/>
+Meanwhile, much of Carter's land acquisition was as the Virginia resident land agent of [[Thomas Fairfax, 5th Lord Fairfax of Cameron]]—known simply as Lord Fairfax. Carter served two terms totaling nearly 20 years, as agent for the [[Fairfax Proprietary]] of the [[Northern Neck]] of Virginia, essentially the land between the [[Potomac River|Potomac]] and [[Rappahannock River|Rappahannock]] rivers westward to the [[Blue Ridge Mountains]]. Beginning in his first term, 1702–1711, Carter had his surveyors find the best land, which he patented in his own names as well as in the names of his children, first in the drainage of Rappahannock River, and later the area drained by the Potomac. Carter in 1709 purchased some {{cvt|20000|acre|km2}}, including the {{convert|6000|acre|km2|adj=on}} [[Nomini Hall Plantation]], also spelled "Nomoni" or "Nominy," from the heirs of Col. [[Nicholas Spencer]].<ref>{{Cite web|url=https://encyclopediavirginia.org/1724-ea8367180fd45a5/|title=Nomony Hall – Encyclopedia Virginia}}</ref> The latter was a cousin of the [[Baron Colepeper|Lords Culpeper]], from whom the Fairfaxes had inherited their Virginia holdings.<ref>{{cite web|url=https://books.google.com/books?id=bFTkr8xU930C&pg=PA447|title=The Virginia Magazine of History and Biography|date=19 April 2018|publisher=Virginia Historical Society.}}</ref> When Carter became agent for Fairfax's interests again in 1722 (holding that position for a decade, until 1732), in addition to forwarding land rents back to Lord Fairfax, he secured for his children and grandchildren about {{cvt|110000|acre|km2}} in the Northern Neck, as well as additional land in Virginia west of the [[Blue Ridge Mountains]].{citation needed} Thus, when Carter died, he held at least {{cvt|295000|acre|km2}}.<ref name="DVB"/>
+Much of the land was divided into farms and cultivated using enslaved labor and overseers. Tobacco was the primary cash crop, but the farms also produced beans, corn and wheat, as well as cattle and hogs for domestic consumption. Other enterprises in which Carter engaged included sloops and flatboats, and he also acted as agent for slave traders.<ref name="DVB"/>
+Carter built a large house at Corotoman in 1725, then saw it burn four years later, but did not rebuild it before he died a four years later. He also suffered from gout.<ref name="DVB"/>
+
+== Death ==
+Carter died on 4 August 1732, in [[Lancaster County, Virginia]]. He was buried there at Christ Church. He left his family {{cvt|300000|acre|km2}} of land; 3,000 slaves, counted as personal property; and £10,000 in cash, as stated in the academic genealogical study, ''A Genealogy of the Known Descendants of Robert Carter of Corotoman'' (1982), written by Florence Tyler Carlton. {{page needed|date=February 2021}} Some of the papers of his family held by the [[University of Virginia Library]] are available in digital form.<ref>[http://etext.lib.virginia.edu/users/berkeley/ Diary, Correspondence, and Papers of Robert Carter] {{Webarchive|url=https://web.archive.org/web/20120511131026/http://etext.lib.virginia.edu/users/berkeley/ |date=11 May 2012 }} at the [[University of Virginia Library]]</ref>
+
+When Lord Fairfax saw Carter's obituary in the London monthly ''[[The Gentleman's Magazine]]'', he was astonished to read of the immense personal wealth acquired by his resident land agent. Rather than name another Virginian to the position, Fairfax made arrangements to have his cousin, Colonel William Fairfax, move to Virginia to act as land agent, with the paid position of customs inspector (tax collector) for the Potomac River district. Fairfax himself then visited his vast Northern Neck Proprietary from 1735 to 1737, and he moved there permanently in 1747.
+
+== Family and descendants ==
+Carter endowed each of his sons who reached marriageable age in his lifetime with significant plantations. Robert Carter II, whom his father called "Robin," would die of a sudden illness months before his father, but his Nomini Hall plantation was inherited by his son, [[Robert Carter III]] (1728–1804), who like his grandfather served on the Governor's Council. [[Charles Carter (of Cleve)|Charles Carter]] (1707–1764) would exchange the land he had inherited for other property and built Cleve Hall in [[King George County, Virginia|King George County]], which he represented for many years in the House of Burgesses. [[Landon Carter]] received Sabine Hall from his father and represented [[Richmond County, Virginia|Richmond County]] in the House of Burgesses, as well as (in 1742) inherited some of property from his elder half brother [[John Carter (Virginia colonial secretary)|John]], and served as guardian for those underage nephews [[Charles Hill Carter]], [[Edward Hill Carter]] and [[Robert Carter Nicholas, Sr.|Robert Carter Nicholas]], all of whom would later serve in the Virginia General Assembly.<ref name="DVB"/><ref>see note on talk page</ref> Another brother, George Carter, remained in England, where he practiced law but did not marry (nor take possession of his Virginia inheritance).
+Carter had five children with his first wife, Judith Armistead:<ref>{{cite book|first=Florence |last=Tyler Carlton |title=A Genealogy of the Known Descendants of Robert Carter of Corotoman |publication-place=Irvington |publisher=Foundation for Christ Church Inc. |date=1982 |lccn=83081512 |page=3}}</ref><ref name="Garber">{{cite book |last1=Garber |first1=Virginia Armistead |title=The Armistead family: 1635-1910 |url=https://archive.org/details/armisteadfamily100garb |year=1910 |publisher=Whittet & Shepperson Printers |location=Richmond, Virginia |pages=[https://archive.org/details/armisteadfamily100garb/page/30 30]–33 |chapter=John Armistead: The Second Son of William the Immigrant }}</ref> 
+* Sarah Carter (born c. 1690, died in infancy)<ref name="FHCC"/><ref name="Garber"/>
+* Elizabeth Carter (c. 1692 – 1734), married Nathaniel Burwell in 1709, then George Nicholas<ref name="FHCC"/><ref name="Garber"/>
+* Judith Carter (born c. 1694), died in infancy before her mother and her namesake sister and buried near her at Christ Church<ref name="FHCC"/><ref name="Garber"/>
+* Judith Carter (1695–1750), married [[John Page (Middle Plantation)|Mann Page]] (1691–1730) of Rosewell plantation in 1718<ref name="FHCC"/><ref name="Garber"/>
+* [[John Carter (Virginia colonial secretary)|John Carter]] (1696–1742), married Elizabeth Hill of [[Shirley Plantation]]<ref name="FHCC"/><ref name="Garber"/><ref name=EV>{{cite web|last1=Evans|first1=Emory G.|title=John Carter (1695 or 1696–1742)|url=http://www.encyclopediavirginia.org/Carter_John_1695_or_1696-1742|publisher=[[Encyclopedia Virginia]]|access-date=13 July 2015}}</ref>
+
+Carter had ten children with his second wife, Elizabeth "Betty" Landon Willis ([[Credenhill]], [[Herefordshire]], 1684–[[Williamsburg, Virginia|Williamsburg]], July 3, 1719), of whom seven reached adulthood: 
+* Anne Carter (1702–1743), married [[Benjamin Harrison IV]]<ref name="FHCC"/> (parents of [[Benjamin Harrison V]] and grandparents of President [[William Henry Harrison]])<ref name="FHCC"/>
+* [[Robert Carter II]] (1704–1732), married Priscilla Churchill, and died four months before his father<ref name="FHCC"/>
+* Sarah Carter (c. 1705 – 1705)<ref name="FHCC"/>
+* Elizabeth "Betty" Carter (c. 1705 – 1706)<ref name="FHCC"/>
+* [[Charles Carter (of Cleve)|Charles Carter]] (1707–1764), married Mary Walker, then Anne Byrd (daughter of Col. [[William Byrd II]]), then Lucy Taliaferro (who survived him)<ref name="FHCC"/>
+* Ludlow Carter (born c. 1709, died as child)<ref name="FHCC"/>
+* [[Landon Carter]] (1710–1778), married Maria Byrd, daughter of Col. [[William Byrd II]]<ref name="FHCC"/>
+* Mary Carter (1712–1736), married George Braxton (parents of [[Carter Braxton]])<ref name="FHCC"/>
+* Lucy Carter (1715–1763), married [[Henry Fitzhugh (burgess)|Henry Fitzhugh]]<ref name="FHCC"/>
+* George Carter (1718–1742)<ref name="FHCC"/>
+
+Other notable descendants include: 
+* [[Carter Braxton]], grandson, signer of Declaration of Independence
+* [[Robert Burwell]] (1720–1777), grandson, member of the [[House of Burgesses]]
+* [[Charles Carter (of Ludlow)]] (1732–1796), grandson, burgess, delegate and member of the Governor's council
+* [[Charles Hill Carter]] (1732–1806), grandson, planter (at Shirley plantation) and burgess
+* [[Charles Carter Jr. (burgess)]], grandson, planter and burgess
+* [[Robert Carter III]] (1727–1804), grandson, member of the Governor's council
+* Talcott Eliason (1826–1896), [[J.E.B. Stuart]]'s field surgeon during the Civil War<ref>[[Emory M. Thomas|Thomas, Emory M.]] ''Bold Dragoon: The Life of J.E.B. Stuart''. Norman: University of Oklahoma Press, 1986. {{ISBN|0-8061-3193-4}}. pp. 192, 236</ref>
+* [[Robert E. Lee]] (1807–1870), [[Confederate States Army]] general
+* [[Robert Randolph Carter]] (1825–1888), Confederate States Army first lieutenant
+* [[John Page (Virginia politician)|John Page]] (1743–1808), 13th Governor of Virginia
+* [[Mann Page]] (1749–1781), Virginia delegate to the Continental Congress in 1777
+* [[Thomas Nelson Page]] (1853–1922), U.S. ambassador to Italy during the [[Woodrow Wilson]] administration
+* [[William Nelson Page]] (1854–1932), American civil engineer and industrialist
+* [[James "Gentleman Jim" Robinson]], one of the wealthiest African Americans in the Manassas area. His homestead was located between the lines of the Confederate and Union armies during two major battles of the Civil War.
+
+Notable relatives: 
+* [[Jimmy Carter]] (1924–2024), the 39th [[U.S. President]] is descended from Robert "King" Carter's uncle, Thomas Carter, who settled in Virginia in 1635.<ref>{{cite web |date=August 22, 1977 |title=The Nation: Magnus Carter: Jimmy's Roots |url=https://time.com/archive/6849045/the-nation-magnus-carter-jimmys-roots/ |access-date=July 16, 2024 |website=[[Time (magazine)|Time]] |language=en}}</ref>
+
+== See also ==
+{{Portal|Virginia|Biography|United States|North America|British Empire}}
+* [[Robert Carter III]]
+* [[Carter's Grove]] (plantation)
+* [[Corotoman]] (plantation)
+* [[Rosewell (plantation)]]
+* [[Shirley Plantation]]
+* [[Christ Church (Lancaster County, Virginia)|Christ Church]]
+* [[Slavery in the United States|History of slavery in the United States]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons category|Robert "King" Carter}}
+* [http://www.encyclopediavirginia.org/Carter_Robert_ca_1664-1732 Robert Carter I] at ''[[Encyclopedia Virginia]]''
+* [http://www.nominihall.com/ Nomini Hall Plantation] {{Webarchive|url=https://web.archive.org/web/20170831002241/http://www.nominihall.com/ |date=31 August 2017 }}
+* [http://www.christchurch1735.org/history/robert_carter.html Robert Carter I] {{Webarchive|url=https://web.archive.org/web/20031017121816/http://www.christchurch1735.org/history/robert_carter.html |date=17 October 2003 }} at [[Christ Church (Lancaster County, Virginia)|Christ Church]]
+* [http://resgestae.up.krakow.pl/article/view/3235 Paweł Konieczny, Korespondencja Roberta „Króla" Cartera jako źródło do badań nad mentalnością elity osiemnastowiecznej Wirginii]
+
+{{Slavery in Virginia}}
+{{VAColonialGov}}
+{{Speakers of the Virginia House of Burgesses}}
+{{Authority control}}
+
+{{DEFAULTSORT:Carter, Robert 01}}
+[[Category:1660s births]]
+[[Category:1732 deaths]]
+[[Category:18th-century owners of plantations in the Thirteen Colonies]]
+[[Category:17th-century owners of plantations in the Thirteen Colonies]]
+[[Category:Merchants from colonial Virginia]]
+[[Category:American businesspeople in the real estate industry]]
+[[Category:18th-century American slave traders]]
+[[Category:Carter family (Virginia)|Robert I]]
+[[Category:Colonial governors of Virginia]]
+[[Category:People from Lancaster County, Virginia]]
+[[Category:Speakers of the Virginia House of Burgesses]]
+[[Category:Virginia Governor's Council members]]
+[[Category:Owners of plantations in colonial Virginia]]

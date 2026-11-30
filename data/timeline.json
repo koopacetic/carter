@@ -1,0 +1,1184 @@
+{
+ "_about": "Timeline of activity, land, business and inheritance from Robert 'King' Carter to Rebecca Parke Farley Carter and the sale of Corotoman. 'year' is a sortable number; 'date' is the date as the source gives it. 'place' keys into 'places' (coordinates are approximate site locations for mapping, not survey points). 'people' keys into lineage.json. 'confidence' follows lineage.json definitions.",
+ "categories": {
+  "family": "Births, marriages, deaths",
+  "land": "Land acquisition, patents, purchases, divisions, sales",
+  "business": "Trade, offices of profit, mills, stores, lending",
+  "politics": "Public office and government service",
+  "enslavement": "Enslaved labor and the slave trade (the people whose labor produced the wealth described here)",
+  "estate": "Wills, inventories, inheritance, guardianship",
+  "building": "Houses, churches, construction, fire"
+ },
+ "places": {
+  "corotoman": {
+   "name": "Corotoman, Lancaster Co., Va.",
+   "lat": 37.632,
+   "lon": -76.433
+  },
+  "christch": {
+   "name": "Christ Church, Lancaster Co., Va.",
+   "lat": 37.652,
+   "lon": -76.419
+  },
+  "williamsburg": {
+   "name": "Williamsburg, Va.",
+   "lat": 37.271,
+   "lon": -76.707
+  },
+  "london": {
+   "name": "London, England",
+   "lat": 51.507,
+   "lon": -0.128
+  },
+  "shirley": {
+   "name": "Shirley, Charles City Co., Va.",
+   "lat": 37.345,
+   "lon": -77.258
+  },
+  "nnp": {
+   "name": "Northern Neck Proprietary (Rappahannock–Potomac), Va.",
+   "lat": 38.3,
+   "lon": -77.3
+  },
+  "occoquan": {
+   "name": "Occoquan River (Prince William/Fairfax), Va.",
+   "lat": 38.683,
+   "lon": -77.26
+  },
+  "brenttown": {
+   "name": "Brent Town tract (Prince William/Fauquier), Va.",
+   "lat": 38.64,
+   "lon": -77.56
+  },
+  "rosegill": {
+   "name": "Rosegill, Middlesex Co., Va.",
+   "lat": 37.617,
+   "lon": -76.56
+  },
+  "cleve": {
+   "name": "Cleve, King George Co., Va.",
+   "lat": 38.24,
+   "lon": -77.15
+  },
+  "nanzatico": {
+   "name": "Nanzatico, King George Co., Va.",
+   "lat": 38.193,
+   "lon": -77.06
+  },
+  "westover": {
+   "name": "Westover, Charles City Co., Va.",
+   "lat": 37.312,
+   "lon": -77.149
+  },
+  "cloverland": {
+   "name": "Cloverland, Prince William Co., Va. (approx.)",
+   "lat": 38.75,
+   "lon": -77.55
+  },
+  "laneville": {
+   "name": "Laneville, King and Queen Co., Va.",
+   "lat": 37.7,
+   "lon": -76.9
+  },
+  "edgewood": {
+   "name": "Edgewood, Nelson Co., Va. (Cabell home, approx.)",
+   "lat": 37.68,
+   "lon": -78.79
+  },
+  "sweetsprings": {
+   "name": "Sweet Springs (now Monroe Co., W.Va.)",
+   "lat": 37.627,
+   "lon": -80.239
+  },
+  "nomini": {
+   "name": "Nomini Hall, Westmoreland Co., Va.",
+   "lat": 38.12,
+   "lon": -76.7
+  },
+  "fryingpan": {
+   "name": "Frying Pan tract (copper mine), Fairfax/Loudoun Co., Va. (approx.)",
+   "lat": 38.955,
+   "lon": -77.39
+  },
+  "shenandoah": {
+   "name": "Shenandoah Valley, west of the Blue Ridge (approx.)",
+   "lat": 38.92,
+   "lon": -78.19
+  }
+ },
+ "events": [
+  {
+   "id": "e01",
+   "year": 1652,
+   "date": "1652–53",
+   "category": "land",
+   "place": "corotoman",
+   "people": [
+    "john1"
+   ],
+   "title": "John Carter settles Corotoman",
+   "text": "The immigrant John Carter, already holding land by patent and purchase in what became Lancaster County (1,300 acres acquired 1642), settles on the point between the Corotoman River and Carter's Creek.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK",
+    "BERK"
+   ]
+  },
+  {
+   "id": "e02",
+   "year": 1663,
+   "date": "c. 1663/64",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Robert Carter born at Corotoman",
+   "text": "Son of John Carter and his fourth wife, Sarah Ludlow.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "REDBOOK"
+   ]
+  },
+  {
+   "id": "e03",
+   "year": 1669,
+   "date": "Jan. 1669/70",
+   "category": "estate",
+   "place": "corotoman",
+   "people": [
+    "john1",
+    "rkc"
+   ],
+   "title": "Father's will provides for Robert",
+   "text": "John Carter dies; leaves Robert 1,000 acres on a branch of Corotoman, one-third of the personal estate, and a sixth of his books, and orders that he be taught English and Latin.",
+   "confidence": "documented",
+   "sources": [
+    "BERK",
+    "EV-RKC",
+    "BERK-JC1WILL"
+   ]
+  },
+  {
+   "id": "e04",
+   "year": 1673,
+   "date": "c. 1673–1679",
+   "category": "business",
+   "place": "london",
+   "people": [
+    "rkc"
+   ],
+   "title": "Six years in London with merchant Arthur Bailey",
+   "text": "Learns the English end of the tobacco trade, which he later used as a merchant-planter and consignor.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "BERK"
+   ]
+  },
+  {
+   "id": "e05",
+   "year": 1688,
+   "date": "1688",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "rkc",
+    "judith_armistead"
+   ],
+   "title": "Marries Judith Armistead",
+   "text": "Of Gloucester County; four daughters and one son, John (the future Secretary).",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "GARBER-1910"
+   ]
+  },
+  {
+   "id": "e06",
+   "year": 1690,
+   "date": "1690",
+   "category": "land",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Inherits Corotoman from his half-brother",
+   "text": "John Carter II dies; Robert inherits most of his estate including Corotoman, and later a younger half-brother's portion and management of his niece's estates.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "REDBOOK",
+    "WP-COROTOMAN"
+   ]
+  },
+  {
+   "id": "e07",
+   "year": 1691,
+   "date": "Nov. 1690 – 10 June 1691",
+   "category": "politics",
+   "place": "christch",
+   "people": [
+    "rkc"
+   ],
+   "title": "Vestryman and justice of the peace",
+   "text": "Vestryman of Christ Church Parish (Nov. 1690); Lancaster County justice (10 June 1691); burgess for Lancaster 1691, 1692, 1695–99.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "e08",
+   "year": 1695,
+   "date": "1695",
+   "category": "politics",
+   "place": "williamsburg",
+   "people": [
+    "rkc"
+   ],
+   "title": "Attacks the Northern Neck proprietors' agents",
+   "text": "In the House of Burgesses, Carter leads a 'savage attack' on proprietary agents George Brent and William Fitzhugh over quit rents and escheats.",
+   "confidence": "documented",
+   "sources": [
+    "BERK-NNP"
+   ]
+  },
+  {
+   "id": "e09",
+   "year": 1696,
+   "date": "25 Sept. 1696",
+   "category": "politics",
+   "place": "williamsburg",
+   "people": [
+    "rkc"
+   ],
+   "title": "Elected Speaker of the House of Burgesses",
+   "text": "Presides 1696 and Oct. 1697.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "e10",
+   "year": 1699,
+   "date": "1699–1705",
+   "category": "business",
+   "place": "williamsburg",
+   "people": [
+    "rkc"
+   ],
+   "title": "Treasurer of the colony",
+   "text": "Appointed treasurer by the House; holds the office until 1705.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "e11",
+   "year": 1700,
+   "date": "10 July 1700",
+   "category": "politics",
+   "place": "williamsburg",
+   "people": [
+    "rkc"
+   ],
+   "title": "Takes his seat on the Governor's Council",
+   "text": "Approved by the Privy Council 14 Dec. 1699; serves until his death.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "e12",
+   "year": 1701,
+   "date": "1701–1710",
+   "category": "estate",
+   "place": "rosegill",
+   "people": [
+    "rkc"
+   ],
+   "title": "Trustee of the Ralph Wormeley estate",
+   "text": "His earliest surviving letters (53 items) concern managing the Rappahannock estates of his brother-in-law Ralph Wormeley of Rosegill.",
+   "confidence": "documented",
+   "sources": [
+    "BERK",
+    "WMQ-1909-WORMELEY"
+   ]
+  },
+  {
+   "id": "e05b",
+   "year": 1701.3,
+   "date": "9 Apr. 1701",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "rkc",
+    "betty_landon"
+   ],
+   "title": "Marriage contract with Elizabeth Landon Willis",
+   "text": "A wealthy widow; mother of Charles of Cleve, Landon and Robert Jr. The contract survives.",
+   "confidence": "documented",
+   "sources": [
+    "BERK-MARRIAGE1701",
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "e13",
+   "year": 1702,
+   "date": "c. 1702",
+   "category": "land",
+   "place": "nnp",
+   "people": [
+    "rkc"
+   ],
+   "title": "Becomes agent of the Northern Neck Proprietary",
+   "text": "Recommended by London merchant Micajah Perry to Lord Fairfax. Soon has two friends patent about 13,500 acres that are transferred to him.",
+   "confidence": "documented",
+   "sources": [
+    "BERK-NNP",
+    "EV-RKC",
+    "WP-NNP",
+    "WMQ-1898-NN"
+   ]
+  },
+  {
+   "id": "e14",
+   "year": 1709,
+   "date": "1709",
+   "category": "land",
+   "place": "occoquan",
+   "people": [
+    "rkc"
+   ],
+   "title": "912 acres on the Occoquan in a three-year-old son's name",
+   "text": "Example of Carter patenting choice proprietary land in his children's names (Freeman, Washington, p. 489, as cited by Berkeley).",
+   "confidence": "documented",
+   "sources": [
+    "BERK-NNP"
+   ]
+  },
+  {
+   "id": "e15",
+   "year": 1711,
+   "date": "1711/12",
+   "category": "land",
+   "place": "nnp",
+   "people": [
+    "rkc"
+   ],
+   "title": "Loses the proprietary to Edmund Jenings",
+   "text": "Lady Fairfax leases the proprietary to Jenings (deputy: Thomas Lee) for about £425 a year.",
+   "confidence": "documented",
+   "sources": [
+    "BERK-NNP",
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "e16",
+   "year": 1720,
+   "date": "c. 1720–1725",
+   "category": "building",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Builds the Corotoman mansion",
+   "text": "Two-story brick house, 40 × 90 ft, marble-paved passage, arcaded river front; built by indentured English tradesmen, hired craftsmen, and enslaved carpenters and sawyers. More than 20 outbuildings including the Brick House Store, where imported goods were sold and bartered.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK",
+    "DHR-COROTOMAN",
+    "WP-COROTOMAN",
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "e17",
+   "year": 1720.5,
+   "date": "1720–1721",
+   "category": "business",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Letterbook of commercial correspondence",
+   "text": "Letters to London merchants on tobacco consignments and goods (Huntington Library letterbook; published by Wright 1940).",
+   "confidence": "documented",
+   "sources": [
+    "WRIGHT-1940",
+    "HUNT-BROCK-NNP",
+    "BERK"
+   ]
+  },
+  {
+   "id": "e18",
+   "year": 1722,
+   "date": "27 June 1720 lease; 5 July 1721 power of attorney – 1732",
+   "category": "land",
+   "place": "nnp",
+   "people": [
+    "rkc"
+   ],
+   "title": "Regains the proprietary; patents vast western tracts",
+   "text": "A 27 June 1720 indenture lets the proprietary to Carter for six years; the 5 July 1721 power of attorney from Lord Fairfax and trustee William Cage gives him near-unlimited authority to grant land and collect Jenings's debts. He uses his surveyors' knowledge to patent the best land in his own and his children's names, and quietly surveys around the Brent Town tract to open land for grants.",
+   "confidence": "documented",
+   "sources": [
+    "BERK-NNP",
+    "EV-RKC",
+    "EV-CAGE",
+    "LVA-NNGRANTS",
+    "VMHB-1920-NNBOUND",
+    "FS-NNGRANTS",
+    "BERK-POA1721"
+   ]
+  },
+  {
+   "id": "e19",
+   "year": 1722.5,
+   "date": "21 June 1722",
+   "category": "business",
+   "place": "williamsburg",
+   "people": [
+    "rkc",
+    "john_sec"
+   ],
+   "title": "Buys the Secretary's office for his son John",
+   "text": "The Secretary appointed every county clerk and collected fees from 60+ services including recording land patents; worth c. £1,800 a year by 1742.",
+   "confidence": "documented",
+   "sources": [
+    "EV-JC",
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "e20",
+   "year": 1723,
+   "date": "3 Oct. 1723",
+   "category": "family",
+   "place": "shirley",
+   "people": [
+    "john_sec",
+    "elizabeth_hill"
+   ],
+   "title": "John Carter marries Elizabeth Hill — Shirley enters the family",
+   "text": "The marriage brings Shirley plantation, Charles City County.",
+   "confidence": "documented",
+   "sources": [
+    "EV-JC",
+    "WP-SHIRLEY"
+   ]
+  },
+  {
+   "id": "e21",
+   "year": 1724,
+   "date": "9 July 1724",
+   "category": "business",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Letter to William Cage on collecting from Jenings",
+   "text": "Reports £200 more recovered for the Fairfax estate from Edmund Jenings, 'nothing less than hanging a severe law suit over his head'.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CAGE"
+   ]
+  },
+  {
+   "id": "e22",
+   "year": 1726,
+   "date": "Aug. 1726 – Sept. 1727",
+   "category": "politics",
+   "place": "williamsburg",
+   "people": [
+    "rkc"
+   ],
+   "title": "Acting governor (President of the Council)",
+   "text": "After Lt. Gov. Drysdale's death until Gooch arrives.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "BERK-PROCL1726"
+   ]
+  },
+  {
+   "id": "e23",
+   "year": 1726.6,
+   "date": "Aug. 1726 (+ codicils to 1730)",
+   "category": "estate",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Writes his will",
+   "text": "More than 18,000 words on 40 sheets; large landed estates for each son, bequests for daughters and grandchildren.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "BERK-WILL",
+    "VMHB-1898-WILL1",
+    "VMHB-1898-WILL2"
+   ]
+  },
+  {
+   "id": "e24",
+   "year": 1727,
+   "date": "1720s",
+   "category": "enslavement",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Acts as agent for slave traders",
+   "text": "Earns commissions selling enslaved Africans from ships in the Rappahannock; also buys for his own quarters.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "REDBOOK"
+   ]
+  },
+  {
+   "id": "e23b",
+   "year": 1727.8,
+   "date": "Oct. 1727 – Nov. 1729",
+   "category": "land",
+   "place": "shenandoah",
+   "people": [
+    "rkc"
+   ],
+   "title": "Survey parties sent to the Shenandoah",
+   "text": "Carter pays for two trips by James Thomas with chain carriers, a marker, a pilot and an Indian interpreter — extending proprietary surveys west of the Blue Ridge.",
+   "confidence": "documented",
+   "sources": [
+    "BERK-SHEN1729"
+   ]
+  },
+  {
+   "id": "e24b",
+   "year": 1728.3,
+   "date": "16 Apr. 1728",
+   "category": "enslavement",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Count of enslaved people on the Lloyd estate",
+   "text": "As manager of the estate of John Lloyd (widower of his niece), Carter receives his head overseer's count of 144 enslaved men, women, children and old people by quarter.",
+   "confidence": "documented",
+   "sources": [
+    "BERK-LLOYD1728"
+   ]
+  },
+  {
+   "id": "e25",
+   "year": 1729,
+   "date": "1729",
+   "category": "building",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Corotoman mansion burns",
+   "text": "Never rebuilt; Carter lives in the 'Old House' until his death.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK",
+    "DHR-COROTOMAN",
+    "WP-COROTOMAN",
+    "BERK-DIARY"
+   ]
+  },
+  {
+   "id": "e26",
+   "year": 1730,
+   "date": "c. 1730–1735",
+   "category": "building",
+   "place": "christch",
+   "people": [
+    "rkc"
+   ],
+   "title": "Builds the new Christ Church",
+   "text": "Begun late in life as a family church; completed after his death.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "REDBOOK",
+    "DHR-CHRISTCH",
+    "BROWN-2001",
+    "WP-CHRISTCH"
+   ]
+  },
+  {
+   "id": "e26b",
+   "year": 1731.8,
+   "date": "4 Nov. 1731",
+   "category": "business",
+   "place": "fryingpan",
+   "people": [
+    "rkc",
+    "john_sec",
+    "charles_cleve"
+   ],
+   "title": "Frying Pan copper mine partnership divided",
+   "text": "Indenture among Robert Carter, his sons Robert Jr., Charles and John, and Judith Page settles the accounts of their Frying Pan copper-mining company and divides its lands into four parts.",
+   "confidence": "documented",
+   "sources": [
+    "BERK-COPPER1731"
+   ]
+  },
+  {
+   "id": "e27",
+   "year": 1732,
+   "date": "4 Aug. 1732",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Death of Robert \"King\" Carter",
+   "text": "Buried at Christ Church. Holds at least 295,000 acres (Berkeley: 'well over 300,000').",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "BERK",
+    "WP-RKC",
+    "DVB-3",
+    "DOWDEY-1969",
+    "BERK-OBIT"
+   ]
+  },
+  {
+   "id": "e29",
+   "year": 1732.8,
+   "date": "1732",
+   "category": "land",
+   "place": "corotoman",
+   "people": [
+    "john_sec"
+   ],
+   "title": "Corotoman passes to John Carter (Secretary)",
+   "text": "John administers his father's enormous estate with his half-brothers, doing most of the work until 1742.",
+   "confidence": "documented",
+   "sources": [
+    "EV-JC",
+    "GARBER-1910",
+    "GLENN-1897"
+   ]
+  },
+  {
+   "id": "e28",
+   "year": 1733,
+   "date": "1732–1733",
+   "category": "enslavement",
+   "place": "corotoman",
+   "people": [
+    "rkc"
+   ],
+   "title": "Estate inventory lists 734 enslaved people",
+   "text": "Enumerated across his quarters and plantations, besides those already given to his children.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK",
+    "BERK-SLAVES",
+    "VMHB-1898-INV1",
+    "VMHB-1899-INV3",
+    "VMHB-1899-INV2",
+    "VMHB-1899-INV4",
+    "BERK-INV"
+   ]
+  },
+  {
+   "id": "e30",
+   "year": 1738,
+   "date": "c. 1738",
+   "category": "building",
+   "place": "shirley",
+   "people": [
+    "john_sec"
+   ],
+   "title": "Shirley mansion completed",
+   "text": "John Carter's own estate reaches about 52,000 acres; he continues his father's mercantile and slave-trading business.",
+   "confidence": "documented",
+   "sources": [
+    "EV-JC"
+   ]
+  },
+  {
+   "id": "e31",
+   "year": 1742,
+   "date": "31 July 1742",
+   "category": "estate",
+   "place": "shirley",
+   "people": [
+    "john_sec",
+    "charles_shirley"
+   ],
+   "title": "John Carter dies; Corotoman to his son Charles",
+   "text": "Charles (b. 1732) inherits Corotoman.",
+   "confidence": "documented",
+   "sources": [
+    "EV-JC",
+    "EV-CC"
+   ]
+  },
+  {
+   "id": "e32",
+   "year": 1748,
+   "date": "1748",
+   "category": "family",
+   "place": "westover",
+   "people": [
+    "eliz_hill_carter_byrd",
+    "byrd3"
+   ],
+   "title": "Elizabeth Hill Carter marries William Byrd III",
+   "text": "Origin of the Byrd–Farley line that later intersects the Corotoman Carters.",
+   "confidence": "documented",
+   "sources": [
+    "EV-JC",
+    "WP-BYRD3"
+   ]
+  },
+  {
+   "id": "e33",
+   "year": 1752,
+   "date": "c. 1752–1775",
+   "category": "business",
+   "place": "corotoman",
+   "people": [
+    "charles_shirley"
+   ],
+   "title": "Charles Carter manages Corotoman",
+   "text": "Resides two decades; operates a large mill near Corotoman; lends substantial sums to other planters; buys Nanzatico (2,200 acres) from his cousin.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC",
+    "WP-CHC",
+    "WP-NANZATICO"
+   ]
+  },
+  {
+   "id": "e34",
+   "year": 1755,
+   "date": "mid-1750s",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "charles_shirley",
+    "mary_walker_carter"
+   ],
+   "title": "Charles Carter marries his cousin Mary Walker Carter",
+   "text": "Daughter of Charles Carter of Cleve — joining two of King Carter's lines.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC",
+    "REDBOOK"
+   ]
+  },
+  {
+   "id": "e35",
+   "year": 1758,
+   "date": "1758–1776",
+   "category": "politics",
+   "place": "williamsburg",
+   "people": [
+    "charles_shirley"
+   ],
+   "title": "Charles Carter, burgess for Lancaster",
+   "text": "Serves continuously to the Revolution; Revolutionary Conventions 1774–75.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC"
+   ]
+  },
+  {
+   "id": "e36",
+   "year": 1761,
+   "date": "27 Dec. 1761",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "george"
+   ],
+   "title": "George Carter born",
+   "text": "Son of Charles and Mary Walker Carter.",
+   "confidence": "reported",
+   "sources": [
+    "WT-LELIA",
+    "WP-CHC"
+   ]
+  },
+  {
+   "id": "e37",
+   "year": 1770,
+   "date": "30 Jan. 1770",
+   "category": "family",
+   "place": "christch",
+   "people": [
+    "mary_walker_carter"
+   ],
+   "title": "Mary Walker Carter dies",
+   "text": "Buried in the Christ Church yard.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC",
+    "REDBOOK"
+   ]
+  },
+  {
+   "id": "e38",
+   "year": 1775,
+   "date": "c. 1775",
+   "category": "land",
+   "place": "shirley",
+   "people": [
+    "charles_shirley"
+   ],
+   "title": "Charles Carter moves to Shirley",
+   "text": "After the deaths of his mother and stepfather (1771); Corotoman later goes to his son George.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC",
+    "GARBER-1910"
+   ]
+  },
+  {
+   "id": "e39",
+   "year": 1784,
+   "date": "c. 1784",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "george",
+    "lelia"
+   ],
+   "title": "George Carter marries Lelia Skipwith",
+   "text": "Daughter of Sir Peyton Skipwith.",
+   "confidence": "documented",
+   "sources": [
+    "WP-CHC",
+    "WT-LELIA"
+   ]
+  },
+  {
+   "id": "e40",
+   "year": 1786,
+   "date": "1786",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "dr_charles"
+   ],
+   "title": "Charles Carter (later Dr.) born",
+   "text": "Son of George and Lelia; sister Mary Walker 'Polly' follows in 1788.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK",
+    "GENI-CHARLES1786"
+   ]
+  },
+  {
+   "id": "e41",
+   "year": 1788,
+   "date": "1788",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "george"
+   ],
+   "title": "George Carter dies",
+   "text": "Leaves two young children; Corotoman descends to them.",
+   "confidence": "documented",
+   "sources": [
+    "WP-CHC",
+    "GARBER-1910"
+   ]
+  },
+  {
+   "id": "e42",
+   "year": 1791,
+   "date": "Oct. 1791",
+   "category": "family",
+   "place": "williamsburg",
+   "people": [
+    "lelia"
+   ],
+   "title": "Lelia marries St. George Tucker",
+   "text": "Tucker becomes stepfather and adviser to the Corotoman heirs.",
+   "confidence": "documented",
+   "sources": [
+    "WT-LELIA",
+    "WM-TUCKERCOLEMAN"
+   ]
+  },
+  {
+   "id": "e43",
+   "year": 1794,
+   "date": "1794",
+   "category": "family",
+   "place": "laneville",
+   "people": [
+    "rebecca_corbin",
+    "richard_corbin"
+   ],
+   "title": "Rebecca Parke Farley marries Richard Corbin of Laneville",
+   "text": "Granddaughter of William Byrd III and Elizabeth Hill Carter.",
+   "confidence": "documented",
+   "sources": [
+    "WP-CORBIN"
+   ]
+  },
+  {
+   "id": "e44",
+   "year": 1806,
+   "date": "1806",
+   "category": "enslavement",
+   "place": "cloverland",
+   "people": [
+    "edward_cloverland"
+   ],
+   "title": "Edward Carter of Cloverland: estate inventory",
+   "text": "Enslaved people named and appraised (total $11,975 for the first section), Prince William Will Book I.",
+   "confidence": "documented",
+   "sources": [
+    "GMU-EDWARD1806"
+   ]
+  },
+  {
+   "id": "e45",
+   "year": 1806.5,
+   "date": "28 June 1806",
+   "category": "estate",
+   "place": "shirley",
+   "people": [
+    "charles_shirley"
+   ],
+   "title": "Charles Carter of Shirley dies",
+   "text": "Will enumerates 13,000+ acres in 13 counties and at least 710 enslaved people.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC"
+   ]
+  },
+  {
+   "id": "e46",
+   "year": 1807,
+   "date": "1807",
+   "category": "family",
+   "place": "edgewood",
+   "people": [
+    "polly",
+    "jc_cabell"
+   ],
+   "title": "Polly Carter marries Joseph C. Cabell",
+   "text": "",
+   "confidence": "documented",
+   "sources": [
+    "WP-CABELL"
+   ]
+  },
+  {
+   "id": "e47",
+   "year": 1812,
+   "date": "18 Aug. 1812",
+   "category": "land",
+   "place": "corotoman",
+   "people": [
+    "dr_charles",
+    "lelia"
+   ],
+   "title": "St. George Tucker writes to Charles Carter on dividing Corotoman",
+   "text": "Catalog description: the Corotoman property and its division still to be made.",
+   "confidence": "reported",
+   "sources": [
+    "WM-TC-1812"
+   ]
+  },
+  {
+   "id": "e48",
+   "year": 1817,
+   "date": "c. 1816–1818",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "rebecca",
+    "dr_charles",
+    "mother"
+   ],
+   "title": "Rebecca Parke Farley Carter born",
+   "text": "WikiTree c. 1816; Geni 1818, Lancaster Co.",
+   "confidence": "conflicting",
+   "sources": [
+    "WT-CHC",
+    "GENI-CHARLES1786"
+   ]
+  },
+  {
+   "id": "e49",
+   "year": 1825,
+   "date": "30 Nov. 1825",
+   "category": "family",
+   "place": "corotoman",
+   "people": [
+    "dr_charles",
+    "rebecca"
+   ],
+   "title": "Dr. Charles Carter dies at Corotoman; Rebecca orphaned",
+   "text": "Rebecca becomes heir of Corotoman.",
+   "confidence": "reported",
+   "sources": [
+    "GENI-CHARLES1786",
+    "REDBOOK",
+    "WT-LELIA",
+    "GARBER-1910"
+   ]
+  },
+  {
+   "id": "e50",
+   "year": 1826,
+   "date": "1826",
+   "category": "estate",
+   "place": "corotoman",
+   "people": [
+    "jc_cabell",
+    "polly"
+   ],
+   "title": "Sale of Carter's estate; Cabells oversee Corotoman",
+   "text": "Accounts kept after the sale of Carter's estate in 1826 (VMHC); Cabell writes Tucker about the Corotoman corn crop (Jan. 1826).",
+   "confidence": "reported",
+   "sources": [
+    "VMHC-CABELL",
+    "WM-TC-1826"
+   ]
+  },
+  {
+   "id": "e51",
+   "year": 1830,
+   "date": "3 Aug. 1830",
+   "category": "family",
+   "place": "edgewood",
+   "people": [
+    "jc_cabell",
+    "lelia",
+    "rebecca"
+   ],
+   "title": "Cabell to Madison: 'Mrs. Tucker & my niece'",
+   "text": "The niece travelling with Lelia Tucker is unnamed; plausibly Rebecca.",
+   "confidence": "hypothesis",
+   "sources": [
+    "FO-CABELL-1830"
+   ]
+  },
+  {
+   "id": "e52",
+   "year": 1836,
+   "date": "6 Apr. 1836",
+   "category": "estate",
+   "place": "edgewood",
+   "people": [
+    "jc_cabell",
+    "rebecca"
+   ],
+   "title": "Guardianship accounts of 'Miss Carter'",
+   "text": "Kept by Joseph C. Cabell (UVA Cabell family papers).",
+   "confidence": "reported",
+   "sources": [
+    "UVA-CABELL"
+   ]
+  },
+  {
+   "id": "e53",
+   "year": 1836.5,
+   "date": "1836",
+   "category": "land",
+   "place": "christch",
+   "people": [
+    "polly",
+    "dr_charles"
+   ],
+   "title": "Christ Church leased to the Episcopal Church",
+   "text": "The Red Book marks Dr. Charles Carter and Polly Cabell as the last of the family to own and live at Corotoman before this lease.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK"
+   ]
+  },
+  {
+   "id": "e54",
+   "year": 1837,
+   "date": "1837",
+   "category": "family",
+   "place": "edgewood",
+   "people": [
+    "lelia"
+   ],
+   "title": "Lelia Skipwith Carter Tucker dies",
+   "text": "Buried at Edgewood, Nelson Co.",
+   "confidence": "reported",
+   "sources": [
+    "FAG-LELIA",
+    "WT-LELIA",
+    "WM-TC-1825"
+   ]
+  },
+  {
+   "id": "e55",
+   "year": 1839,
+   "date": "12 Oct., c. 1838–1839",
+   "category": "estate",
+   "place": "sweetsprings",
+   "people": [
+    "rebecca",
+    "polly"
+   ],
+   "title": "Rebecca dies at the Sweet Springs; Corotoman to Polly Cabell",
+   "text": "Dies unmarried; buried in Nelson County; leaves Corotoman to her aunt Polly Cabell.",
+   "confidence": "reported",
+   "sources": [
+    "UVA-SWEETSPRINGS",
+    "GARBER-1910",
+    "WT-CHC",
+    "CABELL-GRAVES"
+   ]
+  },
+  {
+   "id": "e56",
+   "year": 1860,
+   "date": "1860",
+   "category": "land",
+   "place": "corotoman",
+   "people": [
+    "polly"
+   ],
+   "title": "Corotoman leaves the Carter family",
+   "text": "Sold after Polly Cabell's death (1862 per Red Book dates; the Red Book timeline gives 1860 for the transfer). St. George Tucker is named by Garber/Robins as directing the sale — chronologically impossible (d. 1827), so likely a later Tucker.",
+   "confidence": "conflicting",
+   "sources": [
+    "REDBOOK",
+    "WP-COROTOMAN",
+    "GARBER-1910"
+   ]
+  },
+  {
+   "id": "e57",
+   "year": 1863,
+   "date": "1863",
+   "category": "enslavement",
+   "place": "corotoman",
+   "people": [],
+   "title": "Last section of the original Corotoman estate sold",
+   "text": "For the enslaved community, Corotoman was 'both their prison and their home' for c. 130 years, until this sale coincided with the Emancipation Proclamation.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK"
+   ]
+  }
+ ]
+}

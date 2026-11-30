@@ -1,0 +1,783 @@
+{
+ "_about": "Descent from Robert 'King' Carter (c.1663–1732) to Rebecca Parke Farley Carter (c.1816/18–c.1839). 'confidence': documented = stated by a scholarly/reference source or primary document; reported = stated only by compiled genealogies or catalog excerpts; conflicting = sources disagree (see note); hypothesis = an inference made in this project, not stated by any source. 'line' marks people on a path of descent to Rebecca: 'direct' = proven male-line path via Corotoman; 'walker' = second path via Charles Carter of Cleve; 'farley' = hypothetical third path via the Byrd–Farley–Corbin women; 'context' = siblings/spouses shown for orientation.",
+ "people": [
+  {
+   "id": "john1",
+   "name": "John Carter (the immigrant)",
+   "sex": "M",
+   "given": "John",
+   "surname": "Carter",
+   "born": "c. 1613",
+   "died": "1669/70",
+   "gen": 1,
+   "line": "direct",
+   "places": [
+    "Upper Norfolk (Nansemond) Co.",
+    "Corotoman, Lancaster Co."
+   ],
+   "summary": "Came to Virginia by 1641; burgess; member of the Council by 1657; settled Corotoman on the Rappahannock in 1652–53. Five marriages; his fourth wife, Sarah Ludlow, was Robert's mother.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "BERK",
+    "REDBOOK",
+    "WMQ-1899-ARREST"
+   ]
+  },
+  {
+   "id": "sarah_ludlow",
+   "name": "Sarah Ludlow Carter",
+   "sex": "F",
+   "given": "Sarah",
+   "surname": "Ludlow",
+   "married_surname": "Carter",
+   "born": null,
+   "died": null,
+   "gen": 1,
+   "line": "direct",
+   "summary": "Fourth wife of John Carter; mother of Robert.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "rkc",
+   "name": "Robert \"King\" Carter",
+   "sex": "M",
+   "given": "Robert",
+   "surname": "Carter",
+   "born": "c. 1663/64",
+   "died": "1732-08-04",
+   "gen": 2,
+   "line": "direct",
+   "places": [
+    "Corotoman, Lancaster Co."
+   ],
+   "summary": "Speaker of the House of Burgesses (1696–97), colony treasurer (1699–1705), Council (1700–32), acting governor (1726–27), Northern Neck Proprietary agent (c.1702–11, 1722–32). At death held at least 295,000 acres and 734 enslaved people listed in his inventory. Built Corotoman mansion (c.1720–25, burned 1729) and Christ Church.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "BERK",
+    "BERK-NNP",
+    "REDBOOK",
+    "VMHB-1898-WILL1",
+    "VMHB-1898-INV1"
+   ]
+  },
+  {
+   "id": "judith_armistead",
+   "name": "Judith Armistead Carter",
+   "sex": "F",
+   "given": "Judith",
+   "surname": "Armistead",
+   "married_surname": "Carter",
+   "born": null,
+   "died": "1699-02-23",
+   "gen": 2,
+   "line": "direct",
+   "summary": "Of Gloucester Co.; m. Robert Carter 1688; mother of John Carter (Secretary). Buried at Christ Church.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "GARBER-1910"
+   ]
+  },
+  {
+   "id": "betty_landon",
+   "name": "Elizabeth Landon Willis Carter",
+   "sex": "F",
+   "given": "Elizabeth",
+   "surname": "Landon",
+   "married_surname": "Carter",
+   "born": null,
+   "died": "1719-07",
+   "gen": 2,
+   "line": "walker",
+   "summary": "Widow; m. Robert Carter c.1701; mother of Charles Carter of Cleve and Landon Carter.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC"
+   ]
+  },
+  {
+   "id": "john_sec",
+   "name": "John Carter (\"Secretary\")",
+   "sex": "M",
+   "given": "John",
+   "surname": "Carter",
+   "born": "1695/96",
+   "died": "1742-07-31",
+   "gen": 3,
+   "line": "direct",
+   "places": [
+    "Corotoman",
+    "Shirley, Charles City Co.",
+    "Williamsburg"
+   ],
+   "summary": "Secretary of the colony (1722, office bought for him by his father); Council 1724. Through his 1723 marriage to Elizabeth Hill gained Shirley; inherited Corotoman 1732; held c. 52,000 acres; continued his father's mercantile and slave-trading business; chief administrator of King Carter's estate.",
+   "confidence": "documented",
+   "sources": [
+    "EV-JC",
+    "REDBOOK",
+    "WP-JC"
+   ]
+  },
+  {
+   "id": "elizabeth_hill",
+   "name": "Elizabeth Hill Carter (later Cocke)",
+   "sex": "F",
+   "given": "Elizabeth",
+   "surname": "Hill",
+   "married_surname": "Carter",
+   "born": "c. 1708",
+   "died": "1771",
+   "gen": 3,
+   "line": "direct",
+   "summary": "Heiress of Shirley, Charles City Co.; m. John Carter 3 Oct. 1723; later m. Bowler Cocke.",
+   "confidence": "documented",
+   "sources": [
+    "EV-JC",
+    "EV-CC",
+    "REDBOOK"
+   ]
+  },
+  {
+   "id": "charles_cleve",
+   "name": "Charles Carter of Cleve",
+   "sex": "M",
+   "given": "Charles",
+   "surname": "Carter",
+   "born": "1707",
+   "died": "1764",
+   "gen": 3,
+   "line": "walker",
+   "places": [
+    "Cleve, King George Co."
+   ],
+   "summary": "Son of Robert and Elizabeth Landon Willis Carter; burgess for King George Co. m. (1) 1728 Mary Walker; (2) 1742 Anne Byrd; (3) 1762 Lucy Taliaferro.",
+   "confidence": "documented",
+   "sources": [
+    "EV-RKC",
+    "REDBOOK",
+    "WP-CCC"
+   ]
+  },
+  {
+   "id": "mary_walker_sr",
+   "name": "Mary Walker Carter",
+   "sex": "F",
+   "given": "Mary",
+   "surname": "Walker",
+   "married_surname": "Carter",
+   "born": null,
+   "died": "by 1742",
+   "gen": 3,
+   "line": "walker",
+   "summary": "First wife of Charles Carter of Cleve (m. 1728); mother of Mary Walker Carter.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK"
+   ]
+  },
+  {
+   "id": "landon",
+   "name": "Landon Carter of Sabine Hall",
+   "sex": "M",
+   "given": "Landon",
+   "surname": "Carter",
+   "born": "1710",
+   "died": "1778",
+   "gen": 3,
+   "line": "context",
+   "summary": "King Carter's son; diarist; critic of his nephew Charles Carter's management.",
+   "confidence": "documented",
+   "sources": [
+    "EV-LC",
+    "EV-CC"
+   ]
+  },
+  {
+   "id": "charles_shirley",
+   "name": "Charles (Hill) Carter of Corotoman and Shirley",
+   "sex": "M",
+   "given": "Charles",
+   "surname": "Carter",
+   "born": "1732",
+   "died": "1806-06-28",
+   "gen": 4,
+   "line": "direct",
+   "places": [
+    "Corotoman (c.1752–c.1775)",
+    "Shirley (from c.1775)",
+    "Nanzatico, King George Co. (purchased)"
+   ],
+   "summary": "Grandson of King Carter. Managed Corotoman for two decades, ran a large mill near it, bought Nanzatico (2,200 acres) from his cousin. Burgess for Lancaster 1758–76; Revolutionary Conventions 1774–75. Will enumerated 13,000+ acres in 13 counties and at least 710 enslaved people. Married his first cousin Mary Walker Carter in the mid-1750s; m. (2) Nov. 1770 Ann Butler Moore.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC",
+    "WP-CHC",
+    "REDBOOK",
+    "CVP-CC"
+   ]
+  },
+  {
+   "id": "mary_walker_carter",
+   "name": "Mary Walker Carter",
+   "sex": "F",
+   "given": "Mary Walker",
+   "surname": "Carter",
+   "born": "1736/37",
+   "died": "1770-01-30",
+   "gen": 4,
+   "line": "walker",
+   "summary": "Daughter of Charles Carter of Cleve and Mary Walker; first cousin and wife of Charles Carter of Corotoman/Shirley; buried in the Christ Church yard. Through her, Rebecca descends from King Carter a second time.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC",
+    "REDBOOK",
+    "WP-CHC"
+   ]
+  },
+  {
+   "id": "eliz_hill_carter_byrd",
+   "name": "Elizabeth Hill Carter Byrd",
+   "sex": "F",
+   "given": "Elizabeth Hill",
+   "surname": "Carter",
+   "married_surname": "Byrd",
+   "born": null,
+   "died": "1760",
+   "gen": 4,
+   "line": "farley",
+   "summary": "Only daughter of John Carter (Secretary); first wife (m. 1748) of William Byrd III of Westover. Wikipedia calls her a daughter of Robert Carter I — contradicted by Encyclopedia Virginia, which is followed here.",
+   "confidence": "conflicting",
+   "sources": [
+    "EV-JC",
+    "WP-BYRD3"
+   ]
+  },
+  {
+   "id": "byrd3",
+   "name": "William Byrd III",
+   "sex": "M",
+   "given": "William",
+   "surname": "Byrd",
+   "suffix": "III",
+   "born": "1728",
+   "died": "1777",
+   "gen": 4,
+   "line": "farley",
+   "summary": "Of Westover; m. Elizabeth Hill Carter 1748. Charles Carter of Shirley was a trustee of his complicated estate.",
+   "confidence": "documented",
+   "sources": [
+    "WP-BYRD3",
+    "EV-CC"
+   ]
+  },
+  {
+   "id": "george",
+   "name": "George Carter of Corotoman",
+   "sex": "M",
+   "given": "George",
+   "surname": "Carter",
+   "born": "1761-12-27",
+   "died": "1788",
+   "gen": 5,
+   "line": "direct",
+   "summary": "Son of Charles Carter and Mary Walker Carter. Received Corotoman (per Garber/Robins). m. c.1784 Lelia Skipwith.",
+   "confidence": "documented",
+   "sources": [
+    "WP-CHC",
+    "CARLTON-1982",
+    "GARBER-1910",
+    "WT-LELIA"
+   ]
+  },
+  {
+   "id": "lelia",
+   "name": "Lelia Skipwith Carter Tucker",
+   "sex": "F",
+   "given": "Lelia",
+   "surname": "Skipwith",
+   "married_surname": "Tucker",
+   "born": "1767",
+   "died": "1837",
+   "gen": 5,
+   "line": "direct",
+   "summary": "Daughter of Sir Peyton Skipwith and Anne Miller. m. (1) c.1784 George Carter; (2) Oct. 1791 St. George Tucker. Buried at Edgewood, Nelson Co. (per Find a Grave).",
+   "confidence": "documented",
+   "sources": [
+    "WP-CHC",
+    "WT-LELIA",
+    "FAG-LELIA",
+    "WM-TUCKERCOLEMAN"
+   ]
+  },
+  {
+   "id": "edward_cloverland",
+   "name": "Edward Carter of Cloverland",
+   "sex": "M",
+   "given": "Edward",
+   "surname": "Carter",
+   "born": "1767",
+   "died": "1806",
+   "gen": 5,
+   "line": "context",
+   "summary": "Brother of George; of Cloverland, Prince William Co.; his 1806 estate inventory (enslaved people named and appraised) survives.",
+   "confidence": "documented",
+   "sources": [
+    "WP-CHC",
+    "GMU-EDWARD1806"
+   ]
+  },
+  {
+   "id": "anne_hill_carter_lee",
+   "name": "Ann Hill Carter Lee",
+   "sex": "F",
+   "given": "Ann Hill",
+   "surname": "Carter",
+   "married_surname": "Lee",
+   "born": "1773",
+   "died": "1829",
+   "gen": 5,
+   "line": "context",
+   "summary": "Half-sister of George (daughter of Charles Carter and Ann Butler Moore); m. 1793 Henry \"Light-Horse Harry\" Lee; mother of Robert E. Lee.",
+   "confidence": "documented",
+   "sources": [
+    "EV-CC",
+    "WP-CHC"
+   ]
+  },
+  {
+   "id": "eliz_hill_byrd_farley",
+   "name": "Elizabeth Hill Byrd Farley",
+   "sex": "F",
+   "given": "Elizabeth Hill",
+   "surname": "Byrd",
+   "married_surname": "Farley",
+   "born": null,
+   "died": null,
+   "gen": 5,
+   "line": "farley",
+   "summary": "Daughter of William Byrd III and Elizabeth Hill Carter; m. James Parke Farley of Antigua. Mother of the Farley sisters (Maria Byrd m. William Champe Carter; Rebecca Parke m. Richard Corbin; Elizabeth Carter m. Izard).",
+   "confidence": "reported",
+   "sources": [
+    "WULFECK-1961",
+    "WP-CORBIN",
+    "FAG-EFIZARD"
+   ]
+  },
+  {
+   "id": "jp_farley",
+   "name": "James Parke Farley",
+   "sex": "M",
+   "given": "James Parke",
+   "surname": "Farley",
+   "born": null,
+   "died": null,
+   "gen": 5,
+   "line": "farley",
+   "summary": "Of Antigua; the 'Parke' name descends from the Daniel Parke family of Virginia and Antigua.",
+   "confidence": "reported",
+   "sources": [
+    "WULFECK-1961",
+    "WP-CORBIN"
+   ]
+  },
+  {
+   "id": "dr_charles",
+   "name": "Dr. Charles Carter of Corotoman",
+   "sex": "M",
+   "given": "Charles",
+   "surname": "Carter",
+   "suffix": "Dr.",
+   "born": "1786",
+   "died": "1825-11-30",
+   "gen": 6,
+   "line": "direct",
+   "summary": "Son of George and Lelia. With his sister Polly, the last of the family to own and live at Corotoman. An 1812 letter from his stepfather St. George Tucker concerns the division of Corotoman. Garber/Robins (1910) call this man 'Dr. George Carter' — the Red Book, Geni and WikiTree all give Charles.",
+   "confidence": "conflicting",
+   "sources": [
+    "REDBOOK",
+    "GENI-CHARLES1786",
+    "WM-TC-1812",
+    "GARBER-1910",
+    "FAG-LELIA"
+   ]
+  },
+  {
+   "id": "polly",
+   "name": "Mary Walker \"Polly\" Carter Cabell",
+   "sex": "F",
+   "given": "Mary Walker",
+   "surname": "Carter",
+   "married_surname": "Cabell",
+   "born": "1788",
+   "died": "1862",
+   "gen": 6,
+   "line": "context",
+   "summary": "Daughter of George and Lelia; m. 1807 Joseph Carrington Cabell (UVA co-founder) of Edgewood, Nelson Co. Inherited Corotoman from her niece Rebecca ('Parke'); the last Carter owner. Corotoman left the family c. 1860 after her death.",
+   "confidence": "documented",
+   "sources": [
+    "REDBOOK",
+    "WP-CABELL",
+    "GARBER-1910",
+    "WP-COROTOMAN"
+   ]
+  },
+  {
+   "id": "jc_cabell",
+   "name": "Joseph Carrington Cabell",
+   "sex": "M",
+   "given": "Joseph Carrington",
+   "surname": "Cabell",
+   "born": "1778",
+   "died": "1856",
+   "gen": 6,
+   "line": "context",
+   "summary": "Husband of Polly Carter; kept the guardianship accounts of 'Miss Carter' (1836 item, UVA Cabell papers).",
+   "confidence": "documented",
+   "sources": [
+    "WP-CABELL",
+    "UVA-CABELL",
+    "FO-CABELL-1830"
+   ]
+  },
+  {
+   "id": "mother",
+   "name": "Elizabeth Farley [Corbin?] Carter",
+   "sex": "F",
+   "given": "Elizabeth Farley",
+   "surname": "[Corbin?]",
+   "married_surname": "Carter",
+   "born": null,
+   "died": null,
+   "gen": 6,
+   "line": "farley",
+   "summary": "Wife of Dr. Charles Carter and mother of Rebecca. Geni: 'Elizabeth Farley Carter'. Garber/Robins: 'a Miss Corbin'. Hypothesis: a daughter of Richard Corbin of Laneville and Rebecca Parke Farley (m. 1794) — which would explain both names and Rebecca being named for her grandmother. Not yet confirmed by any source.",
+   "confidence": "hypothesis",
+   "sources": [
+    "GENI-CHARLES1786",
+    "GARBER-1910",
+    "WP-CORBIN"
+   ]
+  },
+  {
+   "id": "rebecca_corbin",
+   "name": "Rebecca Parke Farley Corbin",
+   "sex": "F",
+   "given": "Rebecca Parke",
+   "surname": "Farley",
+   "married_surname": "Corbin",
+   "born": "1773",
+   "died": "1822",
+   "gen": 6,
+   "line": "farley",
+   "summary": "Daughter of James Parke Farley and Elizabeth Hill Byrd; m. 1794 Richard Corbin (1771–1819) of Laneville, King and Queen Co. Possibly Rebecca Carter's grandmother and namesake (hypothesis).",
+   "confidence": "reported",
+   "sources": [
+    "WP-CORBIN"
+   ]
+  },
+  {
+   "id": "richard_corbin",
+   "name": "Richard Corbin of Laneville",
+   "sex": "M",
+   "given": "Richard",
+   "surname": "Corbin",
+   "born": "1771",
+   "died": "1819",
+   "gen": 6,
+   "line": "farley",
+   "summary": "Delegate; planter at Laneville, King and Queen Co.; 'at least 3 sons and 3 daughters'.",
+   "confidence": "documented",
+   "sources": [
+    "WP-CORBIN"
+   ]
+  },
+  {
+   "id": "rebecca",
+   "name": "Rebecca Parke Farley Carter (\"Parke\")",
+   "sex": "F",
+   "given": "Rebecca Parke Farley",
+   "surname": "Carter",
+   "born": "c. 1816–1818",
+   "died": "c. 1838–1839 (12 Oct., at the Sweet Springs)",
+   "gen": 7,
+   "line": "direct",
+   "places": [
+    "Corotoman, Lancaster Co.",
+    "Edgewood, Nelson Co.",
+    "Sweet Springs (now Monroe Co., W.Va.)"
+   ],
+   "summary": "Only child of Dr. Charles Carter; orphaned 1825; inherited Corotoman; her guardianship accounts were kept by her uncle Joseph C. Cabell. Died unmarried at the Sweet Springs on 12 October (year uncertain, c. 1838–39) and was buried in Nelson County; left Corotoman to her aunt Polly Cabell. King Carter's great-great-great-granddaughter by two proven paths (John → Charles; Charles of Cleve → Mary Walker Carter).",
+   "confidence": "reported",
+   "sources": [
+    "GARBER-1910",
+    "UVA-SWEETSPRINGS",
+    "UVA-CABELL",
+    "WT-LELIA",
+    "WT-CHC",
+    "GENI-CHARLES1786"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "john1",
+   "to": "rkc",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "sarah_ludlow",
+   "to": "rkc",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "john1",
+   "to": "sarah_ludlow",
+   "type": "spouse",
+   "confidence": "documented"
+  },
+  {
+   "from": "rkc",
+   "to": "judith_armistead",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "1688"
+  },
+  {
+   "from": "rkc",
+   "to": "betty_landon",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "c. 1701"
+  },
+  {
+   "from": "rkc",
+   "to": "john_sec",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "judith_armistead",
+   "to": "john_sec",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "rkc",
+   "to": "charles_cleve",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "betty_landon",
+   "to": "charles_cleve",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "rkc",
+   "to": "landon",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "john_sec",
+   "to": "elizabeth_hill",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "1723-10-03"
+  },
+  {
+   "from": "charles_cleve",
+   "to": "mary_walker_sr",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "1728"
+  },
+  {
+   "from": "john_sec",
+   "to": "charles_shirley",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "elizabeth_hill",
+   "to": "charles_shirley",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "john_sec",
+   "to": "eliz_hill_carter_byrd",
+   "type": "parent",
+   "confidence": "conflicting"
+  },
+  {
+   "from": "charles_cleve",
+   "to": "mary_walker_carter",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "mary_walker_sr",
+   "to": "mary_walker_carter",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "charles_shirley",
+   "to": "mary_walker_carter",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "mid-1750s"
+  },
+  {
+   "from": "byrd3",
+   "to": "eliz_hill_carter_byrd",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "1748"
+  },
+  {
+   "from": "charles_shirley",
+   "to": "george",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "mary_walker_carter",
+   "to": "george",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "charles_shirley",
+   "to": "edward_cloverland",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "mary_walker_carter",
+   "to": "edward_cloverland",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "charles_shirley",
+   "to": "anne_hill_carter_lee",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "byrd3",
+   "to": "eliz_hill_byrd_farley",
+   "type": "parent",
+   "confidence": "reported"
+  },
+  {
+   "from": "eliz_hill_carter_byrd",
+   "to": "eliz_hill_byrd_farley",
+   "type": "parent",
+   "confidence": "reported"
+  },
+  {
+   "from": "jp_farley",
+   "to": "eliz_hill_byrd_farley",
+   "type": "spouse",
+   "confidence": "reported"
+  },
+  {
+   "from": "george",
+   "to": "lelia",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "c. 1784"
+  },
+  {
+   "from": "george",
+   "to": "dr_charles",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "lelia",
+   "to": "dr_charles",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "george",
+   "to": "polly",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "lelia",
+   "to": "polly",
+   "type": "parent",
+   "confidence": "documented"
+  },
+  {
+   "from": "polly",
+   "to": "jc_cabell",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "1807"
+  },
+  {
+   "from": "jp_farley",
+   "to": "rebecca_corbin",
+   "type": "parent",
+   "confidence": "reported"
+  },
+  {
+   "from": "eliz_hill_byrd_farley",
+   "to": "rebecca_corbin",
+   "type": "parent",
+   "confidence": "reported"
+  },
+  {
+   "from": "richard_corbin",
+   "to": "rebecca_corbin",
+   "type": "spouse",
+   "confidence": "documented",
+   "date": "1794"
+  },
+  {
+   "from": "rebecca_corbin",
+   "to": "mother",
+   "type": "parent",
+   "confidence": "hypothesis"
+  },
+  {
+   "from": "richard_corbin",
+   "to": "mother",
+   "type": "parent",
+   "confidence": "hypothesis"
+  },
+  {
+   "from": "dr_charles",
+   "to": "mother",
+   "type": "spouse",
+   "confidence": "reported"
+  },
+  {
+   "from": "dr_charles",
+   "to": "rebecca",
+   "type": "parent",
+   "confidence": "reported"
+  },
+  {
+   "from": "mother",
+   "to": "rebecca",
+   "type": "parent",
+   "confidence": "reported"
+  }
+ ]
+}

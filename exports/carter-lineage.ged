@@ -1,0 +1,2366 @@
+0 HEAD
+1 SOUR CARTER_RESEARCH
+2 NAME Carter research collection (data/lineage.json)
+1 DATE 30 NOV 2026
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Robert 'King' Carter (c.1663-1732) to Rebecca Parke Farley Carter (c.1816/18-c.1839). QUAY: 3=documented, 2=reported (compiled genealogy/catalog excerpt), 1=conflicting, 0=hypothesis. Links marked hyp
+2 CONC othesis are this project's inference, not a source's statement.
+0 @Ijohn1@ INDI
+1 NAME John /Carter/
+2 GIVN John
+2 SURN Carter
+1 SEX M
+1 BIRT
+2 DATE ABT 1613
+1 DEAT
+2 DATE 1669/70
+1 EVEN John Carter settles Corotoman
+2 TYPE Land
+2 DATE (1652–53)
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE The immigrant John Carter, already holding land by patent and purchase in what became Lancaster County (1,300 acres acquired 1642), settles on the point between the Corotoman River and Carter's Creek.
+2 SOUR @SREDBOOK@
+3 QUAY 3
+2 SOUR @SBERK@
+3 QUAY 3
+1 EVEN Father's will provides for Robert
+2 TYPE Estate
+2 DATE (Jan. 1669/70)
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE John Carter dies; leaves Robert 1,000 acres on a branch of Corotoman, one-third of the personal estate, and a sixth of his books, and orders that he be taught English and Latin.
+2 SOUR @SBERK@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SBERKJC1WILL@
+3 QUAY 3
+1 NOTE Came to Virginia by 1641; burgess; member of the Council by 1657; settled Corotoman on the Rappahannock in 1652–53. Five marriages; his fourth wife, Sarah Ludlow, was Robert's mother.
+2 CONT Confidence: documented. Line: direct. Project id: john1.
+1 SOUR @SEVRKC@
+2 QUAY 3
+1 SOUR @SBERK@
+2 QUAY 3
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 SOUR @SWMQ1899ARREST@
+2 QUAY 3
+1 FAMS @F1@
+0 @Isarahludlow@ INDI
+1 NAME Sarah /Ludlow/
+2 GIVN Sarah
+2 SURN Ludlow
+1 NAME Sarah /Carter/
+2 TYPE married
+1 SEX F
+1 NOTE Fourth wife of John Carter; mother of Robert.
+2 CONT Confidence: documented. Line: direct. Project id: sarah_ludlow.
+1 SOUR @SEVRKC@
+2 QUAY 3
+1 FAMS @F1@
+0 @Irkc@ INDI
+1 NAME Robert /Carter/
+2 GIVN Robert
+2 SURN Carter
+2 NICK King
+1 SEX M
+1 BIRT
+2 DATE ABT 1663
+1 DEAT
+2 DATE 4 AUG 1732
+1 EVEN Robert Carter born at Corotoman
+2 TYPE Family
+2 DATE ABT 1663
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Son of John Carter and his fourth wife, Sarah Ludlow.
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SREDBOOK@
+3 QUAY 3
+1 EVEN Father's will provides for Robert
+2 TYPE Estate
+2 DATE (Jan. 1669/70)
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE John Carter dies; leaves Robert 1,000 acres on a branch of Corotoman, one-third of the personal estate, and a sixth of his books, and orders that he be taught English and Latin.
+2 SOUR @SBERK@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SBERKJC1WILL@
+3 QUAY 3
+1 EVEN Six years in London with merchant Arthur Bailey
+2 TYPE Business
+2 DATE BET 1673 AND 1679
+2 PLAC London, England
+3 MAP
+4 LATI N51.507
+4 LONG W0.128
+2 NOTE Learns the English end of the tobacco trade, which he later used as a merchant-planter and consignor.
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SBERK@
+3 QUAY 3
+1 EVEN Marries Judith Armistead
+2 TYPE Family
+2 DATE 1688
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Of Gloucester County; four daughters and one son, John (the future Secretary).
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SGARBER1910@
+3 QUAY 3
+1 EVEN Inherits Corotoman from his half-brother
+2 TYPE Land
+2 DATE 1690
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE John Carter II dies; Robert inherits most of his estate including Corotoman, and later a younger half-brother's portion and management of his niece's estates.
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SREDBOOK@
+3 QUAY 3
+2 SOUR @SWPCOROTOMAN@
+3 QUAY 3
+1 EVEN Vestryman and justice of the peace
+2 TYPE Politics
+2 DATE (Nov. 1690 – 10 June 1691)
+2 PLAC Christ Church, Lancaster Co., Va.
+3 MAP
+4 LATI N37.652
+4 LONG W76.419
+2 NOTE Vestryman of Christ Church Parish (Nov. 1690); Lancaster County justice (10 June 1691); burgess for Lancaster 1691, 1692, 1695–99.
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN Attacks the Northern Neck proprietors' agents
+2 TYPE Politics
+2 DATE 1695
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE In the House of Burgesses, Carter leads a 'savage attack' on proprietary agents George Brent and William Fitzhugh over quit rents and escheats.
+2 SOUR @SBERKNNP@
+3 QUAY 3
+1 EVEN Elected Speaker of the House of Burgesses
+2 TYPE Politics
+2 DATE 25 SEP 1696
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE Presides 1696 and Oct. 1697.
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN Treasurer of the colony
+2 TYPE Business
+2 DATE BET 1699 AND 1705
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE Appointed treasurer by the House; holds the office until 1705.
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN Takes his seat on the Governor's Council
+2 TYPE Politics
+2 DATE 10 JUL 1700
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE Approved by the Privy Council 14 Dec. 1699; serves until his death.
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN Trustee of the Ralph Wormeley estate
+2 TYPE Estate
+2 DATE BET 1701 AND 1710
+2 PLAC Rosegill, Middlesex Co., Va.
+3 MAP
+4 LATI N37.617
+4 LONG W76.560
+2 NOTE His earliest surviving letters (53 items) concern managing the Rappahannock estates of his brother-in-law Ralph Wormeley of Rosegill.
+2 SOUR @SBERK@
+3 QUAY 3
+2 SOUR @SWMQ1909WORMELEY@
+3 QUAY 3
+1 EVEN Marriage contract with Elizabeth Landon Willis
+2 TYPE Family
+2 DATE 9 APR 1701
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE A wealthy widow; mother of Charles of Cleve, Landon and Robert Jr. The contract survives.
+2 SOUR @SBERKMARRIAGE1701@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN Becomes agent of the Northern Neck Proprietary
+2 TYPE Land
+2 DATE ABT 1702
+2 PLAC Northern Neck Proprietary (Rappahannock–Potomac), Va.
+3 MAP
+4 LATI N38.300
+4 LONG W77.300
+2 NOTE Recommended by London merchant Micajah Perry to Lord Fairfax. Soon has two friends patent about 13,500 acres that are transferred to him.
+2 SOUR @SBERKNNP@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SWPNNP@
+3 QUAY 3
+2 SOUR @SWMQ1898NN@
+3 QUAY 3
+1 EVEN 912 acres on the Occoquan in a three-year-old son's name
+2 TYPE Land
+2 DATE 1709
+2 PLAC Occoquan River (Prince William/Fairfax), Va.
+3 MAP
+4 LATI N38.683
+4 LONG W77.260
+2 NOTE Example of Carter patenting choice proprietary land in his children's names (Freeman, Washington, p. 489, as cited by Berkeley).
+2 SOUR @SBERKNNP@
+3 QUAY 3
+1 EVEN Loses the proprietary to Edmund Jenings
+2 TYPE Land
+2 DATE 1711/12
+2 PLAC Northern Neck Proprietary (Rappahannock–Potomac), Va.
+3 MAP
+4 LATI N38.300
+4 LONG W77.300
+2 NOTE Lady Fairfax leases the proprietary to Jenings (deputy: Thomas Lee) for about £425 a year.
+2 SOUR @SBERKNNP@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN Builds the Corotoman mansion
+2 TYPE Building
+2 DATE BET 1720 AND 1725
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Two-story brick house, 40 × 90 ft, marble-paved passage, arcaded river front; built by indentured English tradesmen, hired craftsmen, and enslaved carpenters and sawyers. More than 20 outbuildings inc
+3 CONC luding the Brick House Store, where imported goods were sold and bartered.
+2 SOUR @SREDBOOK@
+3 QUAY 3
+2 SOUR @SDHRCOROTOMAN@
+3 QUAY 3
+2 SOUR @SWPCOROTOMAN@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN Letterbook of commercial correspondence
+2 TYPE Business
+2 DATE BET 1720 AND 1721
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Letters to London merchants on tobacco consignments and goods (Huntington Library letterbook; published by Wright 1940).
+2 SOUR @SWRIGHT1940@
+3 QUAY 3
+2 SOUR @SHUNTBROCKNNP@
+3 QUAY 3
+2 SOUR @SBERK@
+3 QUAY 3
+1 EVEN Regains the proprietary; patents vast western tracts
+2 TYPE Land
+2 DATE (27 June 1720 lease; 5 July 1721 power of attorney – 1732)
+2 PLAC Northern Neck Proprietary (Rappahannock–Potomac), Va.
+3 MAP
+4 LATI N38.300
+4 LONG W77.300
+2 NOTE A 27 June 1720 indenture lets the proprietary to Carter for six years; the 5 July 1721 power of attorney from Lord Fairfax and trustee William Cage gives him near-unlimited authority to grant land and
+3 CONC  collect Jenings's debts. He uses his surveyors' knowledge to patent the best land in his own and his children's names, and quietly surveys around the Brent Town tract to open land for grants.
+2 SOUR @SBERKNNP@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SEVCAGE@
+3 QUAY 3
+2 SOUR @SLVANNGRANTS@
+3 QUAY 3
+2 SOUR @SVMHB1920NNBOUND@
+3 QUAY 3
+2 SOUR @SFSNNGRANTS@
+3 QUAY 3
+2 SOUR @SBERKPOA1721@
+3 QUAY 3
+1 EVEN Buys the Secretary's office for his son John
+2 TYPE Business
+2 DATE 21 JUN 1722
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE The Secretary appointed every county clerk and collected fees from 60+ services including recording land patents; worth c. £1,800 a year by 1742.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN Letter to William Cage on collecting from Jenings
+2 TYPE Business
+2 DATE 9 JUL 1724
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Reports £200 more recovered for the Fairfax estate from Edmund Jenings, 'nothing less than hanging a severe law suit over his head'.
+2 SOUR @SEVCAGE@
+3 QUAY 3
+1 EVEN Acting governor (President of the Council)
+2 TYPE Politics
+2 DATE (Aug. 1726 – Sept. 1727)
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE After Lt. Gov. Drysdale's death until Gooch arrives.
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SBERKPROCL1726@
+3 QUAY 3
+1 EVEN Writes his will
+2 TYPE Estate
+2 DATE (Aug. 1726 [+ codicils to 1730])
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE More than 18,000 words on 40 sheets; large landed estates for each son, bequests for daughters and grandchildren.
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SBERKWILL@
+3 QUAY 3
+2 SOUR @SVMHB1898WILL1@
+3 QUAY 3
+2 SOUR @SVMHB1898WILL2@
+3 QUAY 3
+1 EVEN Acts as agent for slave traders
+2 TYPE Enslavement
+2 DATE (1720s)
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Earns commissions selling enslaved Africans from ships in the Rappahannock; also buys for his own quarters.
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SREDBOOK@
+3 QUAY 3
+1 EVEN Survey parties sent to the Shenandoah
+2 TYPE Land
+2 DATE (Oct. 1727 – Nov. 1729)
+2 PLAC Shenandoah Valley, west of the Blue Ridge (approx.)
+3 MAP
+4 LATI N38.920
+4 LONG W78.190
+2 NOTE Carter pays for two trips by James Thomas with chain carriers, a marker, a pilot and an Indian interpreter — extending proprietary surveys west of the Blue Ridge.
+2 SOUR @SBERKSHEN1729@
+3 QUAY 3
+1 EVEN Count of enslaved people on the Lloyd estate
+2 TYPE Enslavement
+2 DATE 16 APR 1728
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE As manager of the estate of John Lloyd (widower of his niece), Carter receives his head overseer's count of 144 enslaved men, women, children and old people by quarter.
+2 SOUR @SBERKLLOYD1728@
+3 QUAY 3
+1 EVEN Corotoman mansion burns
+2 TYPE Building
+2 DATE 1729
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Never rebuilt; Carter lives in the 'Old House' until his death.
+2 SOUR @SREDBOOK@
+3 QUAY 3
+2 SOUR @SDHRCOROTOMAN@
+3 QUAY 3
+2 SOUR @SWPCOROTOMAN@
+3 QUAY 3
+2 SOUR @SBERKDIARY@
+3 QUAY 3
+1 EVEN Builds the new Christ Church
+2 TYPE Building
+2 DATE BET 1730 AND 1735
+2 PLAC Christ Church, Lancaster Co., Va.
+3 MAP
+4 LATI N37.652
+4 LONG W76.419
+2 NOTE Begun late in life as a family church; completed after his death.
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SREDBOOK@
+3 QUAY 3
+2 SOUR @SDHRCHRISTCH@
+3 QUAY 3
+2 SOUR @SBROWN2001@
+3 QUAY 3
+2 SOUR @SWPCHRISTCH@
+3 QUAY 3
+1 EVEN Frying Pan copper mine partnership divided
+2 TYPE Business
+2 DATE 4 NOV 1731
+2 PLAC Frying Pan tract (copper mine), Fairfax/Loudoun Co., Va. (approx.)
+3 MAP
+4 LATI N38.955
+4 LONG W77.390
+2 NOTE Indenture among Robert Carter, his sons Robert Jr., Charles and John, and Judith Page settles the accounts of their Frying Pan copper-mining company and divides its lands into four parts.
+2 SOUR @SBERKCOPPER1731@
+3 QUAY 3
+1 EVEN Death of Robert "King" Carter
+2 TYPE Family
+2 DATE 4 AUG 1732
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Buried at Christ Church. Holds at least 295,000 acres (Berkeley: 'well over 300,000').
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SBERK@
+3 QUAY 3
+2 SOUR @SWPRKC@
+3 QUAY 3
+2 SOUR @SDVB3@
+3 QUAY 3
+2 SOUR @SDOWDEY1969@
+3 QUAY 3
+2 SOUR @SBERKOBIT@
+3 QUAY 3
+1 EVEN Estate inventory lists 734 enslaved people
+2 TYPE Enslavement
+2 DATE BET 1732 AND 1733
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Enumerated across his quarters and plantations, besides those already given to his children.
+2 SOUR @SREDBOOK@
+3 QUAY 3
+2 SOUR @SBERKSLAVES@
+3 QUAY 3
+2 SOUR @SVMHB1898INV1@
+3 QUAY 3
+2 SOUR @SVMHB1899INV3@
+3 QUAY 3
+2 SOUR @SVMHB1899INV2@
+3 QUAY 3
+2 SOUR @SVMHB1899INV4@
+3 QUAY 3
+2 SOUR @SBERKINV@
+3 QUAY 3
+1 NOTE Speaker of the House of Burgesses (1696–97), colony treasurer (1699–1705), Council (1700–32), acting governor (1726–27), Northern Neck Proprietary agent (c.1702–11, 1722–32). At death held at least 29
+2 CONC 5,000 acres and 734 enslaved people listed in his inventory. Built Corotoman mansion (c.1720–25, burned 1729) and Christ Church.
+2 CONT Confidence: documented. Line: direct. Project id: rkc.
+1 SOUR @SEVRKC@
+2 QUAY 3
+1 SOUR @SBERK@
+2 QUAY 3
+1 SOUR @SBERKNNP@
+2 QUAY 3
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 SOUR @SVMHB1898WILL1@
+2 QUAY 3
+1 SOUR @SVMHB1898INV1@
+2 QUAY 3
+1 FAMC @F1@
+2 PEDI birth
+1 FAMS @F2@
+1 FAMS @F3@
+1 FAMS @F13@
+0 @Ijuditharmistead@ INDI
+1 NAME Judith /Armistead/
+2 GIVN Judith
+2 SURN Armistead
+1 NAME Judith /Carter/
+2 TYPE married
+1 SEX F
+1 DEAT
+2 DATE 23 FEB 1699
+1 EVEN Marries Judith Armistead
+2 TYPE Family
+2 DATE 1688
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Of Gloucester County; four daughters and one son, John (the future Secretary).
+2 SOUR @SEVRKC@
+3 QUAY 3
+2 SOUR @SGARBER1910@
+3 QUAY 3
+1 NOTE Of Gloucester Co.; m. Robert Carter 1688; mother of John Carter (Secretary). Buried at Christ Church.
+2 CONT Confidence: documented. Line: direct. Project id: judith_armistead.
+1 SOUR @SEVRKC@
+2 QUAY 3
+1 SOUR @SGARBER1910@
+2 QUAY 3
+1 FAMS @F2@
+0 @Ibettylandon@ INDI
+1 NAME Elizabeth /Landon/
+2 GIVN Elizabeth
+2 SURN Landon
+1 NAME Elizabeth /Carter/
+2 TYPE married
+1 SEX F
+1 DEAT
+2 DATE JUL 1719
+1 EVEN Marriage contract with Elizabeth Landon Willis
+2 TYPE Family
+2 DATE 9 APR 1701
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE A wealthy widow; mother of Charles of Cleve, Landon and Robert Jr. The contract survives.
+2 SOUR @SBERKMARRIAGE1701@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 NOTE Widow; m. Robert Carter c.1701; mother of Charles Carter of Cleve and Landon Carter.
+2 CONT Confidence: documented. Line: walker. Project id: betty_landon.
+1 SOUR @SEVRKC@
+2 QUAY 3
+1 FAMS @F3@
+0 @Ijohnsec@ INDI
+1 NAME John /Carter/
+2 GIVN John
+2 SURN Carter
+2 NICK Secretary
+1 SEX M
+1 BIRT
+2 DATE 1695/96
+1 DEAT
+2 DATE 31 JUL 1742
+1 EVEN Buys the Secretary's office for his son John
+2 TYPE Business
+2 DATE 21 JUN 1722
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE The Secretary appointed every county clerk and collected fees from 60+ services including recording land patents; worth c. £1,800 a year by 1742.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SEVRKC@
+3 QUAY 3
+1 EVEN John Carter marries Elizabeth Hill — Shirley enters the family
+2 TYPE Family
+2 DATE 3 OCT 1723
+2 PLAC Shirley, Charles City Co., Va.
+3 MAP
+4 LATI N37.345
+4 LONG W77.258
+2 NOTE The marriage brings Shirley plantation, Charles City County.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SWPSHIRLEY@
+3 QUAY 3
+1 EVEN Frying Pan copper mine partnership divided
+2 TYPE Business
+2 DATE 4 NOV 1731
+2 PLAC Frying Pan tract (copper mine), Fairfax/Loudoun Co., Va. (approx.)
+3 MAP
+4 LATI N38.955
+4 LONG W77.390
+2 NOTE Indenture among Robert Carter, his sons Robert Jr., Charles and John, and Judith Page settles the accounts of their Frying Pan copper-mining company and divides its lands into four parts.
+2 SOUR @SBERKCOPPER1731@
+3 QUAY 3
+1 EVEN Corotoman passes to John Carter (Secretary)
+2 TYPE Land
+2 DATE 1732
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE John administers his father's enormous estate with his half-brothers, doing most of the work until 1742.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SGARBER1910@
+3 QUAY 3
+2 SOUR @SGLENN1897@
+3 QUAY 3
+1 EVEN Shirley mansion completed
+2 TYPE Building
+2 DATE ABT 1738
+2 PLAC Shirley, Charles City Co., Va.
+3 MAP
+4 LATI N37.345
+4 LONG W77.258
+2 NOTE John Carter's own estate reaches about 52,000 acres; he continues his father's mercantile and slave-trading business.
+2 SOUR @SEVJC@
+3 QUAY 3
+1 EVEN John Carter dies; Corotoman to his son Charles
+2 TYPE Estate
+2 DATE 31 JUL 1742
+2 PLAC Shirley, Charles City Co., Va.
+3 MAP
+4 LATI N37.345
+4 LONG W77.258
+2 NOTE Charles (b. 1732) inherits Corotoman.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SEVCC@
+3 QUAY 3
+1 NOTE Secretary of the colony (1722, office bought for him by his father); Council 1724. Through his 1723 marriage to Elizabeth Hill gained Shirley; inherited Corotoman 1732; held c. 52,000 acres; continued
+2 CONC  his father's mercantile and slave-trading business; chief administrator of King Carter's estate.
+2 CONT Confidence: documented. Line: direct. Project id: john_sec.
+1 SOUR @SEVJC@
+2 QUAY 3
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 SOUR @SWPJC@
+2 QUAY 3
+1 FAMC @F2@
+2 PEDI birth
+1 FAMS @F4@
+1 FAMS @F14@
+0 @Ielizabethhill@ INDI
+1 NAME Elizabeth /Hill/
+2 GIVN Elizabeth
+2 SURN Hill
+1 NAME Elizabeth /Carter/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE ABT 1708
+1 DEAT
+2 DATE 1771
+1 EVEN John Carter marries Elizabeth Hill — Shirley enters the family
+2 TYPE Family
+2 DATE 3 OCT 1723
+2 PLAC Shirley, Charles City Co., Va.
+3 MAP
+4 LATI N37.345
+4 LONG W77.258
+2 NOTE The marriage brings Shirley plantation, Charles City County.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SWPSHIRLEY@
+3 QUAY 3
+1 NOTE Heiress of Shirley, Charles City Co.; m. John Carter 3 Oct. 1723; later m. Bowler Cocke.
+2 CONT Confidence: documented. Line: direct. Project id: elizabeth_hill.
+1 SOUR @SEVJC@
+2 QUAY 3
+1 SOUR @SEVCC@
+2 QUAY 3
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 FAMS @F4@
+0 @Icharlescleve@ INDI
+1 NAME Charles /Carter/
+2 GIVN Charles
+2 SURN Carter
+1 SEX M
+1 BIRT
+2 DATE 1707
+1 DEAT
+2 DATE 1764
+1 EVEN Frying Pan copper mine partnership divided
+2 TYPE Business
+2 DATE 4 NOV 1731
+2 PLAC Frying Pan tract (copper mine), Fairfax/Loudoun Co., Va. (approx.)
+3 MAP
+4 LATI N38.955
+4 LONG W77.390
+2 NOTE Indenture among Robert Carter, his sons Robert Jr., Charles and John, and Judith Page settles the accounts of their Frying Pan copper-mining company and divides its lands into four parts.
+2 SOUR @SBERKCOPPER1731@
+3 QUAY 3
+1 NOTE Son of Robert and Elizabeth Landon Willis Carter; burgess for King George Co. m. (1) 1728 Mary Walker; (2) 1742 Anne Byrd; (3) 1762 Lucy Taliaferro.
+2 CONT Confidence: documented. Line: walker. Project id: charles_cleve.
+1 SOUR @SEVRKC@
+2 QUAY 3
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 SOUR @SWPCCC@
+2 QUAY 3
+1 FAMC @F3@
+2 PEDI birth
+1 FAMS @F5@
+0 @Imarywalkersr@ INDI
+1 NAME Mary /Walker/
+2 GIVN Mary
+2 SURN Walker
+1 NAME Mary /Carter/
+2 TYPE married
+1 SEX F
+1 DEAT
+2 DATE BEF 1742
+1 NOTE First wife of Charles Carter of Cleve (m. 1728); mother of Mary Walker Carter.
+2 CONT Confidence: documented. Line: walker. Project id: mary_walker_sr.
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 FAMS @F5@
+0 @Ilandon@ INDI
+1 NAME Landon /Carter/
+2 GIVN Landon
+2 SURN Carter
+1 SEX M
+1 BIRT
+2 DATE 1710
+1 DEAT
+2 DATE 1778
+1 NOTE King Carter's son; diarist; critic of his nephew Charles Carter's management.
+2 CONT Confidence: documented. Line: context. Project id: landon.
+1 SOUR @SEVLC@
+2 QUAY 3
+1 SOUR @SEVCC@
+2 QUAY 3
+1 FAMC @F13@
+2 PEDI birth
+0 @Icharlesshirley@ INDI
+1 NAME Charles /Carter/
+2 GIVN Charles
+2 SURN Carter
+1 SEX M
+1 BIRT
+2 DATE 1732
+1 DEAT
+2 DATE 28 JUN 1806
+1 EVEN John Carter dies; Corotoman to his son Charles
+2 TYPE Estate
+2 DATE 31 JUL 1742
+2 PLAC Shirley, Charles City Co., Va.
+3 MAP
+4 LATI N37.345
+4 LONG W77.258
+2 NOTE Charles (b. 1732) inherits Corotoman.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SEVCC@
+3 QUAY 3
+1 EVEN Charles Carter manages Corotoman
+2 TYPE Business
+2 DATE BET 1752 AND 1775
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Resides two decades; operates a large mill near Corotoman; lends substantial sums to other planters; buys Nanzatico (2,200 acres) from his cousin.
+2 SOUR @SEVCC@
+3 QUAY 3
+2 SOUR @SWPCHC@
+3 QUAY 3
+2 SOUR @SWPNANZATICO@
+3 QUAY 3
+1 EVEN Charles Carter marries his cousin Mary Walker Carter
+2 TYPE Family
+2 DATE (mid-1750s)
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Daughter of Charles Carter of Cleve — joining two of King Carter's lines.
+2 SOUR @SEVCC@
+3 QUAY 3
+2 SOUR @SREDBOOK@
+3 QUAY 3
+1 EVEN Charles Carter, burgess for Lancaster
+2 TYPE Politics
+2 DATE BET 1758 AND 1776
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE Serves continuously to the Revolution; Revolutionary Conventions 1774–75.
+2 SOUR @SEVCC@
+3 QUAY 3
+1 EVEN Charles Carter moves to Shirley
+2 TYPE Land
+2 DATE ABT 1775
+2 PLAC Shirley, Charles City Co., Va.
+3 MAP
+4 LATI N37.345
+4 LONG W77.258
+2 NOTE After the deaths of his mother and stepfather (1771); Corotoman later goes to his son George.
+2 SOUR @SEVCC@
+3 QUAY 3
+2 SOUR @SGARBER1910@
+3 QUAY 3
+1 EVEN Charles Carter of Shirley dies
+2 TYPE Estate
+2 DATE 28 JUN 1806
+2 PLAC Shirley, Charles City Co., Va.
+3 MAP
+4 LATI N37.345
+4 LONG W77.258
+2 NOTE Will enumerates 13,000+ acres in 13 counties and at least 710 enslaved people.
+2 SOUR @SEVCC@
+3 QUAY 3
+1 NOTE Grandson of King Carter. Managed Corotoman for two decades, ran a large mill near it, bought Nanzatico (2,200 acres) from his cousin. Burgess for Lancaster 1758–76; Revolutionary Conventions 1774–75. 
+2 CONC Will enumerated 13,000+ acres in 13 counties and at least 710 enslaved people. Married his first cousin Mary Walker Carter in the mid-1750s; m. (2) Nov. 1770 Ann Butler Moore.
+2 CONT Confidence: documented. Line: direct. Project id: charles_shirley.
+1 SOUR @SEVCC@
+2 QUAY 3
+1 SOUR @SWPCHC@
+2 QUAY 3
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 SOUR @SCVPCC@
+2 QUAY 3
+1 FAMC @F4@
+2 PEDI birth
+1 FAMS @F6@
+1 FAMS @F15@
+0 @Imarywalkercarter@ INDI
+1 NAME Mary Walker /Carter/
+2 GIVN Mary Walker
+2 SURN Carter
+1 SEX F
+1 BIRT
+2 DATE 1736/37
+1 DEAT
+2 DATE 30 JAN 1770
+1 EVEN Charles Carter marries his cousin Mary Walker Carter
+2 TYPE Family
+2 DATE (mid-1750s)
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Daughter of Charles Carter of Cleve — joining two of King Carter's lines.
+2 SOUR @SEVCC@
+3 QUAY 3
+2 SOUR @SREDBOOK@
+3 QUAY 3
+1 EVEN Mary Walker Carter dies
+2 TYPE Family
+2 DATE 30 JAN 1770
+2 PLAC Christ Church, Lancaster Co., Va.
+3 MAP
+4 LATI N37.652
+4 LONG W76.419
+2 NOTE Buried in the Christ Church yard.
+2 SOUR @SEVCC@
+3 QUAY 3
+2 SOUR @SREDBOOK@
+3 QUAY 3
+1 NOTE Daughter of Charles Carter of Cleve and Mary Walker; first cousin and wife of Charles Carter of Corotoman/Shirley; buried in the Christ Church yard. Through her, Rebecca descends from King Carter a se
+2 CONC cond time.
+2 CONT Confidence: documented. Line: walker. Project id: mary_walker_carter.
+1 SOUR @SEVCC@
+2 QUAY 3
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 SOUR @SWPCHC@
+2 QUAY 3
+1 FAMC @F5@
+2 PEDI birth
+1 FAMS @F6@
+0 @Ielizhillcarterbyrd@ INDI
+1 NAME Elizabeth Hill /Carter/
+2 GIVN Elizabeth Hill
+2 SURN Carter
+1 NAME Elizabeth Hill /Byrd/
+2 TYPE married
+1 SEX F
+1 DEAT
+2 DATE 1760
+1 EVEN Elizabeth Hill Carter marries William Byrd III
+2 TYPE Family
+2 DATE 1748
+2 PLAC Westover, Charles City Co., Va.
+3 MAP
+4 LATI N37.312
+4 LONG W77.149
+2 NOTE Origin of the Byrd–Farley line that later intersects the Corotoman Carters.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SWPBYRD3@
+3 QUAY 3
+1 NOTE Only daughter of John Carter (Secretary); first wife (m. 1748) of William Byrd III of Westover. Wikipedia calls her a daughter of Robert Carter I — contradicted by Encyclopedia Virginia, which is foll
+2 CONC owed here.
+2 CONT Confidence: conflicting. Line: farley. Project id: eliz_hill_carter_byrd.
+1 SOUR @SEVJC@
+2 QUAY 1
+1 SOUR @SWPBYRD3@
+2 QUAY 1
+1 FAMS @F7@
+1 FAMC @F14@
+2 PEDI birth
+0 @Ibyrd3@ INDI
+1 NAME William /Byrd/ III
+2 GIVN William
+2 SURN Byrd
+2 NSFX III
+1 SEX M
+1 BIRT
+2 DATE 1728
+1 DEAT
+2 DATE 1777
+1 EVEN Elizabeth Hill Carter marries William Byrd III
+2 TYPE Family
+2 DATE 1748
+2 PLAC Westover, Charles City Co., Va.
+3 MAP
+4 LATI N37.312
+4 LONG W77.149
+2 NOTE Origin of the Byrd–Farley line that later intersects the Corotoman Carters.
+2 SOUR @SEVJC@
+3 QUAY 3
+2 SOUR @SWPBYRD3@
+3 QUAY 3
+1 NOTE Of Westover; m. Elizabeth Hill Carter 1748. Charles Carter of Shirley was a trustee of his complicated estate.
+2 CONT Confidence: documented. Line: farley. Project id: byrd3.
+1 SOUR @SWPBYRD3@
+2 QUAY 3
+1 SOUR @SEVCC@
+2 QUAY 3
+1 FAMS @F7@
+0 @Igeorge@ INDI
+1 NAME George /Carter/
+2 GIVN George
+2 SURN Carter
+1 SEX M
+1 BIRT
+2 DATE 27 DEC 1761
+1 DEAT
+2 DATE 1788
+1 EVEN George Carter born
+2 TYPE Family
+2 DATE 27 DEC 1761
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Son of Charles and Mary Walker Carter.
+2 SOUR @SWTLELIA@
+3 QUAY 2
+2 SOUR @SWPCHC@
+3 QUAY 2
+1 EVEN George Carter marries Lelia Skipwith
+2 TYPE Family
+2 DATE ABT 1784
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Daughter of Sir Peyton Skipwith.
+2 SOUR @SWPCHC@
+3 QUAY 3
+2 SOUR @SWTLELIA@
+3 QUAY 3
+1 EVEN George Carter dies
+2 TYPE Family
+2 DATE 1788
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Leaves two young children; Corotoman descends to them.
+2 SOUR @SWPCHC@
+3 QUAY 3
+2 SOUR @SGARBER1910@
+3 QUAY 3
+1 NOTE Son of Charles Carter and Mary Walker Carter. Received Corotoman (per Garber/Robins). m. c.1784 Lelia Skipwith.
+2 CONT Confidence: documented. Line: direct. Project id: george.
+1 SOUR @SWPCHC@
+2 QUAY 3
+1 SOUR @SCARLTON1982@
+2 QUAY 3
+1 SOUR @SGARBER1910@
+2 QUAY 3
+1 SOUR @SWTLELIA@
+2 QUAY 3
+1 FAMC @F6@
+2 PEDI birth
+1 FAMS @F9@
+0 @Ilelia@ INDI
+1 NAME Lelia /Skipwith/
+2 GIVN Lelia
+2 SURN Skipwith
+1 NAME Lelia /Tucker/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1767
+1 DEAT
+2 DATE 1837
+1 EVEN George Carter marries Lelia Skipwith
+2 TYPE Family
+2 DATE ABT 1784
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Daughter of Sir Peyton Skipwith.
+2 SOUR @SWPCHC@
+3 QUAY 3
+2 SOUR @SWTLELIA@
+3 QUAY 3
+1 EVEN Lelia marries St. George Tucker
+2 TYPE Family
+2 DATE OCT 1791
+2 PLAC Williamsburg, Va.
+3 MAP
+4 LATI N37.271
+4 LONG W76.707
+2 NOTE Tucker becomes stepfather and adviser to the Corotoman heirs.
+2 SOUR @SWTLELIA@
+3 QUAY 3
+2 SOUR @SWMTUCKERCOLEMAN@
+3 QUAY 3
+1 EVEN St. George Tucker writes to Charles Carter on dividing Corotoman
+2 TYPE Land
+2 DATE 18 AUG 1812
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Catalog description: the Corotoman property and its division still to be made.
+2 SOUR @SWMTC1812@
+3 QUAY 2
+1 EVEN Cabell to Madison: 'Mrs. Tucker & my niece'
+2 TYPE Family
+2 DATE 3 AUG 1830
+2 PLAC Edgewood, Nelson Co., Va. (Cabell home, approx.)
+3 MAP
+4 LATI N37.680
+4 LONG W78.790
+2 NOTE The niece travelling with Lelia Tucker is unnamed; plausibly Rebecca.
+2 SOUR @SFOCABELL1830@
+3 QUAY 0
+1 EVEN Lelia Skipwith Carter Tucker dies
+2 TYPE Family
+2 DATE 1837
+2 PLAC Edgewood, Nelson Co., Va. (Cabell home, approx.)
+3 MAP
+4 LATI N37.680
+4 LONG W78.790
+2 NOTE Buried at Edgewood, Nelson Co.
+2 SOUR @SFAGLELIA@
+3 QUAY 2
+2 SOUR @SWTLELIA@
+3 QUAY 2
+2 SOUR @SWMTC1825@
+3 QUAY 2
+1 NOTE Daughter of Sir Peyton Skipwith and Anne Miller. m. (1) c.1784 George Carter; (2) Oct. 1791 St. George Tucker. Buried at Edgewood, Nelson Co. (per Find a Grave).
+2 CONT Confidence: documented. Line: direct. Project id: lelia.
+1 SOUR @SWPCHC@
+2 QUAY 3
+1 SOUR @SWTLELIA@
+2 QUAY 3
+1 SOUR @SFAGLELIA@
+2 QUAY 3
+1 SOUR @SWMTUCKERCOLEMAN@
+2 QUAY 3
+1 FAMS @F9@
+0 @Iedwardcloverland@ INDI
+1 NAME Edward /Carter/
+2 GIVN Edward
+2 SURN Carter
+1 SEX M
+1 BIRT
+2 DATE 1767
+1 DEAT
+2 DATE 1806
+1 EVEN Edward Carter of Cloverland: estate inventory
+2 TYPE Enslavement
+2 DATE 1806
+2 PLAC Cloverland, Prince William Co., Va. (approx.)
+3 MAP
+4 LATI N38.750
+4 LONG W77.550
+2 NOTE Enslaved people named and appraised (total $11,975 for the first section), Prince William Will Book I.
+2 SOUR @SGMUEDWARD1806@
+3 QUAY 3
+1 NOTE Brother of George; of Cloverland, Prince William Co.; his 1806 estate inventory (enslaved people named and appraised) survives.
+2 CONT Confidence: documented. Line: context. Project id: edward_cloverland.
+1 SOUR @SWPCHC@
+2 QUAY 3
+1 SOUR @SGMUEDWARD1806@
+2 QUAY 3
+1 FAMC @F6@
+2 PEDI birth
+0 @Iannehillcarterlee@ INDI
+1 NAME Ann Hill /Carter/
+2 GIVN Ann Hill
+2 SURN Carter
+1 NAME Ann Hill /Lee/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1773
+1 DEAT
+2 DATE 1829
+1 NOTE Half-sister of George (daughter of Charles Carter and Ann Butler Moore); m. 1793 Henry "Light-Horse Harry" Lee; mother of Robert E. Lee.
+2 CONT Confidence: documented. Line: context. Project id: anne_hill_carter_lee.
+1 SOUR @SEVCC@
+2 QUAY 3
+1 SOUR @SWPCHC@
+2 QUAY 3
+1 FAMC @F15@
+2 PEDI birth
+0 @Ielizhillbyrdfarley@ INDI
+1 NAME Elizabeth Hill /Byrd/
+2 GIVN Elizabeth Hill
+2 SURN Byrd
+1 NAME Elizabeth Hill /Farley/
+2 TYPE married
+1 SEX F
+1 NOTE Daughter of William Byrd III and Elizabeth Hill Carter; m. James Parke Farley of Antigua. Mother of the Farley sisters (Maria Byrd m. William Champe Carter; Rebecca Parke m. Richard Corbin; Elizabeth 
+2 CONC Carter m. Izard).
+2 CONT Confidence: reported. Line: farley. Project id: eliz_hill_byrd_farley.
+1 SOUR @SWULFECK1961@
+2 QUAY 2
+1 SOUR @SWPCORBIN@
+2 QUAY 2
+1 SOUR @SFAGEFIZARD@
+2 QUAY 2
+1 FAMC @F7@
+2 PEDI birth
+1 FAMS @F8@
+0 @Ijpfarley@ INDI
+1 NAME James Parke /Farley/
+2 GIVN James Parke
+2 SURN Farley
+1 SEX M
+1 NOTE Of Antigua; the 'Parke' name descends from the Daniel Parke family of Virginia and Antigua.
+2 CONT Confidence: reported. Line: farley. Project id: jp_farley.
+1 SOUR @SWULFECK1961@
+2 QUAY 2
+1 SOUR @SWPCORBIN@
+2 QUAY 2
+1 FAMS @F8@
+0 @Idrcharles@ INDI
+1 NAME Charles /Carter/
+2 GIVN Charles
+2 SURN Carter
+2 NPFX Dr.
+1 SEX M
+1 BIRT
+2 DATE 1786
+1 DEAT
+2 DATE 30 NOV 1825
+1 EVEN Charles Carter (later Dr.) born
+2 TYPE Family
+2 DATE 1786
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Son of George and Lelia; sister Mary Walker 'Polly' follows in 1788.
+2 SOUR @SREDBOOK@
+3 QUAY 3
+2 SOUR @SGENICHARLES1786@
+3 QUAY 3
+1 EVEN St. George Tucker writes to Charles Carter on dividing Corotoman
+2 TYPE Land
+2 DATE 18 AUG 1812
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Catalog description: the Corotoman property and its division still to be made.
+2 SOUR @SWMTC1812@
+3 QUAY 2
+1 EVEN Rebecca Parke Farley Carter born
+2 TYPE Family
+2 DATE BET 1816 AND 1818
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE WikiTree c. 1816; Geni 1818, Lancaster Co.
+2 SOUR @SWTCHC@
+3 QUAY 1
+2 SOUR @SGENICHARLES1786@
+3 QUAY 1
+1 EVEN Dr. Charles Carter dies at Corotoman; Rebecca orphaned
+2 TYPE Family
+2 DATE 30 NOV 1825
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Rebecca becomes heir of Corotoman.
+2 SOUR @SGENICHARLES1786@
+3 QUAY 2
+2 SOUR @SREDBOOK@
+3 QUAY 2
+2 SOUR @SWTLELIA@
+3 QUAY 2
+2 SOUR @SGARBER1910@
+3 QUAY 2
+1 EVEN Christ Church leased to the Episcopal Church
+2 TYPE Land
+2 DATE 1836
+2 PLAC Christ Church, Lancaster Co., Va.
+3 MAP
+4 LATI N37.652
+4 LONG W76.419
+2 NOTE The Red Book marks Dr. Charles Carter and Polly Cabell as the last of the family to own and live at Corotoman before this lease.
+2 SOUR @SREDBOOK@
+3 QUAY 3
+1 NOTE Son of George and Lelia. With his sister Polly, the last of the family to own and live at Corotoman. An 1812 letter from his stepfather St. George Tucker concerns the division of Corotoman. Garber/Rob
+2 CONC ins (1910) call this man 'Dr. George Carter' — the Red Book, Geni and WikiTree all give Charles.
+2 CONT Confidence: conflicting. Line: direct. Project id: dr_charles.
+1 SOUR @SREDBOOK@
+2 QUAY 1
+1 SOUR @SGENICHARLES1786@
+2 QUAY 1
+1 SOUR @SWMTC1812@
+2 QUAY 1
+1 SOUR @SGARBER1910@
+2 QUAY 1
+1 SOUR @SFAGLELIA@
+2 QUAY 1
+1 FAMC @F9@
+2 PEDI birth
+1 FAMS @F12@
+0 @Ipolly@ INDI
+1 NAME Mary Walker /Carter/
+2 GIVN Mary Walker
+2 SURN Carter
+2 NICK Polly
+1 NAME Mary Walker /Cabell/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1788
+1 DEAT
+2 DATE 1862
+1 EVEN Polly Carter marries Joseph C. Cabell
+2 TYPE Family
+2 DATE 1807
+2 PLAC Edgewood, Nelson Co., Va. (Cabell home, approx.)
+3 MAP
+4 LATI N37.680
+4 LONG W78.790
+2 SOUR @SWPCABELL@
+3 QUAY 3
+1 EVEN Sale of Carter's estate; Cabells oversee Corotoman
+2 TYPE Estate
+2 DATE 1826
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Accounts kept after the sale of Carter's estate in 1826 (VMHC); Cabell writes Tucker about the Corotoman corn crop (Jan. 1826).
+2 SOUR @SVMHCCABELL@
+3 QUAY 2
+2 SOUR @SWMTC1826@
+3 QUAY 2
+1 EVEN Christ Church leased to the Episcopal Church
+2 TYPE Land
+2 DATE 1836
+2 PLAC Christ Church, Lancaster Co., Va.
+3 MAP
+4 LATI N37.652
+4 LONG W76.419
+2 NOTE The Red Book marks Dr. Charles Carter and Polly Cabell as the last of the family to own and live at Corotoman before this lease.
+2 SOUR @SREDBOOK@
+3 QUAY 3
+1 EVEN Rebecca dies at the Sweet Springs; Corotoman to Polly Cabell
+2 TYPE Estate
+2 DATE (12 Oct., c. 1838–1839)
+2 PLAC Sweet Springs (now Monroe Co., W.Va.)
+3 MAP
+4 LATI N37.627
+4 LONG W80.239
+2 NOTE Dies unmarried; buried in Nelson County; leaves Corotoman to her aunt Polly Cabell.
+2 SOUR @SUVASWEETSPRINGS@
+3 QUAY 2
+2 SOUR @SGARBER1910@
+3 QUAY 2
+2 SOUR @SWTCHC@
+3 QUAY 2
+2 SOUR @SCABELLGRAVES@
+3 QUAY 2
+1 EVEN Corotoman leaves the Carter family
+2 TYPE Land
+2 DATE 1860
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Sold after Polly Cabell's death (1862 per Red Book dates; the Red Book timeline gives 1860 for the transfer). St. George Tucker is named by Garber/Robins as directing the sale — chronologically imposs
+3 CONC ible (d. 1827), so likely a later Tucker.
+2 SOUR @SREDBOOK@
+3 QUAY 1
+2 SOUR @SWPCOROTOMAN@
+3 QUAY 1
+2 SOUR @SGARBER1910@
+3 QUAY 1
+1 NOTE Daughter of George and Lelia; m. 1807 Joseph Carrington Cabell (UVA co-founder) of Edgewood, Nelson Co. Inherited Corotoman from her niece Rebecca ('Parke'); the last Carter owner. Corotoman left the 
+2 CONC family c. 1860 after her death.
+2 CONT Confidence: documented. Line: context. Project id: polly.
+1 SOUR @SREDBOOK@
+2 QUAY 3
+1 SOUR @SWPCABELL@
+2 QUAY 3
+1 SOUR @SGARBER1910@
+2 QUAY 3
+1 SOUR @SWPCOROTOMAN@
+2 QUAY 3
+1 FAMC @F9@
+2 PEDI birth
+1 FAMS @F10@
+0 @Ijccabell@ INDI
+1 NAME Joseph Carrington /Cabell/
+2 GIVN Joseph Carrington
+2 SURN Cabell
+1 SEX M
+1 BIRT
+2 DATE 1778
+1 DEAT
+2 DATE 1856
+1 EVEN Polly Carter marries Joseph C. Cabell
+2 TYPE Family
+2 DATE 1807
+2 PLAC Edgewood, Nelson Co., Va. (Cabell home, approx.)
+3 MAP
+4 LATI N37.680
+4 LONG W78.790
+2 SOUR @SWPCABELL@
+3 QUAY 3
+1 EVEN Sale of Carter's estate; Cabells oversee Corotoman
+2 TYPE Estate
+2 DATE 1826
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Accounts kept after the sale of Carter's estate in 1826 (VMHC); Cabell writes Tucker about the Corotoman corn crop (Jan. 1826).
+2 SOUR @SVMHCCABELL@
+3 QUAY 2
+2 SOUR @SWMTC1826@
+3 QUAY 2
+1 EVEN Cabell to Madison: 'Mrs. Tucker & my niece'
+2 TYPE Family
+2 DATE 3 AUG 1830
+2 PLAC Edgewood, Nelson Co., Va. (Cabell home, approx.)
+3 MAP
+4 LATI N37.680
+4 LONG W78.790
+2 NOTE The niece travelling with Lelia Tucker is unnamed; plausibly Rebecca.
+2 SOUR @SFOCABELL1830@
+3 QUAY 0
+1 EVEN Guardianship accounts of 'Miss Carter'
+2 TYPE Estate
+2 DATE 6 APR 1836
+2 PLAC Edgewood, Nelson Co., Va. (Cabell home, approx.)
+3 MAP
+4 LATI N37.680
+4 LONG W78.790
+2 NOTE Kept by Joseph C. Cabell (UVA Cabell family papers).
+2 SOUR @SUVACABELL@
+3 QUAY 2
+1 NOTE Husband of Polly Carter; kept the guardianship accounts of 'Miss Carter' (1836 item, UVA Cabell papers).
+2 CONT Confidence: documented. Line: context. Project id: jc_cabell.
+1 SOUR @SWPCABELL@
+2 QUAY 3
+1 SOUR @SUVACABELL@
+2 QUAY 3
+1 SOUR @SFOCABELL1830@
+2 QUAY 3
+1 FAMS @F10@
+0 @Imother@ INDI
+1 NAME Elizabeth Farley /Corbin/
+2 GIVN Elizabeth Farley
+2 SURN Corbin
+2 NOTE Maiden surname uncertain: Farley or Corbin (hypothesis). See docs/open-questions.md.
+1 NAME Elizabeth Farley /Carter/
+2 TYPE married
+1 SEX F
+1 EVEN Rebecca Parke Farley Carter born
+2 TYPE Family
+2 DATE BET 1816 AND 1818
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE WikiTree c. 1816; Geni 1818, Lancaster Co.
+2 SOUR @SWTCHC@
+3 QUAY 1
+2 SOUR @SGENICHARLES1786@
+3 QUAY 1
+1 NOTE Wife of Dr. Charles Carter and mother of Rebecca. Geni: 'Elizabeth Farley Carter'. Garber/Robins: 'a Miss Corbin'. Hypothesis: a daughter of Richard Corbin of Laneville and Rebecca Parke Farley (m. 17
+2 CONC 94) — which would explain both names and Rebecca being named for her grandmother. Not yet confirmed by any source.
+2 CONT Confidence: hypothesis. Line: farley. Project id: mother.
+1 SOUR @SGENICHARLES1786@
+2 QUAY 0
+1 SOUR @SGARBER1910@
+2 QUAY 0
+1 SOUR @SWPCORBIN@
+2 QUAY 0
+1 FAMC @F11@
+2 NOTE Parentage is a HYPOTHESIS of this project, not stated by any source. See docs/open-questions.md.
+2 PEDI birth
+1 FAMS @F12@
+0 @Irebeccacorbin@ INDI
+1 NAME Rebecca Parke /Farley/
+2 GIVN Rebecca Parke
+2 SURN Farley
+1 NAME Rebecca Parke /Corbin/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1773
+1 DEAT
+2 DATE 1822
+1 EVEN Rebecca Parke Farley marries Richard Corbin of Laneville
+2 TYPE Family
+2 DATE 1794
+2 PLAC Laneville, King and Queen Co., Va.
+3 MAP
+4 LATI N37.700
+4 LONG W76.900
+2 NOTE Granddaughter of William Byrd III and Elizabeth Hill Carter.
+2 SOUR @SWPCORBIN@
+3 QUAY 3
+1 NOTE Daughter of James Parke Farley and Elizabeth Hill Byrd; m. 1794 Richard Corbin (1771–1819) of Laneville, King and Queen Co. Possibly Rebecca Carter's grandmother and namesake (hypothesis).
+2 CONT Confidence: reported. Line: farley. Project id: rebecca_corbin.
+1 SOUR @SWPCORBIN@
+2 QUAY 2
+1 FAMC @F8@
+2 PEDI birth
+1 FAMS @F11@
+0 @Irichardcorbin@ INDI
+1 NAME Richard /Corbin/
+2 GIVN Richard
+2 SURN Corbin
+1 SEX M
+1 BIRT
+2 DATE 1771
+1 DEAT
+2 DATE 1819
+1 EVEN Rebecca Parke Farley marries Richard Corbin of Laneville
+2 TYPE Family
+2 DATE 1794
+2 PLAC Laneville, King and Queen Co., Va.
+3 MAP
+4 LATI N37.700
+4 LONG W76.900
+2 NOTE Granddaughter of William Byrd III and Elizabeth Hill Carter.
+2 SOUR @SWPCORBIN@
+3 QUAY 3
+1 NOTE Delegate; planter at Laneville, King and Queen Co.; 'at least 3 sons and 3 daughters'.
+2 CONT Confidence: documented. Line: farley. Project id: richard_corbin.
+1 SOUR @SWPCORBIN@
+2 QUAY 3
+1 FAMS @F11@
+0 @Irebecca@ INDI
+1 NAME Rebecca Parke Farley /Carter/
+2 GIVN Rebecca Parke Farley
+2 SURN Carter
+2 NICK Parke
+1 SEX F
+1 BIRT
+2 DATE BET 1816 AND 1818
+1 DEAT
+2 DATE BET 1838 AND 1839
+2 NOTE c. 1838–1839 (12 Oct., at the Sweet Springs)
+1 EVEN Rebecca Parke Farley Carter born
+2 TYPE Family
+2 DATE BET 1816 AND 1818
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE WikiTree c. 1816; Geni 1818, Lancaster Co.
+2 SOUR @SWTCHC@
+3 QUAY 1
+2 SOUR @SGENICHARLES1786@
+3 QUAY 1
+1 EVEN Dr. Charles Carter dies at Corotoman; Rebecca orphaned
+2 TYPE Family
+2 DATE 30 NOV 1825
+2 PLAC Corotoman, Lancaster Co., Va.
+3 MAP
+4 LATI N37.632
+4 LONG W76.433
+2 NOTE Rebecca becomes heir of Corotoman.
+2 SOUR @SGENICHARLES1786@
+3 QUAY 2
+2 SOUR @SREDBOOK@
+3 QUAY 2
+2 SOUR @SWTLELIA@
+3 QUAY 2
+2 SOUR @SGARBER1910@
+3 QUAY 2
+1 EVEN Cabell to Madison: 'Mrs. Tucker & my niece'
+2 TYPE Family
+2 DATE 3 AUG 1830
+2 PLAC Edgewood, Nelson Co., Va. (Cabell home, approx.)
+3 MAP
+4 LATI N37.680
+4 LONG W78.790
+2 NOTE The niece travelling with Lelia Tucker is unnamed; plausibly Rebecca.
+2 SOUR @SFOCABELL1830@
+3 QUAY 0
+1 EVEN Guardianship accounts of 'Miss Carter'
+2 TYPE Estate
+2 DATE 6 APR 1836
+2 PLAC Edgewood, Nelson Co., Va. (Cabell home, approx.)
+3 MAP
+4 LATI N37.680
+4 LONG W78.790
+2 NOTE Kept by Joseph C. Cabell (UVA Cabell family papers).
+2 SOUR @SUVACABELL@
+3 QUAY 2
+1 EVEN Rebecca dies at the Sweet Springs; Corotoman to Polly Cabell
+2 TYPE Estate
+2 DATE (12 Oct., c. 1838–1839)
+2 PLAC Sweet Springs (now Monroe Co., W.Va.)
+3 MAP
+4 LATI N37.627
+4 LONG W80.239
+2 NOTE Dies unmarried; buried in Nelson County; leaves Corotoman to her aunt Polly Cabell.
+2 SOUR @SUVASWEETSPRINGS@
+3 QUAY 2
+2 SOUR @SGARBER1910@
+3 QUAY 2
+2 SOUR @SWTCHC@
+3 QUAY 2
+2 SOUR @SCABELLGRAVES@
+3 QUAY 2
+1 NOTE Only child of Dr. Charles Carter; orphaned 1825; inherited Corotoman; her guardianship accounts were kept by her uncle Joseph C. Cabell. Died unmarried at the Sweet Springs on 12 October (year uncerta
+2 CONC in, c. 1838–39) and was buried in Nelson County; left Corotoman to her aunt Polly Cabell. King Carter's great-great-great-granddaughter by two proven paths (John → Charles; Charles of Cleve → Mary Wal
+2 CONC ker Carter).
+2 CONT Confidence: reported. Line: direct. Project id: rebecca.
+1 SOUR @SGARBER1910@
+2 QUAY 2
+1 SOUR @SUVASWEETSPRINGS@
+2 QUAY 2
+1 SOUR @SUVACABELL@
+2 QUAY 2
+1 SOUR @SWTLELIA@
+2 QUAY 2
+1 SOUR @SWTCHC@
+2 QUAY 2
+1 SOUR @SGENICHARLES1786@
+2 QUAY 2
+1 FAMC @F12@
+2 PEDI birth
+0 @F1@ FAM
+1 HUSB @Ijohn1@
+1 WIFE @Isarahludlow@
+1 CHIL @Irkc@
+1 MARR
+2 NOTE Confidence: documented
+0 @F2@ FAM
+1 WIFE @Ijuditharmistead@
+1 HUSB @Irkc@
+1 CHIL @Ijohnsec@
+1 MARR
+2 DATE 1688
+2 NOTE Confidence: documented
+0 @F3@ FAM
+1 WIFE @Ibettylandon@
+1 HUSB @Irkc@
+1 CHIL @Icharlescleve@
+1 MARR
+2 DATE ABT 1701
+2 NOTE Confidence: documented
+0 @F4@ FAM
+1 WIFE @Ielizabethhill@
+1 HUSB @Ijohnsec@
+1 CHIL @Icharlesshirley@
+1 MARR
+2 DATE 3 OCT 1723
+2 NOTE Confidence: documented
+0 @F5@ FAM
+1 HUSB @Icharlescleve@
+1 WIFE @Imarywalkersr@
+1 CHIL @Imarywalkercarter@
+1 MARR
+2 DATE 1728
+2 NOTE Confidence: documented
+0 @F6@ FAM
+1 HUSB @Icharlesshirley@
+1 WIFE @Imarywalkercarter@
+1 CHIL @Igeorge@
+1 CHIL @Iedwardcloverland@
+1 MARR
+2 DATE (mid-1750s)
+2 NOTE Confidence: documented
+0 @F7@ FAM
+1 HUSB @Ibyrd3@
+1 WIFE @Ielizhillcarterbyrd@
+1 CHIL @Ielizhillbyrdfarley@
+1 MARR
+2 DATE 1748
+2 NOTE Confidence: documented
+0 @F8@ FAM
+1 WIFE @Ielizhillbyrdfarley@
+1 HUSB @Ijpfarley@
+1 CHIL @Irebeccacorbin@
+1 MARR
+2 NOTE Confidence: reported
+0 @F9@ FAM
+1 HUSB @Igeorge@
+1 WIFE @Ilelia@
+1 CHIL @Idrcharles@
+1 CHIL @Ipolly@
+1 MARR
+2 DATE ABT 1784
+2 NOTE Confidence: documented
+0 @F10@ FAM
+1 HUSB @Ijccabell@
+1 WIFE @Ipolly@
+1 MARR
+2 DATE 1807
+2 NOTE Confidence: documented
+0 @F11@ FAM
+1 WIFE @Irebeccacorbin@
+1 HUSB @Irichardcorbin@
+1 CHIL @Imother@
+1 MARR
+2 DATE 1794
+2 NOTE Confidence: documented
+0 @F12@ FAM
+1 HUSB @Idrcharles@
+1 WIFE @Imother@
+1 CHIL @Irebecca@
+1 MARR
+2 NOTE Confidence: reported
+0 @F13@ FAM
+1 HUSB @Irkc@
+1 CHIL @Ilandon@
+0 @F14@ FAM
+1 HUSB @Ijohnsec@
+1 CHIL @Ielizhillcarterbyrd@
+0 @F15@ FAM
+1 HUSB @Icharlesshirley@
+1 CHIL @Iannehillcarterlee@
+0 @SEVRKC@ SOUR
+1 TITL Robert Carter (ca. 1664–1732)
+1 AUTH Edmund Berkeley Jr. and the Dictionary of Virginia Biography
+1 PUBL Encyclopedia Virginia, Virginia Humanities 2020-12-07
+1 ABBR EV-RKC
+1 NOTE Berkeley, Edmund, and the Dictionary of Virginia Biography. "Robert Carter (ca. 1664–1732)." Encyclopedia Virginia. Virginia Humanities, 7 Dec. 2020. https://encyclopediavirginia.org/entries/carter-ro
+2 CONC bert-ca-1664-1732/.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/encyclopedia-virginia/ev_carter-robert-ca-1664-1732.html
+1 WWW https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/
+0 @SEVJC@ SOUR
+1 TITL John Carter (1695 or 1696–1742)
+1 AUTH Emory G. Evans and the Dictionary of Virginia Biography
+1 PUBL Encyclopedia Virginia, Virginia Humanities 2020-12-07
+1 ABBR EV-JC
+1 NOTE Evans, Emory G., and the Dictionary of Virginia Biography. "John Carter (1695 or 1696–1742)." Encyclopedia Virginia. Virginia Humanities, 7 Dec. 2020. https://encyclopediavirginia.org/entries/carter-j
+2 CONC ohn-1695-or-1696-1742/.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/encyclopedia-virginia/ev_carter-john-1695-or-1696-1742.html
+1 WWW https://encyclopediavirginia.org/entries/carter-john-1695-or-1696-1742/
+0 @SEVCC@ SOUR
+1 TITL Charles Carter (1732–1806)
+1 AUTH Albert H. Tillson Jr. and the Dictionary of Virginia Biography
+1 PUBL Encyclopedia Virginia, Virginia Humanities 2020-12-07
+1 ABBR EV-CC
+1 NOTE Tillson, Albert H., Jr., and the Dictionary of Virginia Biography. "Charles Carter (1732–1806)." Encyclopedia Virginia. Virginia Humanities, 7 Dec. 2020. https://encyclopediavirginia.org/entries/carte
+2 CONC r-charles-1732-1806/.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/encyclopedia-virginia/ev_carter-charles-1732-1806.html
+1 WWW https://encyclopediavirginia.org/entries/carter-charles-1732-1806/
+0 @SEVLC@ SOUR
+1 TITL Landon Carter (1710–1778)
+1 AUTH Dictionary of Virginia Biography
+1 PUBL Encyclopedia Virginia, Virginia Humanities
+1 ABBR EV-LC
+1 NOTE "Landon Carter (1710–1778)." Encyclopedia Virginia. Virginia Humanities. https://encyclopediavirginia.org/entries/carter-landon-1710-1778/.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/encyclopedia-virginia/ev_carter-landon-1710-1778.html
+1 WWW https://encyclopediavirginia.org/entries/carter-landon-1710-1778/
+0 @SEVCAGE@ SOUR
+1 TITL Letter from Robert "King" Carter to William Cage (1724)
+1 AUTH Robert Carter
+1 PUBL Encyclopedia Virginia (primary document transcription) 1724
+1 ABBR EV-CAGE
+1 NOTE Carter, Robert. Letter to William Cage, 1724. Transcribed in Encyclopedia Virginia. Virginia Humanities. https://encyclopediavirginia.org/primary-documents/letter-from-robert-king-carter-to-william-ca
+2 CONC ge-1724/.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/encyclopedia-virginia/ev_letter-carter-to-cage-1724.html
+1 WWW https://encyclopediavirginia.org/primary-documents/letter-from-robert-king-carter-to-william-cage-1724/
+0 @SBERK@ SOUR
+1 TITL The Diary, Correspondence, and Papers of Robert "King" Carter of Virginia, 1701–1732
+1 AUTH Edmund Berkeley Jr. (ed.)
+1 PUBL Foundation for Historic Christ Church (originally University of Virginia Library) 2015-11-10 (rev.)
+1 ABBR BERK
+1 NOTE Berkeley, Edmund, Jr., ed. The Diary, Correspondence, and Papers of Robert "King" Carter of Virginia, 1701–1732. Foundation for Historic Christ Church, rev. 10 Nov. 2015. https://christchurch1735.org/
+2 CONC robert-king-carter-papers/.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/index.html
+2 CONT Mirrored: index.html (site directory, Brief Life, Northern Neck Proprietary, Brent Town, Wormeley estate essays), indexltrs.html (chronological letter index), html/ (individual letters, diary entries,
+2 CONC  will). Originals: Virginia Historical Society (letterbooks 1727–28) and UVA Small Special Collections (letterbooks 1728–31 and diary).
+1 WWW https://christchurch1735.org/robert-king-carter-papers/
+0 @SBERKNNP@ SOUR
+1 TITL Robert Carter and the Northern Neck Proprietary (essay)
+1 AUTH Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church 2015
+1 ABBR BERK-NNP
+1 NOTE Berkeley, Edmund, Jr. "Robert Carter and the Northern Neck Proprietary." In The Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/robert-king-carter-papers/.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/index.html
+1 WWW https://christchurch1735.org/robert-king-carter-papers/
+0 @SBERKWILL@ SOUR
+1 TITL Will of Robert Carter (1726, with codicils to 1730)
+1 AUTH Robert Carter
+1 PUBL Foundation for Historic Christ Church 1726–1730
+1 ABBR BERK-WILL
+1 NOTE Carter, Robert. Last will and testament, Aug. 1726, with codicils. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/robert-king-car
+2 CONC ter-papers/html/RCwill.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/RCwill.mod.html
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/RCwill.mod.html
+0 @SBERKSLAVES@ SOUR
+1 TITL List of the enslaved people in the inventory of Robert Carter's estate (1733)
+1 AUTH Robert Carter's executors
+1 PUBL Foundation for Historic Christ Church 1732–1733
+1 ABBR BERK-SLAVES
+1 NOTE Inventory of the estate of Robert Carter, list of slaves, 1733. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/robert-king-carter
+2 CONC -papers/html/C33slaves.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C33slaves.html
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C33slaves.html
+0 @SBERKJC1WILL@ SOUR
+1 TITL Will and codicils of John Carter I, 15 Sept. 1669 – 3 Jan. 1670 (probated 1 Feb. 1670; recorded 9 Jan. 1723)
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1669–1670
+1 ABBR BERK-JC1WILL
+1 NOTE Will of John Carter I, 15 Sept. 1669–3 Jan. 1670, Lancaster County. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/robert-king-ca
+2 CONC rter-papers/html/C23a09a.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C23a09a.mod.html
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C23a09a.mod.html
+0 @SBERKMARRIAGE1701@ SOUR
+1 TITL Marriage contract between Robert Carter and Elizabeth (Landon) Willis, 9 Apr. 1701
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1701-04-09
+1 ABBR BERK-MARRIAGE1701
+1 NOTE Marriage contract between Robert Carter and Elizabeth (Landon) Willis, 9 Apr. 1701. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.or
+2 CONC g/robert-king-carter-papers/html/C01d09a.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C01d09a.mod.html
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C01d09a.mod.html
+0 @SBERKPOA1721@ SOUR
+1 TITL Power of attorney from Thomas Lord Fairfax and William Cage to Robert Carter, 5 July 1721
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1721-07-05
+1 ABBR BERK-POA1721
+1 NOTE Power of attorney, Thomas Lord Fairfax and William Cage to Robert Carter, 5 July 1721. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735
+2 CONC .org/robert-king-carter-papers/html/C21g05b.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C21g05b.mod.html
+2 CONT Grants Carter near-unlimited power to administer the Northern Neck Proprietary, grant land in the proprietors' names and collect debts from Edmund Jenings; recites a 27 June 1720 indenture letting the
+2 CONC  proprietary to Carter for six years.
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C21g05b.mod.html
+0 @SBERKSHEN1729@ SOUR
+1 TITL Account of James Thomas for expenses of two survey trips to Shenandoah (1727–1729), receipted by Robert Carter 25 Nov. 1729
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1727-10-21 to 1729-11-25
+1 ABBR BERK-SHEN1729
+1 NOTE Account of James Thomas for expenses for two trips to Shenandoah, receipted 25 Nov. 1729. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1
+2 CONC 735.org/robert-king-carter-papers/html/C29k25a.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C29k25a.mod.html
+2 CONT Lists chain carriers, a marker, a pilot and an Indian interpreter (William Williams) — evidence of Carter's surveyors pushing into the Shenandoah Valley.
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C29k25a.mod.html
+0 @SBERKLLOYD1728@ SOUR
+1 TITL Account of Negroes belonging to the Lloyd estate, by overseer Richard Meeks, 16 Apr. 1728
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1728-04-16
+1 ABBR BERK-LLOYD1728
+1 NOTE Account of Negroes belonging to the Lloyd estate, by Richard Meeks, 16 Apr. 1728. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/
+2 CONC robert-king-carter-papers/html/C28d16c.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C28d16c.mod.html
+2 CONT Carter managed the estate of John Lloyd (widower of his niece Elizabeth); counts enslaved men, women, children and old people by quarter (144 total).
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C28d16c.mod.html
+0 @SBERKCOPPER1731@ SOUR
+1 TITL Indenture among Robert Carter, Robert Carter Jr., Charles Carter, John Carter and Judith Page, 4 Nov. 1731 (Frying Pan copper mine)
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1731-11-04
+1 ABBR BERK-COPPER1731
+1 NOTE Indenture among Robert Carter, Robert Carter Jr., Charles Carter, John Carter, and Judith Page, 4 Nov. 1731. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. ht
+2 CONC tps://christchurch1735.org/robert-king-carter-papers/html/C31k04a.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C31k04a.mod.html
+2 CONT Summarises the partners' finances in the Frying Pan copper mine and divides its lands into four parts.
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C31k04a.mod.html
+0 @SBERKINV@ SOUR
+1 TITL Inventory of Robert Carter's estate, November 1733
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1733-11
+1 ABBR BERK-INV
+1 NOTE Inventory of Robert Carter's estate, Nov. 1733. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/robert-king-carter-papers/html/C33
+2 CONC inven.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C33inven.mod.html
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C33inven.mod.html
+0 @SBERKDIARY@ SOUR
+1 TITL Robert Carter's diary, 1723–Jan. 1728
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1723–1728
+1 ABBR BERK-DIARY
+1 NOTE Carter, Robert. Diary, 1723–1728 (UVA Small Special Collections). Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/robert-king-cart
+2 CONC er-papers/html/CD1723.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/CD1723.mod.html
+2 CONT Separate files per year: CD1723, CD1724, CD1725, CD1726 (.mod.html) and CD1727-28.html.
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/CD1723.mod.html
+0 @SBERKOBIT@ SOUR
+1 TITL Robert Carter's obituaries and tombstone inscription, 1732 and later
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1732
+1 ABBR BERK-OBIT
+1 NOTE Obituaries and tombstone inscription of Robert Carter, 1732 and later. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/robert-king
+2 CONC -carter-papers/html/C32obit.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C32obit.html
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C32obit.html
+0 @SBERKPROCL1726@ SOUR
+1 TITL Proclamation by Robert Carter as President of the Council continuing all officers, 1 Aug. 1726
+1 AUTH Robert Carter et al.; ed. Edmund Berkeley Jr.
+1 PUBL Foundation for Historic Christ Church (Berkeley edition) 1726-08-01
+1 ABBR BERK-PROCL1726
+1 NOTE Proclamation by Robert Carter as President of the Council, 1 Aug. 1726. Transcribed in Berkeley, ed., Diary, Correspondence, and Papers of Robert "King" Carter. https://christchurch1735.org/robert-kin
+2 CONC g-carter-papers/html/C26i13a.mod.html.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/carter-papers-berkeley/html/C26i13a.mod.html
+1 WWW https://christchurch1735.org/robert-king-carter-papers/html/C26i13a.mod.html
+0 @SVMHB1898WILL1@ SOUR
+1 TITL Carter Papers [will of Robert Carter, pt. 1]
+1 AUTH ed. Virginia Historical Society
+1 PUBL Virginia Magazine of History and Biography 5, no. 4 1898-04
+1 ABBR VMHB-1898-WILL1
+1 NOTE "Carter Papers." Virginia Magazine of History and Biography 5, no. 4 (April 1898): 408–28. https://www.jstor.org/stable/4242092.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-4242092.pdf
+1 WWW https://archive.org/details/jstor-4242092
+0 @SVMHB1898WILL2@ SOUR
+1 TITL Carter Papers [will of Robert Carter, cont.]
+1 AUTH ed. Virginia Historical Society
+1 PUBL Virginia Magazine of History and Biography 6, no. 1 1898-07
+1 ABBR VMHB-1898-WILL2
+1 NOTE "Carter Papers." Virginia Magazine of History and Biography 6, no. 1 (July 1898): 1–22. https://www.jstor.org/stable/4242108.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-4242108.pdf
+1 WWW https://archive.org/details/jstor-4242108
+0 @SVMHB1898INV1@ SOUR
+1 TITL Carter Papers: An Inventory of all the Slaves and Personal Property of the Hon'ble Robert Carter
+1 AUTH ed. Virginia Historical Society
+1 PUBL Virginia Magazine of History and Biography 6, no. 2 1898-10
+1 ABBR VMHB-1898-INV1
+1 NOTE "Carter Papers." Virginia Magazine of History and Biography 6, no. 2 (October 1898): 145–52. https://www.jstor.org/stable/4242135.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-4242135.pdf
+1 WWW https://archive.org/details/jstor-4242135
+0 @SVMHB1899INV2@ SOUR
+1 TITL Carter Papers (Continued)
+1 AUTH ed. Virginia Historical Society
+1 PUBL Virginia Magazine of History and Biography 6, no. 3 1899-01
+1 ABBR VMHB-1899-INV2
+1 NOTE "Carter Papers (Continued)." Virginia Magazine of History and Biography 6, no. 3 (January 1899): 260–68. https://www.jstor.org/stable/4242161.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-4242161.pdf
+1 WWW https://archive.org/details/jstor-4242161
+0 @SVMHB1899INV3@ SOUR
+1 TITL Carter Papers (Continued) [inventory, cont.]
+1 AUTH ed. Virginia Historical Society
+1 PUBL Virginia Magazine of History and Biography 6, no. 4 1899-04
+1 ABBR VMHB-1899-INV3
+1 NOTE "Carter Papers (Continued)." Virginia Magazine of History and Biography 6, no. 4 (April 1899): 365–70. https://www.jstor.org/stable/4242185.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-4242185.pdf
+1 WWW https://archive.org/details/jstor-4242185
+0 @SVMHB1899INV4@ SOUR
+1 TITL Carter Papers (Concluded)
+1 AUTH ed. Virginia Historical Society
+1 PUBL Virginia Magazine of History and Biography 7, no. 1 1899-07
+1 ABBR VMHB-1899-INV4
+1 NOTE "Carter Papers (Concluded)." Virginia Magazine of History and Biography 7, no. 1 (July 1899): 64–68. https://www.jstor.org/stable/4242224.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-4242224.pdf
+1 WWW https://archive.org/details/jstor-4242224
+0 @SVMHB1898NOMINI@ SOUR
+1 TITL Carter [family register from the letter-books of Councillor Robert Carter]
+1 AUTH ed. Virginia Historical Society
+1 PUBL Virginia Magazine of History and Biography 6, no. 1 1898-07
+1 ABBR VMHB-1898-NOMINI
+1 NOTE "Carter." Virginia Magazine of History and Biography 6, no. 1 (July 1898): 88–90. https://www.jstor.org/stable/4242122.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-4242122.pdf
+2 CONT Collateral line (Robert Carter III of Nomini Hall).
+1 WWW https://archive.org/details/jstor-4242122
+0 @SWMQ1909WORMELEY@ SOUR
+1 TITL Robert Carter and the Wormeley Estate
+1 AUTH ed. Lyon G. Tyler
+1 PUBL William and Mary Quarterly, 1st ser., 17, no. 4 1909-04
+1 ABBR WMQ-1909-WORMELEY
+1 NOTE "Robert Carter and the Wormeley Estate." William and Mary Quarterly 17, no. 4 (April 1909): 252–64. https://www.jstor.org/stable/1915531.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-1915531.pdf
+1 WWW https://archive.org/details/jstor-1915531
+0 @SWMQ1898NN@ SOUR
+1 TITL The Northern Neck of Virginia
+1 AUTH ed. Lyon G. Tyler
+1 PUBL William and Mary Quarterly, 1st ser., 6, no. 4 1898-04
+1 ABBR WMQ-1898-NN
+1 NOTE "The Northern Neck of Virginia." William and Mary Quarterly 6, no. 4 (April 1898): 222–26. https://www.jstor.org/stable/1915885.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-1915885.pdf
+1 WWW https://archive.org/details/jstor-1915885
+0 @SVMHB1920NNBOUND@ SOUR
+1 TITL Documents Relating to the Boundaries of the Northern Neck
+1 AUTH ed. Virginia Historical Society
+1 PUBL Virginia Magazine of History and Biography 28, no. 4 1920-10
+1 ABBR VMHB-1920-NNBOUND
+1 NOTE "Documents Relating to the Boundaries of the Northern Neck." Virginia Magazine of History and Biography 28, no. 4 (October 1920): 297–318. https://www.jstor.org/stable/4243784.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-4243784.pdf
+1 WWW https://archive.org/details/jstor-4243784
+0 @SWMQ1899ARREST@ SOUR
+1 TITL Arrest of Col. John Carter, The Cavalier
+1 AUTH ed. Lyon G. Tyler
+1 PUBL William and Mary Quarterly, 1st ser. 1899
+1 ABBR WMQ-1899-ARREST
+1 NOTE "Arrest of Col. John Carter, The Cavalier." William and Mary Quarterly (1899). https://www.jstor.org/stable/1915796.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/journals/jstor-1915796.pdf
+2 CONT Concerns the immigrant John Carter (King Carter's father).
+1 WWW https://archive.org/details/jstor-1915796
+0 @SREDBOOK@ SOUR
+1 TITL The Red Book: A Guide to Historic Christ Church (Section V: The Carter Family; Corotoman; Robert Carter and Slavery)
+1 AUTH Foundation for Historic Christ Church
+1 PUBL Foundation for Historic Christ Church, Irvington, Va. 2016-12-01
+1 ABBR REDBOOK
+1 NOTE Foundation for Historic Christ Church. The Red Book: A Guide to Historic Christ Church. Irvington, Va., rev. 1 Dec. 2016. https://www.christchurch1735.org/images/Red_Book_Web.pdf.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/christ-church/Red_Book_Web.pdf
+2 CONT Text extract at sources/christ-church/red.txt. Key passages: Generation III children list; 'Last Residents of Corotoman' (Mary Walker Carter Cabell 1788–1862 and Dr. Charles Carter 1786–1825); Corotom
+2 CONC an timeline (sold out of family 1860); 734 enslaved people in the 1733 inventory; last section of original Corotoman estate sold 1863.
+1 WWW https://www.christchurch1735.org/images/Red_Book_Web.pdf
+0 @SDHRCOROTOMAN@ SOUR
+1 TITL Corotoman, 051-0034 (VLR 1969; NRHP 1970, ref. 70000805) — register page and nomination form
+1 AUTH Virginia Department of Historic Resources
+1 PUBL Virginia Department of Historic Resources 1969–1970 (page updated 2025)
+1 ABBR DHR-COROTOMAN
+1 NOTE Virginia Department of Historic Resources. "Corotoman, 051-0034." National Register of Historic Places nomination (ref. 70000805), 1970. https://www.dhr.virginia.gov/VLR_to_transfer/PDFNoms/051-0034_N
+2 CONC omination_REDACTED.pdf.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/dhr-nps/051-0034_Corotoman_NRHP_Nomination.pdf
+1 WWW https://www.dhr.virginia.gov/historic-registers/051-0034/
+0 @SDHRCHRISTCH@ SOUR
+1 TITL Christ Episcopal Church, Lancaster County, 051-0004
+1 AUTH Virginia Department of Historic Resources
+1 PUBL Virginia Department of Historic Resources
+1 ABBR DHR-CHRISTCH
+1 NOTE Virginia Department of Historic Resources. "Christ Episcopal Church, Lancaster County, 051-0004." https://www.dhr.virginia.gov/historic-registers/051-0004/.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/dhr-nps/dhr_051-0004_christ_church.html
+1 WWW https://www.dhr.virginia.gov/historic-registers/051-0004/
+0 @SGMUEDWARD1806@ SOUR
+1 TITL Inventory and appraisement of the estate of Edward Carter (of Cloverland), Prince William County Will Book I, pp. 321–324
+1 AUTH Prince William County Court; transcribed by the Probate Inventory project
+1 PUBL Roy Rosenzweig Center for History and New Media, George Mason University 1806-09-08 to 1806-10-30; recorded 1807-02-20
+1 ABBR GMU-EDWARD1806
+1 NOTE Inventory of the estate of Edward Carter, 8 Sept.–30 Oct. 1806, Prince William County Will Book I, 321–24. Transcription, Probate Inventory Database, Roy Rosenzweig Center for History and New Media, G
+2 CONC eorge Mason University. https://chnm.gmu.edu/probateinventory/pdfs/carter06.pdf.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/gmu-probate/carter06.pdf
+2 CONT Edward Carter (1767–1806) was a son of Charles Carter of Shirley and Mary Walker Carter, i.e. a brother of George Carter in the direct line. Lists enslaved people by name with appraised values.
+1 WWW https://chnm.gmu.edu/probateinventory/pdfs/carter06.pdf
+0 @SGMULANDON1801@ SOUR
+1 TITL Inventory of the estate of Landon Carter, Prince William County Will Book H, pp. 477–482
+1 AUTH Prince William County Court; transcribed by the Probate Inventory project
+1 PUBL Roy Rosenzweig Center for History and New Media, George Mason University 1801-07-06
+1 ABBR GMU-LANDON1801
+1 NOTE Inventory of the estate of Landon Carter, 6 July 1801, Prince William County Will Book H, 477–82. Transcription, Probate Inventory Database, RRCHNM, George Mason University. https://chnm.gmu.edu/proba
+2 CONC teinventory/pdfs/carter01.pdf.
+2 CONT Kind: primary. Access: downloaded.
+2 CONT Local copy: sources/gmu-probate/carter01.pdf
+2 CONT Collateral Carter line in Prince William County; kept for context, not in the direct line.
+1 WWW https://chnm.gmu.edu/probateinventory/pdfs/carter01.pdf
+0 @SGARBER1910@ SOUR
+1 TITL The Armistead Family, 1635–1910
+1 AUTH Virginia Armistead Garber
+1 PUBL Whittet & Shepperson, Richmond 1910
+1 ABBR GARBER-1910
+1 NOTE Garber, Virginia Armistead. The Armistead Family, 1635–1910. Richmond: Whittet & Shepperson, 1910, 31–34. https://archive.org/details/armisteadfamily100garb.
+2 CONT Kind: genealogy. Access: downloaded.
+2 CONT Local copy: sources/archive-org/armisteadfamily100garb_djvu.txt
+2 CONT Pp. 32–34 quote Sallie Nelson Robins's Richmond Times-Dispatch genealogical column on the descent of Corotoman: 'Dr. George Carter married a Miss Corbin, and had one daughter, Parke, who inherited Cor
+2 CONC otoman. She died unmarried, and left Corotoman to her aunt, Polly Cabell.' The given name 'Dr. George' conflicts with the Red Book's 'Dr. Charles Carter (1786–1825)'.
+1 WWW https://archive.org/details/armisteadfamily100garb
+0 @SGLENN1897@ SOUR
+1 TITL Some Colonial Mansions and Those Who Lived in Them, with Genealogies of the Various Families Mentioned [vol. 1] (chapter on Corotoman and the Carters)
+1 AUTH Thomas Allen Glenn (ed.)
+1 PUBL Henry T. Coates & Co., Philadelphia 1897
+1 ABBR GLENN-1897
+1 NOTE Glenn, Thomas Allen, ed. Some Colonial Mansions and Those Who Lived in Them. Philadelphia: Henry T. Coates, 1897. https://archive.org/details/somecolonialmans00glen.
+2 CONT Kind: genealogy. Access: downloaded.
+2 CONT Local copy: sources/archive-org/somecolonialmans00glen_djvu.txt
+1 WWW https://archive.org/details/somecolonialmans00glen
+0 @SWULFECK1961@ SOUR
+1 TITL Carter of Virginia: Queries from the Virginia Gazette, queries from other periodicals, abstracts of wills and deeds
+1 AUTH Dorothy Ford Wulfeck
+1 PUBL Naugatuck, Conn. 1961
+1 ABBR WULFECK-1961
+1 NOTE Wulfeck, Dorothy Ford. Carter of Virginia. Naugatuck, Conn., 1961. https://archive.org/details/carterofvirginia00wulf.
+2 CONT Kind: genealogy. Access: downloaded.
+2 CONT Local copy: sources/archive-org/carterofvirginia00wulf_djvu.txt
+2 CONT Abstract: 'Champe m. Maria Farley, b. after 1771, dau. of James Parke and Elizabeth Hill (Byrd) Farley.' Establishes the Byrd–Farley sisters' marriages into the Carter/Corbin circle.
+1 WWW https://archive.org/details/carterofvirginia00wulf
+0 @SPAGE1893@ SOUR
+1 TITL Genealogy of the Page Family in Virginia, 2nd ed.
+1 AUTH Richard Channing Moore Page
+1 PUBL Press of the Publishers' Printing Co., New York 1893
+1 ABBR PAGE-1893
+1 NOTE Page, Richard Channing Moore. Genealogy of the Page Family in Virginia. 2nd ed. New York, 1893. https://archive.org/details/genealogyofpagef00page.
+2 CONT Kind: genealogy. Access: downloaded.
+2 CONT Local copy: sources/archive-org/genealogyofpagef00page_djvu.txt
+2 CONT Collateral: Judith Carter (King Carter's daughter) m. Mann Page I of Rosewell.
+1 WWW https://archive.org/details/genealogyofpagef00page
+0 @SWPRKC@ SOUR
+1 TITL Robert Carter I
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-RKC
+1 NOTE "Robert Carter I." Wikipedia. Accessed 30 Nov. 2026. https://en.wikipedia.org/wiki/Robert_Carter_I.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Robert_Carter_I.wiki
+1 WWW https://en.wikipedia.org/wiki/Robert_Carter_I
+0 @SWPJC@ SOUR
+1 TITL John Carter (Virginia colonial secretary)
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-JC
+1 NOTE "John Carter (Virginia colonial secretary)." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_John_Carter_(Virginia_colonial_secretary).wiki
+1 WWW https://en.wikipedia.org/wiki/John_Carter_(Virginia_colonial_secretary)
+0 @SWPCHC@ SOUR
+1 TITL Charles Hill Carter
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-CHC
+1 NOTE "Charles Hill Carter." Wikipedia. Accessed 30 Nov. 2026. https://en.wikipedia.org/wiki/Charles_Hill_Carter.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Charles_Hill_Carter.wiki
+2 CONT Children of Charles and Mary Walker Carter, citing Florence Tyler Carlton (1982), pp. 14, 38, 41–45, 441: George (1761–1788) m. Lelia, dau. of Sir Peyton Skipwith.
+1 WWW https://en.wikipedia.org/wiki/Charles_Hill_Carter
+0 @SWPCCC@ SOUR
+1 TITL Charles Carter (of Cleve)
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-CCC
+1 NOTE "Charles Carter (of Cleve)." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Charles_Carter_(of_Cleve).wiki
+1 WWW https://en.wikipedia.org/wiki/Charles_Carter_(of_Cleve)
+0 @SWPCOROTOMAN@ SOUR
+1 TITL Corotoman
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-COROTOMAN
+1 NOTE "Corotoman." Wikipedia. Accessed 30 Nov. 2026. https://en.wikipedia.org/wiki/Corotoman.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Corotoman.wiki
+1 WWW https://en.wikipedia.org/wiki/Corotoman
+0 @SWPSHIRLEY@ SOUR
+1 TITL Shirley Plantation
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-SHIRLEY
+1 NOTE "Shirley Plantation." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Shirley_Plantation.wiki
+1 WWW https://en.wikipedia.org/wiki/Shirley_Plantation
+0 @SWPBYRD3@ SOUR
+1 TITL William Byrd III
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-BYRD3
+1 NOTE "William Byrd III." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_William_Byrd_III.wiki
+2 CONT States Byrd m. Elizabeth Hill Carter in 1748 but calls her a daughter of Robert Carter I; Encyclopedia Virginia (EV-JC) makes her John Carter's daughter, which is followed here.
+1 WWW https://en.wikipedia.org/wiki/William_Byrd_III
+0 @SWPCABELL@ SOUR
+1 TITL Joseph Carrington Cabell
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-CABELL
+1 NOTE "Joseph Carrington Cabell." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Joseph_Carrington_Cabell.wiki
+1 WWW https://en.wikipedia.org/wiki/Joseph_Carrington_Cabell
+0 @SWPCORBIN@ SOUR
+1 TITL Richard Corbin (delegate)
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-CORBIN
+1 NOTE "Richard Corbin (delegate)." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Richard_Corbin_(delegate).wiki
+2 CONT Richard Corbin (1771–1819) of Laneville m. Rebecca Farley of Antigua, daughter of James Parke Farley and granddaughter of William Byrd III; 'at least 3 sons and 3 daughters'.
+1 WWW https://en.wikipedia.org/wiki/Richard_Corbin_(delegate)
+0 @SWPCHRISTCH@ SOUR
+1 TITL Christ Church (Lancaster County, Virginia)
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-CHRISTCH
+1 NOTE "Christ Church (Lancaster County, Virginia)." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Christ_Church_(Lancaster_County,_Virginia).wiki
+1 WWW https://en.wikipedia.org/wiki/Christ_Church_(Lancaster_County,_Virginia)
+0 @SWPNNP@ SOUR
+1 TITL Northern Neck Proprietary
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-NNP
+1 NOTE "Northern Neck Proprietary." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Northern_Neck_Proprietary.wiki
+1 WWW https://en.wikipedia.org/wiki/Northern_Neck_Proprietary
+0 @SWPNANZATICO@ SOUR
+1 TITL Nanzatico (King George, Virginia)
+1 AUTH Wikipedia contributors
+1 PUBL Wikipedia 2026-11-30 (retrieved)
+1 ABBR WP-NANZATICO
+1 NOTE "Nanzatico (King George, Virginia)." Wikipedia. Accessed 30 Nov. 2026.
+2 CONT Kind: secondary. Access: downloaded.
+2 CONT Local copy: sources/wikipedia/wp_Nanzatico_(King_George,_Virginia).wiki
+1 WWW https://en.wikipedia.org/wiki/Nanzatico_(King_George,_Virginia)
+0 @SCARLTON1982@ SOUR
+1 TITL A Genealogy of the Known Descendants of Robert Carter of Corotoman
+1 AUTH Florence Tyler Carlton
+1 PUBL Foundation for Historic Christ Church, Irvington, Va. 1982
+1 ABBR CARLTON-1982
+1 NOTE Carlton, Florence Tyler. A Genealogy of the Known Descendants of Robert Carter of Corotoman. Irvington, Va.: Foundation for Historic Christ Church, 1982.
+2 CONT Kind: genealogy. Access: link-only.
+2 CONT The standard descendant genealogy; in copyright, not online. Cited via WP-CHC (pp. 14, 38, 41–45, 441). Consult in print to resolve the Dr. Charles Carter marriage question.
+1 WWW https://lccn.loc.gov/83081512
+0 @SWRIGHT1940@ SOUR
+1 TITL Letters of Robert Carter, 1720–1727: The Commercial Interests of a Virginia Gentleman
+1 AUTH Louis B. Wright (ed.)
+1 PUBL Huntington Library, San Marino, Calif. 1940
+1 ABBR WRIGHT-1940
+1 NOTE Wright, Louis B., ed. Letters of Robert Carter, 1720–1727: The Commercial Interests of a Virginia Gentleman. San Marino, Calif.: Huntington Library, 1940.
+2 CONT Kind: primary. Access: link-only.
+2 CONT Archive.org copy is controlled lending (download refused).
+1 WWW https://archive.org/details/lettersofrobertc0000loui
+0 @SBROWN2001@ SOUR
+1 TITL Robert "King" Carter: Builder of Christ Church
+1 AUTH Katharine L. Brown
+1 PUBL Foundation for Historic Christ Church 2001 (rev. 2010)
+1 ABBR BROWN-2001
+1 NOTE Brown, Katharine L. Robert "King" Carter: Builder of Christ Church. Irvington, Va.: Foundation for Historic Christ Church, 2001.
+2 CONT Kind: secondary. Access: link-only.
+1 WWW https://archive.org/details/robertkingcarter0000brow
+0 @SDOWDEY1969@ SOUR
+1 TITL The Virginia Dynasties: The Emergence of "King" Carter and the Golden Age
+1 AUTH Clifford Dowdey
+1 PUBL Little, Brown, Boston 1969
+1 ABBR DOWDEY-1969
+1 NOTE Dowdey, Clifford. The Virginia Dynasties: The Emergence of "King" Carter and the Golden Age. Boston: Little, Brown, 1969.
+2 CONT Kind: secondary. Access: link-only.
+1 WWW https://archive.org/details/virginiadynastie00dowd
+0 @SHUNTBROCKNNP@ SOUR
+1 TITL Brock Collection: Fairfax Proprietary papers, 1675–1843 (incl. Robert Carter letterbook 1720–1721; Northern Neck land grants)
+1 AUTH Huntington Library
+1 PUBL Huntington Library (described in SNAC) 1675–1843
+1 ABBR HUNT-BROCK-NNP
+1 NOTE Fairfax Proprietary papers, 1675–1843. Brock Collection, Huntington Library, San Marino, Calif.
+2 CONT Kind: primary. Access: link-only.
+1 WWW https://snaccooperative.org/vocab_administrator/resources/7088248
+0 @SLVANNGRANTS@ SOUR
+1 TITL Northern Neck Grants and Surveys, 1690–1874 (online index) / Land Office Patents and Grants
+1 AUTH Library of Virginia
+1 PUBL Library of Virginia, Richmond 1690–1874
+1 ABBR LVA-NNGRANTS
+1 NOTE Northern Neck Grants and Surveys, 1690–1874. Library of Virginia, Richmond.
+2 CONT Kind: primary. Access: link-only.
+2 CONT Search grantee 'Carter, Robert' for the individual grants Carter issued to himself and his children as proprietary agent (1702–1711, 1722–1732). Print abstracts: Gertrude E. Gray, Virginia Northern Ne
+2 CONC ck Land Grants (1987–88); Peggy S. Joyner, Abstracts of Virginia's Northern Neck Warrants & Surveys. Microfilm: FamilySearch catalog 414338.
+1 WWW https://lva-virginia.libguides.com/land-grants/home
+0 @SFSNNGRANTS@ SOUR
+1 TITL Northern Neck grants, 1690–1862; index, Northern Neck grants, 1690–1874 (microfilm)
+1 AUTH Virginia Land Office
+1 PUBL FamilySearch catalog 1690–1874
+1 ABBR FS-NNGRANTS
+1 NOTE Virginia. Land Office. Northern Neck grants, 1690–1862. Microfilm. FamilySearch catalog 414338.
+2 CONT Kind: primary. Access: link-only.
+1 WWW https://www.familysearch.org/en/search/catalog/414338
+0 @SWMTUCKERCOLEMAN@ SOUR
+1 TITL Tucker-Coleman Papers, 1770–1907
+1 AUTH William & Mary Special Collections Research Center
+1 PUBL Swem Library, William & Mary 1770–1907
+1 ABBR WM-TUCKERCOLEMAN
+1 NOTE Tucker-Coleman Papers. Special Collections Research Center, Swem Library, College of William & Mary.
+2 CONT Kind: primary. Access: blocked.
+2 CONT St. George Tucker's second wife was Lelia (Skipwith) Carter; contains letters of Charles Carter, Mary Walker (Carter) Cabell and Joseph C. Cabell about Corotoman.
+1 WWW https://scrcguides.libraries.wm.edu/repositories/2/resources/9703
+0 @SWMTC1812@ SOUR
+1 TITL St. George Tucker (1752–1827), Williamsburg, to Charles Carter, 1812 August 18
+1 AUTH St. George Tucker
+1 PUBL Tucker-Coleman Papers, W&M SCRC 1812-08-18
+1 ABBR WM-TC-1812
+1 NOTE St. George Tucker to Charles Carter, 18 Aug. 1812. Tucker-Coleman Papers, SCRC, College of William & Mary.
+2 CONT Kind: primary. Access: blocked.
+2 CONT Per catalog description (seen via search excerpt): discusses the Corotoman property and the division of it still to be made.
+1 WWW https://scrcguides.libraries.wm.edu/repositories/2/archival_objects/601277
+0 @SWMTC1826@ SOUR
+1 TITL Joseph C. Cabell, Richmond, to St. George Tucker, 1826 January 12
+1 AUTH Joseph C. Cabell
+1 PUBL Tucker-Coleman Papers, W&M SCRC 1826-01-12
+1 ABBR WM-TC-1826
+1 NOTE Joseph C. Cabell to St. George Tucker, 12 Jan. 1826. Tucker-Coleman Papers, SCRC, College of William & Mary.
+2 CONT Kind: primary. Access: blocked.
+2 CONT Per catalog description (seen via search excerpt): mentions the Corotoman corn crop; one 1826 item has a note added by Mary Walker (Carter) Cabell.
+1 WWW https://scrcguides.libraries.wm.edu/repositories/2/archival_objects/603400
+0 @SWMTC1825@ SOUR
+1 TITL Lelia (Skipwith) Carter Tucker, Norfolk, to Mrs. Cornelia L. Littlefield, 1825 May 11
+1 AUTH Lelia Skipwith Carter Tucker
+1 PUBL Tucker-Coleman Papers, W&M SCRC 1825-05-11
+1 ABBR WM-TC-1825
+1 NOTE Lelia (Skipwith) Carter Tucker to Cornelia L. Littlefield, 11 May 1825. Tucker-Coleman Papers, SCRC, College of William & Mary.
+2 CONT Kind: primary. Access: blocked.
+1 WWW https://scrcguides.libraries.wm.edu/repositories/2/archival_objects/603272
+0 @SUVACABELL@ SOUR
+1 TITL Papers of the Joseph Carrington Cabell Family, 1790–1890 (c. 4,200 items)
+1 AUTH Albert and Shirley Small Special Collections Library, University of Virginia
+1 PUBL University of Virginia Library 1783–1887
+1 ABBR UVA-CABELL
+1 NOTE Papers of the Joseph Carrington Cabell Family, 1790–1890. Albert and Shirley Small Special Collections Library, University of Virginia, Charlottesville.
+2 CONT Kind: primary. Access: blocked.
+2 CONT Per catalog description (seen via search excerpt): correspondence covers plantation life at Corotoman and Liberty Hall; an item dated 6 Apr. 1836 discusses 'the guardianship accounts of Miss Carter, k
+2 CONC ept by Joseph Cabell' — very likely Rebecca Parke Farley Carter (orphaned 1825). Gift of Robert Self, Wingina, 2001.
+1 WWW https://small.library.virginia.edu/collections/featured/the-cabell-family-papers-2/digital-archive/papers-jc-cabell-family/
+0 @SVMHCCABELL@ SOUR
+1 TITL Guide for researchers: Cabell Family
+1 AUTH Virginia Museum of History & Culture
+1 PUBL VMHC
+1 ABBR VMHC-CABELL
+1 NOTE Virginia Museum of History & Culture. "Cabell Family" research guide. https://virginiahistory.org/research/research-resources/guides-researchers/cabell-family-currie-lydia-g-hinckley.
+2 CONT Kind: secondary. Access: link-only.
+2 CONT Per search excerpt: includes accounts kept after the sale of Carter's estate in 1826 (i.e., Dr. Charles Carter's estate).
+1 WWW https://virginiahistory.org/research/research-resources/guides-researchers/cabell-family-currie-lydia-g-hinckley
+0 @SFOCABELL1830@ SOUR
+1 TITL Joseph C. Cabell to James Madison, 3 August 1830
+1 AUTH Joseph C. Cabell
+1 PUBL Founders Online, National Archives 1830-08-03
+1 ABBR FO-CABELL-1830
+1 NOTE Joseph C. Cabell to James Madison, 3 Aug. 1830. Founders Online, National Archives. https://founders.archives.gov/documents/Madison/99-02-02-2118.
+2 CONT Kind: primary. Access: blocked.
+2 CONT Per search excerpt: mentions 'Mrs. Tucker & my niece' being with them in the upper country; the niece is unnamed but is plausibly Rebecca.
+1 WWW https://founders.archives.gov/documents/Madison/99-02-02-2118
+0 @SUVASWEETSPRINGS@ SOUR
+1 TITL Sweet Springs (exhibit page, Historical Collections, Claude Moore Health Sciences Library)
+1 AUTH University of Virginia Health Sciences Library
+1 PUBL University of Virginia
+1 ABBR UVA-SWEETSPRINGS
+1 NOTE "Sweet Springs." Historical Collections exhibit, Claude Moore Health Sciences Library, University of Virginia. https://exhibits.hsl.virginia.edu/springs/sweet/index.html.
+2 CONT Kind: secondary. Access: blocked.
+2 CONT Per search excerpt: quotes a newspaper death notice — Rebecca Parke Farley Carter died at the Sweet Springs on 12 October and was buried in Nelson County. Year not shown in the excerpt. Host did not r
+2 CONC esolve (DNS) during collection.
+1 WWW https://exhibits.hsl.virginia.edu/springs/sweet/index.html
+0 @SWTLELIA@ SOUR
+1 TITL Lelia (Skipwith) Tucker (1767–1837)
+1 AUTH WikiTree contributors
+1 PUBL WikiTree
+1 ABBR WT-LELIA
+1 NOTE "Lelia (Skipwith) Tucker (1767–1837)." WikiTree. https://www.wikitree.com/wiki/Skipwith-167.
+2 CONT Kind: genealogy. Access: blocked.
+2 CONT Per search excerpt: m. George Carter c. 1784; m. St. George Tucker Oct. 1791; describes Rebecca as orphaned daughter of Lelia's deceased son Charles in a property division.
+1 WWW https://www.wikitree.com/wiki/Skipwith-167
+0 @SWTCHC@ SOUR
+1 TITL Charles Hill Carter (1732–abt. 1806)
+1 AUTH WikiTree contributors
+1 PUBL WikiTree
+1 ABBR WT-CHC
+1 NOTE "Charles Hill Carter (1732–abt.1806)." WikiTree. https://www.wikitree.com/wiki/Carter-1793.
+2 CONT Kind: genealogy. Access: blocked.
+2 CONT Per search excerpt: gives Rebecca Parke Farley Carter as c. 1816 – c. 1839.
+1 WWW https://www.wikitree.com/wiki/Carter-1793
+0 @SGENICHARLES1786@ SOUR
+1 TITL Charles Carter (1786–1825)
+1 AUTH Geni contributors
+1 PUBL Geni.com
+1 ABBR GENI-CHARLES1786
+1 NOTE "Charles Carter (1786–1825)." Geni. https://www.geni.com/people/Charles-Carter/6000000001180223620.
+2 CONT Kind: genealogy. Access: blocked.
+2 CONT Per search excerpt: b. and d. Corotoman; d. 30 Nov. 1825; son of George Carter of Corotoman and Lelia (Skipwith) Carter Tucker; husband of Elizabeth Farley Carter; father of Rebecca Parke Farley Carte
+2 CONC r b. 1818, Lancaster Co. Also lists a conflicting wife 'Elizabeth Carter (born Smith)'.
+1 WWW https://www.geni.com/people/Charles-Carter/6000000001180223620
+0 @SFAGLELIA@ SOUR
+1 TITL Lelia Skipwith Carter Tucker (1767–1837), Find a Grave memorial 58167898
+1 AUTH Find a Grave contributors
+1 PUBL Find a Grave
+1 ABBR FAG-LELIA
+1 NOTE "Lelia Skipwith Carter Tucker (1767–1837)." Find a Grave, memorial 58167898.
+2 CONT Kind: genealogy. Access: link-only.
+2 CONT Per search excerpt: buried at Edgewood (Cabell) cemetery, Nelson County.
+1 WWW https://www.findagrave.com/memorial/58167898/oratrix-lelia-carter_tucker
+0 @SFAGEFIZARD@ SOUR
+1 TITL Elizabeth Carter Farley Izard (1772–1826), Find a Grave memorial 90144324
+1 AUTH Find a Grave contributors
+1 PUBL Find a Grave
+1 ABBR FAG-EFIZARD
+1 NOTE "Elizabeth Carter Farley Izard (1772–1826)." Find a Grave, memorial 90144324.
+2 CONT Kind: genealogy. Access: link-only.
+2 CONT A daughter of James Parke Farley of Antigua; shows that the Farley daughter named Elizabeth married Izard, so she cannot be Dr. Charles Carter's wife.
+1 WWW https://www.findagrave.com/memorial/90144324/elizabeth-carter-izard
+0 @SCABELLGRAVES@ SOUR
+1 TITL Cabell Family Graveyards (cites William Cabell Moore, 'The Graves at Edgewood in Nelson County, Va.', 1957)
+1 AUTH Cabell Family Society
+1 PUBL cabell.com
+1 ABBR CABELL-GRAVES
+1 NOTE Cabell Family Society. "Cabell Family Graveyards." https://cabell.com/graveyards/.
+2 CONT Kind: genealogy. Access: link-only.
+1 WWW https://cabell.com/graveyards/
+0 @SBLOGJOHNTOCARTER@ SOUR
+1 TITL Carter Family from John to Carter: Col. John CARTER (1613–1669)
+1 AUTH blog
+1 PUBL Blogspot 2012-07
+1 ABBR BLOG-JOHNTOCARTER
+1 NOTE "Col. John CARTER (1613–1669)." Carter Family from John to Carter (blog), July 2012.
+2 CONT Kind: genealogy. Access: link-only.
+2 CONT Transcribes the Garber/Robins passage on the descent of Corotoman; used only to locate GARBER-1910.
+1 WWW https://carterfamilyfromjohntocarter.blogspot.com/2012/07/col-john-carter-1613-1669.html
+0 @SCVPCC@ SOUR
+1 TITL Charles Carter (1732–1806) [portrait record]
+1 AUTH Colonial Virginia Portraits
+1 PUBL Colonial Virginia Portraits project
+1 ABBR CVP-CC
+1 NOTE "Charles Carter (1732–1806)." Colonial Virginia Portraits. https://colonialvirginiaportraits.org/portrait/charles-carter-1732-1806/.
+2 CONT Kind: secondary. Access: link-only.
+1 WWW https://colonialvirginiaportraits.org/portrait/charles-carter-1732-1806/
+0 @SDVB3@ SOUR
+1 TITL Dictionary of Virginia Biography, vol. 3 (Caperton–Daniels)
+1 AUTH Sara B. Bearss et al. (eds.)
+1 PUBL Library of Virginia, Richmond 2006
+1 ABBR DVB-3
+1 NOTE Bearss, Sara B., et al., eds. Dictionary of Virginia Biography. Vol. 3. Richmond: Library of Virginia, 2006.
+2 CONT Kind: secondary. Access: link-only.
+2 CONT Print source of the EV-RKC, EV-JC and EV-CC entries (John Carter 73–75; Charles Carter 57–59).
+1 WWW https://www.lva.virginia.gov/collections/dvb/
+0 TRLR

@@ -1,0 +1,116 @@
+{{Short description|American politician}}
+{{Use American English|date=July 2026}}
+{{Use mdy dates|date=March 2026}}
+{{Infobox officeholder
+ | honorific_prefix = [[The Honorable]]
+ | name             = 
+ | honorific_suffix = 
+ | image            = Hon. Joseph Carrington Cabell LCCN2003688683 (cropped).jpg
+ | alt              = 
+ | caption          = 
+ | state_delegate   = Virginia
+ | district         = [[Nelson County, Virginia|Nelson County]]
+ | term_start       = 1831
+ | term_end         = 1835
+ | predecessor      = <!--Can be repeated up to 16 times by adding a number, start at 3-->
+ | successor        = <!--Can be repeated up to 16 times by adding a number, start at 3-->
+ | prior_term       = 1808–1810
+
+ | state_senate2 = Virginia
+ | district2     = <!--Can be repeated up to eight times by appending 2, 3, etc-->
+ | term_start2   = 1810
+ | term_end2     = 1829
+ | predecessor2  = <!--Can be repeated up to eight times by appending 2, 3, etc-->
+ | successor2    = <!--Can be repeated up to eight times by appending 2, 3, etc-->
+ | prior_term2   =
+
+ | pronunciation   = 
+ | birth_name      = <!-- only use if different from name -->
+ | birth_date      = {{Birth date|1778|12|28}}
+ | birth_place     = [[Amherst County, Virginia]]
+ | death_date      = {{Death date and age|1856|02|05|1778|12|28}}
+ | death_place     = [[Nelson County, Virginia]]
+ | death_cause     = <!-- should only be included when the cause of death has significance for the subject's notability -->
+ | resting_place   = 
+ | resting_place_coordinates = 
+ | citizenship     = <!-- use only when necessary per [[WP:INFONAT]] -->
+ | party           = 
+ | other_party     = <!--For additional political affiliations-->
+ | height          = <!-- "X cm", "X m"  or "X ft Y in" plus optional reference (conversions are automatic) -->
+ | spouse          = {{marriage|Mary Walker Carter|1807}}
+ | partner         = <!--For those with a domestic partner and not married-->
+ | relations       = 
+ | children        = 
+ | parents         = <!-- overrides mother and father parameters -->
+ | mother          = <!-- may be used (optionally with father parameter) in place of parents parameter (displays "Parent(s)" as label) -->
+ | father          = <!-- may be used (optionally with mother parameter) in place of parents parameter (displays "Parent(s)" as label) -->
+ | relatives       = 
+ | education       = 
+ | alma_mater      = 
+ | occupation      = 
+ | profession      = 
+ | known_for       = 
+ | salary          = 
+ | cabinet         = 
+ | committees      = 
+ | portfolio       = 
+ | awards          = <!-- For civilian awards - appears as "Awards" if |mawards= is not set -->
+ | blank1          = 
+ | data1           = 
+ | blank2          = 
+ | data2           = 
+ | blank3          = 
+ | data3           = 
+ | blank4          = 
+ | data4           = 
+ | blank5          = 
+ | data5           = 
+ | signature       = 
+ | signature_alt   = 
+ | signature_size  = 
+ | website         = 
+ | nickname        = 
+<!--Military service-->
+ | allegiance      = 
+ | branch          = 
+ | service_years   = 
+ | rank            = 
+ | unit            = 
+ | commands        = 
+ | battles         = 
+ | mawards         = <!-- for military awards - appears as "Awards" if |awards= is not set -->
+ | military_blank1 = 
+ | military_data1  = 
+ | military_blank2 = 
+ | military_data2  = 
+ | military_blank3 = 
+ | military_data3  = 
+ | military_blank4 = 
+ | military_data4  = 
+ | military_blank5 = 
+ | military_data5  = 
+<!--Embedded templates / Footnotes-->
+ | module          = 
+ | module2         = 
+ | module3         = 
+ | module4         = 
+ | module5         = 
+ | footnotes       = 
+}}
+
+'''Joseph Carrington Cabell''' (1778–1856) was an American politician. He was member of the [[Virginia House of Delegates]] from 1808 to 1810 and 1831 to 1835 and the [[Senate of Virginia]] from 1810 to 1829.<ref>{{Cite web|url=https://small.library.virginia.edu/collections/featured/the-cabell-family-papers-2/biographies/genealogy/joseph-carrington-cabell/|title=Joseph Carrington Cabell (1778-1856) &#124; Albert and Shirley Small Special Collections Library|website=small.library.virginia.edu}}</ref><ref>{{Cite web|url=https://encyclopediavirginia.org/entries/cabell-joseph-c-1778-1856/|title=Cabell, Joseph C. (1778–1856) – Encyclopedia Virginia}}</ref> He came from a well-connected Virginia family, and his older brother [[William H. Cabell]] served as governor of the state. Cabell, along with [[Thomas Jefferson]], helped secure funding for the [[University of Virginia]]. He subsequently served on the University's Board of Visitors, and the current Old Cabell Hall (built in 1898) is named in his honor.<ref>{{cite web |title=Old Cabell Hall |website=University of Virginia {{!}} Department of Music |url=https://music.virginia.edu/och |access-date=March 19, 2026}}</ref>
+
+== References ==
+{{reflist}}
+*{{Commons category-inline}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Cabell, Joseph Carrington}}
+[[Category:1778 births]]
+[[Category:1856 deaths]]
+[[Category:Members of the Virginia House of Delegates]]
+[[Category:Virginia state senators]]
+[[Category:19th-century members of the Virginia General Assembly]]
+
+{{Virginia-politician-stub}}

@@ -1,0 +1,99 @@
+{{short description|Historic house in Virginia, United States}}
+{{Use American English|date=July 2025}}
+{{Use mdy dates|date=August 2023}}
+{{Infobox NRHP
+ | name = Corotoman
+ | nrhp_type =
+ | designated_other1 = Virginia Landmarks Register
+ | designated_other1_date = December 2, 1969<ref name=register>{{cite web|title=Virginia Landmarks Register|url=http://www.dhr.virginia.gov/registers/register_counties_cities.htm|publisher=Virginia Department of Historic Resources|accessdate=5 June 2013|url-status=dead|archiveurl=https://web.archive.org/web/20130921053819/http://www.dhr.virginia.gov/registers/register_counties_cities.htm|archivedate=21 September 2013}}</ref>
+ | designated_other1_number = 051-0034
+ | designated_other1_num_position = bottom
+ | image = WWW WE DSC01983 (13928495708) (cropped).jpg
+ | caption = Historic marker denoting the location of the home
+ | location=Address Restricted<br/>[[Weems, Virginia|Weems]], [[Virginia]]
+ | coordinates = {{coord|37|39|17|N|76|26|38|W|display=inline,title}}
+ | pushpin_map = Virginia
+ | built = 1650–1699, 1700s
+ | architect =
+ | architecture = [[Georgian architecture|Georgian]]
+ | added = September 15, 1970
+ | area = {{convert|160|acre}}
+ | ref_num = 70000805<ref name="nris">{{NRISref|version=2010a}}</ref>
+}}
+
+'''Corotoman''' was a 17th and 18th century [[plantations in the American South|plantation]] on the [[Rappahannock River]] in [[Lancaster County, Virginia|Lancaster County]], [[Virginia]], United States. Corotoman was the residence of [[Robert Carter I]] (1662/63 – 4 August 1732), a [[Thirteen Colonies|colonial]] [[List of colonial governors of Virginia|Governor of Virginia]] and one of the wealthiest men in the [[Thirteen Colonies]] of [[North America]].<ref name=HCC>{{cite web | url=http://www.christchurch1735.org/history/corotoman.html | title=Corotoman | accessdate=2009-09-06 | publisher=The Foundation for Historic Christ Church | author=The Foundation for Historic Christ Church | url-status=live | archiveurl=https://web.archive.org/web/20110717024128/http://www.christchurch1735.org/history/corotoman.html | archivedate=2011-07-17 }}</ref><ref name=NIAHD>{{cite web | url=http://niahd.wm.edu/index.php?browse=entry&id=533 | title=Rosewell, Corotoman, and Christ Church | date=6 Jul 2004 | accessdate=2009-09-06 | publisher=The National Institute of American History and Democracy Journals | author=Anne-Louise Monn | url-status=dead | archiveurl=https://web.archive.org/web/20100705204750/http://niahd.wm.edu/index.php?browse=entry&id=533 | archivedate=2010-07-05 }}</ref><ref name=SCM>{{cite book|title=Some colonial mansions: and those who lived in them : with genealogies of the various families mentioned|last=Glenn|first=Thomas Allen|year=1899|publisher=H.T. Coates and Company|url=https://archive.org/details/somecolonialman00glengoog}}</ref><ref name=PHV>{{cite book |title=Prodigy houses of Virginia: architecture and the native elite |last=Mooney |first=Barbara Burlison |year=2007 |publisher=[[University of Virginia Press]] |isbn=978-0-8139-2673-5 |url=https://books.google.com/books?id=7mKW6lS9MgIC |url-status=live |archiveurl=https://web.archive.org/web/20171218020228/https://books.google.com/books?id=7mKW6lS9MgIC |archivedate=2017-12-18 }}</ref><ref name=VLR>{{cite book |title=The Virginia landmarks register |editor-last=Loth |editor-first=Calder |year=2000 |publisher=[[University of Virginia Press]] |isbn=0-8139-1862-6 |url=https://books.google.com/books?id=NJa_64aH1iMC |url-status=live |archiveurl=https://web.archive.org/web/20171218020228/https://books.google.com/books?id=NJa_64aH1iMC |archivedate=2017-12-18 }}</ref> Corotoman was located on a point overlooking the [[Rappahannock River]], and flanked by [[Carter's Creek]] and [[Corrotoman River]] to its east and west respectively.<ref name=HCC/><ref name=SCM/>
+
+==History==
+
+===Earliest inhabitants===
+Corotoman was first inhabited by the Cuttatwomen [[Indigenous peoples of the Americas|Native American]] [[Native American tribes in Virginia|tribe]] several hundred years before the arrival of [[Colonial history of the United States|English colonists]] to Lancaster County, Virginia.<ref name=HCC/>
+
+===John Carter I===
+John Carter I, the patriarch of the Carter family of Virginia, purchased and settled Corotoman between 1652 and 1653.<ref name=HCC/> Carter developed and improved the lands into a plantation and constructed the first structures on the property before his death in 1669.<ref name=HCC/> Carter's mansion, known as the "Old House", was built in the typical 17th century hall-parlor plan with a porch chamber.<ref name=ATP>{{cite book |title=Architecture and town planning in colonial North America, Volume 2 |last=Kornwolf |first=James D. |author2=Georgiana Wallis Kornwolf |year=2002 |publisher=[[Johns Hopkins University Press]] |isbn=0-8018-5986-7 |url=https://books.google.com/books?id=DA9_v6Ma1a8C |url-status=live |archiveurl=https://web.archive.org/web/20171218020228/https://books.google.com/books?id=DA9_v6Ma1a8C |archivedate=2017-12-18 }}</ref>
+
+===John Carter II===
+When his father died in 1670, John Carter Jr. inherited Corotoman, the family's main plantation, as the eldest son. John Carter Jr. died in 1690, possibly of malaria contracted three years earlier. His will also provided that his brother Robert Carter would receive the mill and other real estate if John's daughter Elizabeth did not have children—and in fact she died of measles in November 1693, shortly after her marriage to the son of Richmond County burgess (and Colonel) William Lloyd, and that estate became subject to litigation.
+
+===Robert Carter I===
+[[File:Robert King Carter (NPG).jpg|thumb|Portrait of Robert "King" Carter, {{circa|1720}}]]
+
+Corotoman was then inherited by John Carter Jr.'s brother [[Robert Carter I]] (whose wealth and autocratic business methods led to his becoming known by the nickname "King") in 1690.<ref name=HCC/> Under Robert Carter I's ownership, Corotoman became the center of what developed into a {{convert|300000|acre|km2|adj=on}} estate of 48 plantations and farms, including the settlements of Indian Town and Hills Quarters.<ref name=HCC/>
+
+====Construction====
+Robert Carter began construction of the large [[Georgian architecture|Georgian]] [[Plantation house in the Southern United States|plantation house]] at Corotoman around 1720.<ref name=HCC/><ref name=PHV/><ref name=VLR/> The house was completed in 1725 and introduced a new era for early 18th-century architecture in Virginia.<ref name=HCC/><ref name=VLR/> Corotoman also set the pattern for 18th-century architectural patronage.<ref name=PHV/> The mansion at Corotoman rivaled the other important Colonial mansions of Virginia and affirmed Robert Carter I's status as the most powerful [[Planter (American South)|planter]] in the aristocracy of the [[Tidewater (geographic term)|Tidewater]] region.<ref name=HCC/> Carter's correspondence and diary reveal that the construction of the mansion at Corotoman was a lengthy, complex, and frustrating endeavor.<ref name=PHV/> Construction materials for the mansion included paving stones from [[England]], [[lumber]] from his plantation [[saw mill]]s and from neighboring plantations, and [[oyster]] shells for [[mortar (masonry)|mortar]].<ref name=PHV/> For some of the mansion's windows, Carter used [[iron]] [[Casement window|casement]] frames for quarrel glass.<ref name=PHV/> To undertake the mansion's construction, Carter imported skilled [[indentured servant]]s from England and hired local craftsmen.<ref name=PHV/>
+
+====Gardens====
+Carter employed an English gardener, whom he instructed to "bring the yards" around the mansion into closer accord with the architectural rhythms of the mansion.<ref name=ATP/> Little is currently known of the garden's contents and design.<ref name=ATP/>
+
+====Brick House Store====
+At Corotoman, Carter maintained a building known as the "Brick House Store" where he kept imported goods that he sold and bartered to local planters.<ref name=BBH>{{cite book |title=Back of the big house: the architecture of plantation slavery |last=Vlach |first=John Michael |year=1993 |publisher=[[University of North Carolina Press]] |isbn=0-8078-4412-8 |url=https://books.google.com/books?id=CSayiG018z8C |url-status=live |archiveurl=https://web.archive.org/web/20171218020228/https://books.google.com/books?id=CSayiG018z8C |archivedate=2017-12-18 }}</ref> In 1730, an inventory of items at the Brick House Store included essential supplies such as [[textile|cloths]], tools, and [[gunpowder]], and luxury items such as spices, ivory combs, and brass candlesticks.<ref name=BBH/>
+
+====Spinster's House====
+[[File:Spinsters house corotoman habs 3.png|thumb|right|250px|The "Spinster's House" at Corotoman in the early 20th century.]]
+Another supporting structure at Corotoman was known as the "Spinster's House."<ref name=HABS>{{cite web | url=http://memory.loc.gov/pnp/habshaer/va/va0600/va0698/data/va0698.pdf | title=Spinster's House | accessdate=2009-09-06 | publisher=The Library of Congress | author=Eugene Bradbury, [[Historic American Buildings Survey]] | url-status=dead | archiveurl=https://web.archive.org/web/20110605003735/http://memory.loc.gov/pnp/habshaer/va/va0600/va0698/data/va0698.pdf | archivedate=2011-06-05 }}</ref> The house was constructed in either the late 17th century or the early 18th century.<ref name=HABS/> It was a one-story and a half [[Framing (construction)|frame house]] adorned with a [[gable]]d roof with large end chimneys.<ref name=HABS/> It lay in ruins for years before finally disappearing around 1930.<ref name=HABS/> Before its disappearance, the Spinster's House was the last remaining supporting structure of the original Corotoman plantation.
+
+====Destruction====
+In 1729, four years after "King" Carter's mansion was completed, a fire destroyed it.<ref name=HCC/><ref name=PHV/><ref name=VLR/><ref name=HABS/> Carter made little mention of the mansion fire in his diary, but he did lament the total destruction of his [[wine cellar]].<ref name=AMW>{{cite book|title=Architecture, men, women and money in America, 1600-1860|last=Kennedy|first=Roger G.|year=1985|publisher=[[Random House]]|isbn=9780394535791 |url=https://archive.org/details/architecturemenw0000kenn|url-access=registration}}</ref> Carter died three years later, and the mansion was not rebuilt.<ref name=HCC/><ref name=HABS/> An inventory taken in 1732 after Carter's death implies that after the fire, Carter resided in either the "Old House" or the "Spinster's House" at Corotoman rather than rebuild the big house, because of fiscal difficulties or ill health.<ref name=ATP/><ref name=HABS/> In the mid-19th century, Corotoman and its adjacent lands passed out of the Carter family when they were sold by a granddaughter of Charles Carter.<ref name=HCC/><ref name=SCM/>
+
+====Escape of Enslaved Persons During the War of 1812====
+69 Corotoman slaves fled to British ships anchored in the Chesapeake Bay during the War of 1812. The flight occurred on two days in April 1814. On the 18th, three young enslaved men from Corotoman – Tom Saunders, Ezekiel Loney, and Canada Baton – left with a party of British marines who had come ashore on a nearby estate to carry off provisions. Three days later the British returned at midnight directly to Corotoman, quite certainly led there by the three young men. They left with 66 more slaves, mainly women and children. This was the largest group of slaves to flee to the British from any Virginia estate during the War.<ref>[https://christchurch1735.knack.com/corotomanslaves#home2/ Home 2], christchurch1735.knack.com</ref>
+
+===Later plantation house===
+A new mansion was rebuilt at Corotoman by the owners who succeeded Robert Carter, but it was destroyed by fire around 1900.<ref name=NIAHD/>
+
+In Spring 2000, the [[Association for the Preservation of Virginia Antiquities]] acquired the site of Corotoman.<ref name=HCC/>
+
+==Architecture==
+Robert Carter I's 1725 Georgian mansion was a two-story [[brick]] dwelling with a two-story [[porch]], which Carter referred to as a ''piazza''.<ref name=PHV/><ref name=VLR/> The mansion measured 90 by {{convert|40|ft|m}}.<ref name=HCC/><ref name=VLR/> Its central [[foyer|entrance hall]] was paved in black and white [[marble]] brought to Virginia from [[England]].<ref name=HCC/><ref name=VLR/> The entrance hall was flanked by Carter's [[bedchamber]] and a lavishly decorated [[parlor]], both with large closets.<ref name=HCC/> Along the mansion's façade against the Rappahannock River ran a gallery. Below the gallery was an [[arcade (architecture)|arcade]] and three pavilions.<ref name=HCC/>
+
+While the mansion was destroyed by fire four years after its completion, the "Spinster's House" on the Corotoman estate survived until around 1930.<ref name=HCC/><ref name=HABS/>
+
+==Archaeology==
+In 1978, [[archaeologist]]s led by Dr. Carter Hudgins and the [[Virginia Department of Historic Resources]] excavated the foundations of Robert Carter I's Georgian mansion at Corotoman.<ref name=HCC/><ref name=PHV/><ref name=VLR/> The archaeology undertaken also confirmed a single-pile house of 40 by {{convert|90|ft|m}} including a [[loggia]] that measured 10 by {{convert|90|ft|m}}.<ref name=VLR/><ref name=ATP/> The mansion's foundations were found to be {{convert|30|in|mm}} thick.<ref name=ATP/> Considerable [[rubble]] was unearthed at Corotoman, including white marble pavers, fragments of dressed stone and rubbed brick, [[Delft]] tile, Chinese [[porcelain]], [[tankard]]s, and over 1,000 wine bottles.<ref name=VLR/><ref name=ATP/> Artifacts unearthed at Corotoman are currently displayed at the [[Christ Church (Lancaster County, Virginia)|Christ Church]] museum.<ref name=HCC/>
+
+==See also==
+*[[Christ Church (Lancaster County, Virginia)]]
+*[[Weems, Virginia]]
+
+==References==
+{{Commons category|Corotoman}}
+{{Reflist}}
+
+==External links==
+*[https://www.loc.gov/pictures/item/va0698/ Corotoman, Rappahannock River, Weems, Lancaster County, VA]: 1 photo, 1 measured drawing, and 6 data pages at [[Historic American Buildings Survey]]
+
+{{National Register of Historic Places in Virginia}}
+
+[[Category:Historic American Buildings Survey in Virginia]]
+[[Category:Carter family residences]]
+[[Category:Houses in Lancaster County, Virginia]]
+[[Category:Houses completed in 1725]]
+[[Category:Houses on the National Register of Historic Places in Virginia]]
+[[Category:Georgian architecture in Virginia]]
+[[Category:Plantation houses in Virginia]]
+[[Category:Archaeological sites on the National Register of Historic Places in Virginia]]
+[[Category:Colonial architecture in Virginia]]
+[[Category:National Register of Historic Places in Lancaster County, Virginia]]
+[[Category:Northern Neck]]
+[[Category:1652 establishments in the Colony of Virginia]]
+[[Category:Burned houses in the United States]]

@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carter Lineage Explorer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{
+  --bg:#fbfaf7;--panel:#ffffff;--ink:#1d1c1a;--muted:#6b675f;--line:#dedad2;--accent:#7a3b1f;
+  --doc:#2f6b4f;--rep:#3b5f8f;--con:#b0631a;--hyp:#8a4f9e;
+  --c-family:#3b5f8f;--c-land:#2f6b4f;--c-business:#9a7a1c;--c-politics:#5c5a8f;--c-enslavement:#9b2f2f;--c-estate:#7a3b1f;--c-building:#5f7a7a;
+  --hl:#f3e3c3;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#171614;--panel:#211f1c;--ink:#ece8e1;--muted:#a39e94;--line:#3a3732;--accent:#e0a37f;
+  --doc:#6cc29a;--rep:#86a9dc;--con:#e7a35c;--hyp:#c79ad6;
+  --c-family:#86a9dc;--c-land:#6cc29a;--c-business:#d9bc5c;--c-politics:#a9a6e0;--c-enslavement:#e07b7b;--c-estate:#e0a37f;--c-building:#9cc0c0;
+  --hl:#3d3426;}}
+:root[data-theme="dark"]{
+  --bg:#171614;--panel:#211f1c;--ink:#ece8e1;--muted:#a39e94;--line:#3a3732;--accent:#e0a37f;
+  --doc:#6cc29a;--rep:#86a9dc;--con:#e7a35c;--hyp:#c79ad6;
+  --c-family:#86a9dc;--c-land:#6cc29a;--c-business:#d9bc5c;--c-politics:#a9a6e0;--c-enslavement:#e07b7b;--c-estate:#e0a37f;--c-building:#9cc0c0;
+  --hl:#3d3426;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Georgia,"Iowan Old Style",serif}
+header{padding:20px 16px 8px;max-width:1300px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px;font-weight:600}
+.sub{color:var(--muted);font-size:14px;margin:0}
+nav{display:flex;gap:4px;flex-wrap:wrap;max-width:1300px;margin:12px auto 0;padding:0 16px;border-bottom:1px solid var(--line)}
+nav button{font:inherit;font-size:14px;background:none;border:0;border-bottom:2px solid transparent;padding:8px 12px;color:var(--muted);cursor:pointer}
+nav button[aria-selected="true"]{color:var(--ink);border-color:var(--accent)}
+main{max-width:1300px;margin:0 auto;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+.view{display:none;min-width:0}.view.on{display:block}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;font-size:14px}
+aside h2{font-size:18px;margin:0 0 4px}
+aside .dates{color:var(--muted);margin:0 0 8px}
+.badge{display:inline-block;font:12px/1.6 system-ui,sans-serif;padding:0 7px;border-radius:10px;border:1px solid currentColor;margin-right:4px}
+.b-documented{color:var(--doc)}.b-reported{color:var(--rep)}.b-conflicting{color:var(--con)}.b-hypothesis{color:var(--hyp)}
+.src{border-top:1px solid var(--line);padding:8px 0;font-size:13px}
+.src .k{font:11px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.src a{color:var(--accent)}
+.src .note{color:var(--muted);margin-top:3px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font:12px system-ui,sans-serif;color:var(--muted);margin:0 0 8px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.sw{width:22px;height:0;border-top:2px solid}
+.tree-wrap{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:auto}
+svg text{font-family:Georgia,serif}
+.node rect{fill:var(--panel);stroke:var(--line);stroke-width:1.2;cursor:pointer}
+.node.path rect{stroke:var(--accent);stroke-width:2}
+.node.sel rect{fill:var(--hl)}
+.node .nm{font-size:12.5px;fill:var(--ink);font-weight:600}
+.node .dt{font-size:11px;fill:var(--muted)}
+.lane-label{font:11px system-ui,sans-serif;fill:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.controls{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;align-items:center}
+.chip{font:12px system-ui,sans-serif;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:14px;padding:3px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chip[aria-pressed="false"]{opacity:.45}
+#fit{opacity:1}#fit[aria-pressed="true"]{background:var(--hl)}
+aside a{color:var(--accent)}
+.dot{width:9px;height:9px;border-radius:50%}
+input[type=search],select{font:13px system-ui,sans-serif;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
+.strip{background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-bottom:12px}
+.ev{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:6px;padding:9px 12px;margin:0 0 8px;cursor:pointer}
+.ev.sel{background:var(--hl)}
+.ev .d{font:12px system-ui,sans-serif;color:var(--muted)}
+.ev h3{font-size:15px;margin:2px 0}
+.ev p{margin:0;font-size:14px}
+.ev .cites{font:12px system-ui,sans-serif;color:var(--muted);margin-top:4px}
+.ev a{color:var(--accent)}
+a.chip{text-decoration:none}
+.exports{font:12px system-ui,sans-serif;color:var(--muted)}
+.ev .more{float:right;color:var(--muted)}
+.ev .evsrc{margin-top:8px;font-size:13px}
+#map{height:560px;border-radius:8px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:13px;background:var(--panel)}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{font:12px system-ui,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+td a{color:var(--accent)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.theme{position:absolute;top:16px;right:16px;font:12px system-ui,sans-serif}
+.note-box{font-size:13px;color:var(--muted);margin:8px 0 0}
+</style>
+</head>
+<body>
+<header style="position:relative">
+  <h1>From Robert “King” Carter to Rebecca Parke Farley Carter</h1>
+  <p class="sub">Lineage, land, business and inheritance, 1652–1863. Every person, link and event shows its sources. Click anything to see them.</p>
+  <select class="theme" id="theme" aria-label="Theme"><option value="">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select>
+</header>
+<nav role="tablist">
+  <button role="tab" data-v="tree" aria-selected="true">Lineage</button>
+  <button role="tab" data-v="time" aria-selected="false">Timeline</button>
+  <button role="tab" data-v="map" aria-selected="false">Map</button>
+  <button role="tab" data-v="src" aria-selected="false">Sources</button>
+</nav>
+<main>
+  <div>
+    <section class="view on" id="v-tree">
+      <div class="controls"><div class="legend" id="legend-conf" style="margin:0"></div><button class="chip" id="fit" aria-pressed="false">Fit to width</button></div>
+      <div class="controls exports">Export lineage:
+        <a class="chip" href="../exports/carter-lineage.ged" download title="GEDCOM 5.5.1 — imports into Ancestry, FamilySearch, Gramps, RootsMagic, MyHeritage">GEDCOM (.ged)</a>
+        <a class="chip" href="../exports/lineage-people.csv" download>People CSV</a>
+        <a class="chip" href="../exports/lineage-relationships.csv" download>Relationships CSV</a>
+        <a class="chip" href="../data/lineage.json" download>JSON</a></div>
+      <div class="tree-wrap"><svg id="tree"></svg></div>
+      <p class="note-box">Outlined in the accent colour, with heavier lines: Rebecca's proven ancestors, by two paths from King Carter. The Byrd–Farley–Corbin columns on the left are a <b>hypothesis</b> for her mother's family, shown dotted and not highlighted until a source confirms them. Scroll sideways, or use “Fit to width”.</p>
+    </section>
+    <section class="view" id="v-time">
+      <div class="controls" id="cat-chips"></div>
+      <div class="controls"><input type="search" id="tq" placeholder="Search events…" aria-label="Search events">
+        <select id="tp" aria-label="Filter by person"><option value="">All people</option></select>
+        <a class="chip" href="../exports/timeline-events.csv" download>Events CSV</a></div>
+      <div class="strip"><svg id="strip" height="70"></svg></div>
+      <div id="events"></div>
+    </section>
+    <section class="view" id="v-map">
+      <div id="map"></div>
+      <p class="note-box">Coordinates are approximate site locations for orientation, not survey points. Marker size shows how many events took place there.</p>
+    </section>
+    <section class="view" id="v-src">
+      <div class="controls"><input type="search" id="sq" placeholder="Search sources…" aria-label="Search sources">
+        <select id="sk" aria-label="Kind"><option value="">All kinds</option><option>primary</option><option>secondary</option><option>genealogy</option></select>
+        <select id="sa" aria-label="Access"><option value="">Any access</option><option>downloaded</option><option>link-only</option><option>blocked</option></select>
+        <a class="chip" href="../exports/sources.csv" download>Sources CSV</a></div>
+      <div class="tbl"><table><thead><tr><th>Citation</th><th>Kind</th><th>Access</th><th>Files</th><th>Cited by</th></tr></thead><tbody id="srows"></tbody></table></div>
+    </section>
+  </div>
+  <aside id="detail"><h2>Select a person or event</h2><p class="dates">The panel lists what the sources say, how confident the claim is, and links to both the local copy in this project and the online original.</p></aside>
+</main>
+<script>const DATA=/*DATA*/;</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const {sources,lineage,timeline}=DATA;
+const S=Object.fromEntries(sources.sources.map(s=>[s.id,s]));
+const P=Object.fromEntries(lineage.people.map(p=>[p.id,p]));
+const E=timeline.events;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const CONF=['documented','reported','conflicting','hypothesis'];
+const confVar={documented:'--doc',reported:'--rep',conflicting:'--con',hypothesis:'--hyp'};
+const dash={documented:'',reported:'6 4',conflicting:'2 0',hypothesis:'2 4'};
+
+/* theme */
+const th=document.getElementById('theme');
+try{th.value=localStorage.getItem('theme')||''}catch(e){}
+const applyTheme=()=>{if(th.value)document.documentElement.dataset.theme=th.value;else delete document.documentElement.dataset.theme;try{localStorage.setItem('theme',th.value)}catch(e){};drawTree();drawStrip();};
+th.onchange=applyTheme;
+
+/* tabs */
+let mapInit=false;
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+b.dataset.v));
+  if(b.dataset.v==='map'&&!mapInit){initMap();mapInit=true}
+  if(b.dataset.v==='time')drawStrip();
+});
+
+/* detail panel */
+/* Links are relative to viz/, so they resolve both locally and on GitHub Pages (repo root = site root). */
+const localHref=s=>s.local?'../'+s.local.split('/').map(encodeURIComponent).join('/'):'';
+const bestHref=s=>localHref(s)||s.url||'#';
+const fname=s=>s.local?s.local.split('/').pop():'';
+const accessHTML=s=>s.access==='downloaded'&&s.local
+  ?`<a href="${esc(localHref(s))}" download="${esc(fname(s))}" title="Download ${esc(fname(s))}">downloaded ↓</a>`
+  :esc(s.access);
+function srcHTML(ids){
+  return ids.map(id=>{const s=S[id];if(!s)return '';
+    const files=[s.local?`<a href="${esc(localHref(s))}" target="_blank" rel="noopener">view file</a>`:'',s.local?`<a href="${esc(localHref(s))}" download="${esc(fname(s))}">download</a>`:'',s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">online original</a>`:'',s.jstor?`<a href="${esc(s.jstor)}" target="_blank" rel="noopener">JSTOR</a>`:''].filter(Boolean).join(' · ');
+    return `<div class="src"><div class="k">${esc(s.kind)} · ${accessHTML(s)} · ${esc(id)}</div>${esc(s.citation)}<div>${files}</div>${s.note?`<div class="note">${esc(s.note)}</div>`:''}</div>`}).join('');
+}
+/* inline source links for cards: each id opens the file (local copy if we have one, else the online original) */
+const srcLinks=ids=>ids.map(id=>{const s=S[id];if(!s)return esc(id);
+  return `<a class="srclink" href="${esc(bestHref(s))}" target="_blank" rel="noopener" title="${esc(s.citation)}">${esc(id)}</a>`}).join(', ');
+const det=document.getElementById('detail');
+function showPerson(id){
+  const p=P[id];selected=id;drawTree();
+  const evs=E.filter(e=>e.people.includes(id));
+  det.innerHTML=`<h2>${esc(p.name)}</h2><p class="dates">${esc(p.born||'?')} – ${esc(p.died||'?')} · generation ${p.gen}</p>
+  <span class="badge b-${p.confidence}">${p.confidence}</span><p>${esc(p.summary)}</p>
+  ${evs.length?`<h3 style="font-size:14px;margin:10px 0 4px">Events</h3><ul style="padding-left:18px;margin:0">${evs.map(e=>`<li><a href="#" data-ev="${e.id}">${esc(e.date)}: ${esc(e.title)}</a></li>`).join('')}</ul>`:''}
+  <h3 style="font-size:14px;margin:12px 0 0">Sources</h3>${srcHTML(p.sources)}`;
+  det.querySelectorAll('[data-ev]').forEach(a=>a.onclick=ev=>{ev.preventDefault();document.querySelector('nav button[data-v=time]').click();showEvent(a.dataset.ev,true)});
+}
+function showEvent(id,scroll){
+  const e=E.find(x=>x.id===id);selEv=id;renderEvents();
+  if(scroll){const el=document.getElementById('ev-'+id);el&&el.scrollIntoView({block:'center'})}
+  det.innerHTML=`<h2>${esc(e.title)}</h2><p class="dates">${esc(e.date)} · ${esc(timeline.places[e.place]?.name)}</p>
+  <span class="badge b-${e.confidence}">${e.confidence}</span><span class="badge" style="color:${css('--c-'+e.category)}">${e.category}</span>
+  <p>${esc(e.text)}</p>${e.people.length?`<p style="font-size:13px">People: ${e.people.map(p=>`<a href="#" data-p="${p}">${esc(P[p].name)}</a>`).join(', ')}</p>`:''}
+  <h3 style="font-size:14px;margin:12px 0 0">Sources</h3>${srcHTML(e.sources)}`;
+  det.querySelectorAll('[data-p]').forEach(a=>a.onclick=ev=>{ev.preventDefault();document.querySelector('nav button[data-v=tree]').click();showPerson(a.dataset.p)});
+}
+
+/* lineage tree */
+const LANES=[{k:'farley',label:'Byrd – Farley – Corbin'},{k:'direct',label:'Corotoman line'},{k:'walker',label:'Cleve / Walker line'},{k:'context',label:'Siblings & spouses'}];
+const POS={ /* hand-placed column per person; generation gives the row */
+ john1:3,sarah_ludlow:4, judith_armistead:2.5,rkc:3.5,betty_landon:4.5,
+ elizabeth_hill:1.5,john_sec:2.5,charles_cleve:4.5,mary_walker_sr:5.5,landon:6.5,
+ byrd3:0,eliz_hill_carter_byrd:1,charles_shirley:3,mary_walker_carter:4,
+ jp_farley:0,eliz_hill_byrd_farley:1,george:3,lelia:4,edward_cloverland:5,anne_hill_carter_lee:6,
+ richard_corbin:0,rebecca_corbin:1,mother:2,dr_charles:3,polly:4,jc_cabell:5,
+ rebecca:2.5};
+let selected=null,fit=false;
+/* proven ancestry only: hypothesis links are not followed */
+function ancestors(id,acc=new Set()){lineage.links.filter(l=>l.type==='parent'&&l.to===id&&l.confidence!=='hypothesis').forEach(l=>{if(!acc.has(l.from)){acc.add(l.from);ancestors(l.from,acc)}});return acc}
+const ANC=ancestors('rebecca');ANC.add('rebecca');
+function drawTree(){
+  const svg=document.getElementById('tree');const W=158,H=50,CX=172,RY=96,X0=70,Y0=40;
+  const minC=Math.min(...Object.values(POS)),maxC=Math.max(...Object.values(POS));
+  const xy=id=>{const p=P[id];const c=POS[id]??(maxC+1);return [X0+(c-minC)*CX,Y0+(p.gen-1)*RY]};
+  const width=X0+(maxC-minC)*CX+W+16,height=Y0+7*RY;
+  if(fit){svg.setAttribute('width','100%');svg.removeAttribute('height')}else{svg.setAttribute('width',width);svg.setAttribute('height',height)}
+  svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
+  let h='';
+  for(let g=1;g<=7;g++)h+=`<text class="lane-label" x="8" y="${Y0+(g-1)*RY+H/2+4}">Gen ${g}</text>`;
+  lineage.links.forEach(l=>{const [x1,y1]=xy(l.from),[x2,y2]=xy(l.to);const col=css(confVar[l.confidence]);
+    if(l.type==='spouse'){const a=x1<x2?[x1+W,y1+H/2,x2,y2+H/2]:[x2+W,y2+H/2,x1,y1+H/2];
+      h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${a[2]}" y2="${a[3]}" stroke="${col}" stroke-width="1.6" stroke-dasharray="${l.confidence==='documented'?'4 3':dash[l.confidence]}"><title>spouse${l.date?' · m. '+l.date:''} (${l.confidence})</title></line>`;}
+    else{const sx=x1+W/2,sy=y1+H,tx=x2+W/2,ty=y2,my=(sy+ty)/2;
+      const onPath=ANC.has(l.from)&&ANC.has(l.to);
+      h+=`<path d="M${sx},${sy} C${sx},${my} ${tx},${my} ${tx},${ty}" fill="none" stroke="${col}" stroke-width="${onPath?2.6:1.3}" stroke-dasharray="${dash[l.confidence]}" opacity="${onPath?1:.7}"><title>parent → child (${l.confidence})</title></path>`;}
+  });
+  lineage.people.forEach(p=>{const [x,y]=xy(p.id);const cls=['node',ANC.has(p.id)?'path':'',selected===p.id?'sel':''].join(' ');
+    const nm=p.name.length>22?p.name.slice(0,21)+'…':p.name;
+    h+=`<g class="${cls}" data-id="${p.id}" tabindex="0" role="button" aria-label="${esc(p.name)}"><rect x="${x}" y="${y}" width="${W}" height="${H}" rx="6"/>
+      <circle cx="${x+W-9}" cy="${y+9}" r="4" fill="${css(confVar[p.confidence])}"/>
+      <text class="nm" x="${x+8}" y="${y+20}">${esc(nm)}</text><text class="dt" x="${x+8}" y="${y+38}">${esc((p.born||'?')+' – '+(p.died||'?')).slice(0,30)}</text><title>${esc(p.name)}</title></g>`;});
+  svg.innerHTML=h;
+  svg.querySelectorAll('.node').forEach(g=>{g.onclick=()=>showPerson(g.dataset.id);g.onkeydown=e=>{if(e.key==='Enter')showPerson(g.dataset.id)}});
+}
+document.getElementById('fit').onclick=e=>{fit=!fit;e.currentTarget.setAttribute('aria-pressed',fit);drawTree()};
+document.getElementById('legend-conf').innerHTML=CONF.map(c=>`<span><span class="sw" style="border-color:var(${confVar[c]});border-top-style:${c==='documented'?'solid':c==='hypothesis'?'dotted':'dashed'}"></span>${c}</span>`).join('')+'<span>dashed horizontal = marriage</span>';
+
+/* timeline */
+const cats=Object.keys(timeline.categories);const on=new Set(cats);let selEv=null;
+document.getElementById('cat-chips').innerHTML=cats.map(c=>`<button class="chip" aria-pressed="true" data-c="${c}" title="${esc(timeline.categories[c])}"><span class="dot" style="background:var(--c-${c})"></span>${c}</button>`).join('');
+document.querySelectorAll('#cat-chips .chip').forEach(b=>b.onclick=()=>{const c=b.dataset.c;on.has(c)?on.delete(c):on.add(c);b.setAttribute('aria-pressed',on.has(c));renderEvents();drawStrip()});
+const tp=document.getElementById('tp');tp.innerHTML+=lineage.people.filter(p=>E.some(e=>e.people.includes(p.id))).map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join('');
+const tq=document.getElementById('tq');tq.oninput=tp.onchange=()=>{renderEvents();drawStrip()};
+const visible=()=>E.filter(e=>on.has(e.category)&&(!tp.value||e.people.includes(tp.value))&&(!tq.value||(e.title+' '+e.text+' '+e.date).toLowerCase().includes(tq.value.toLowerCase())));
+function renderEvents(){
+  document.getElementById('events').innerHTML=visible().map(e=>`<div class="ev ${selEv===e.id?'sel':''}" id="ev-${e.id}" data-e="${e.id}" style="--c:var(--c-${e.category})" tabindex="0" role="button" aria-expanded="${selEv===e.id}">
+   <div class="d">${esc(e.date)} · ${esc(timeline.places[e.place]?.name)} · <span class="badge b-${e.confidence}">${e.confidence}</span></div>
+   <h3>${esc(e.title)}</h3><p>${esc(e.text)}</p><div class="cites">Sources: ${srcLinks(e.sources)} <span class="more">${selEv===e.id?'▲ hide details':'▼ details'}</span></div>
+   ${selEv===e.id?`<div class="evsrc">${e.people.length?`<p style="font-size:13px;margin:6px 0">People: ${e.people.map(p=>`<a href="#" data-p="${p}">${esc(P[p].name)}</a>`).join(', ')}</p>`:''}${srcHTML(e.sources)}</div>`:''}</div>`).join('')||'<p>No events match.</p>';
+  document.querySelectorAll('.ev').forEach(d=>{
+    const toggle=()=>{if(selEv===d.dataset.e){selEv=null;renderEvents()}else showEvent(d.dataset.e)};
+    d.onclick=ev=>{if(ev.target.closest('a'))return;toggle()};
+    d.onkeydown=k=>{if(k.key==='Enter'&&!k.target.closest('a'))toggle()};
+  });
+  document.querySelectorAll('.ev [data-p]').forEach(a=>a.onclick=ev=>{ev.preventDefault();document.querySelector('nav button[data-v=tree]').click();showPerson(a.dataset.p)});
+}
+function drawStrip(){
+  const svg=document.getElementById('strip');const w=svg.parentElement.clientWidth||800;svg.setAttribute('width',w);
+  const y0=1640,y1=1870,x=y=>20+(y-y0)/(y1-y0)*(w-40);let h='';
+  for(let y=1650;y<=1860;y+=25)h+=`<line x1="${x(y)}" x2="${x(y)}" y1="48" y2="54" stroke="${css('--muted')}"/><text x="${x(y)}" y="66" font-size="10" text-anchor="middle" fill="${css('--muted')}" font-family="system-ui">${y}</text>`;
+  h+=`<line x1="20" x2="${w-20}" y1="48" y2="48" stroke="${css('--line')}"/>`;
+  [['King Carter',1663,1732],['Rebecca',1816,1839]].forEach(([n,a,b],i)=>h+=`<rect x="${x(a)}" y="${6+i*0}" width="${x(b)-x(a)}" height="6" rx="3" fill="${css('--accent')}" opacity=".35"/><text x="${x(a)}" y="22" font-size="10" fill="${css('--muted')}" font-family="system-ui">${n}</text>`);
+  visible().forEach(e=>h+=`<circle cx="${x(e.year)}" cy="38" r="4.5" fill="${css('--c-'+e.category)}" stroke="${css('--panel')}" data-e="${e.id}" style="cursor:pointer"><title>${esc(e.date+': '+e.title)}</title></circle>`);
+  svg.innerHTML=h;svg.querySelectorAll('circle').forEach(c=>c.onclick=()=>showEvent(c.dataset.e,true));
+}
+
+/* map */
+function initMap(){
+  if(typeof L==='undefined'){document.getElementById('map').innerHTML='<p style="padding:16px">Map library could not load (offline?).</p>';return}
+  const m=L.map('map').setView([37.9,-77.4],8);
+  const dark=document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
+  const tiles=L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}',{attribution:'Basemap: USGS The National Map',maxZoom:16}).addTo(m);
+  if(dark)tiles.getContainer().style.filter='invert(1) hue-rotate(180deg) brightness(.85)';
+  const pts=[];
+  Object.entries(timeline.places).forEach(([k,pl])=>{const evs=E.filter(e=>e.place===k);if(!evs.length)return;pts.push([pl.lat,pl.lon]);
+    L.circleMarker([pl.lat,pl.lon],{radius:5+Math.sqrt(evs.length)*3,color:css('--accent'),weight:2,fillOpacity:.35}).addTo(m)
+     .bindPopup(`<b>${esc(pl.name)}</b><br>${evs.map(e=>`<a href="#" data-ev="${e.id}">${esc(e.date)}: ${esc(e.title)}</a>`).join('<br>')}`);});
+  m.on('popupopen',ev=>ev.popup.getElement().querySelectorAll('[data-ev]').forEach(a=>a.onclick=x=>{x.preventDefault();showEvent(a.dataset.ev)}));
+  m.fitBounds(pts.filter(p=>p[1]<-70),{padding:[20,20]});
+}
+
+/* sources table */
+const citedBy={};[...lineage.people,...E].forEach(x=>x.sources.forEach(s=>(citedBy[s]=citedBy[s]||[]).push(x)));
+function renderSources(){
+  const q=document.getElementById('sq').value.toLowerCase(),k=document.getElementById('sk').value,a=document.getElementById('sa').value;
+  document.getElementById('srows').innerHTML=sources.sources.filter(s=>(!k||s.kind===k)&&(!a||s.access===a)&&(!q||JSON.stringify(s).toLowerCase().includes(q))).map(s=>`<tr>
+   <td>${esc(s.citation)}${s.note?`<div style="color:var(--muted);margin-top:3px">${esc(s.note)}</div>`:''}</td><td>${esc(s.kind)}</td><td>${accessHTML(s)}</td>
+   <td>${s.local?`<a href="${esc(localHref(s))}" target="_blank" rel="noopener">view</a><br>`:''}${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">online</a>`:''}</td>
+   <td>${(citedBy[s.id]||[]).map(x=>x.name?`<a href="#" data-p="${x.id}">${esc(x.name)}</a>`:`<a href="#" data-ev="${x.id}">${esc(x.date)}</a>`).join(', ')||'—'}</td></tr>`).join('');
+  document.querySelectorAll('#srows [data-p]').forEach(l=>l.onclick=e=>{e.preventDefault();document.querySelector('nav button[data-v=tree]').click();showPerson(l.dataset.p)});
+  document.querySelectorAll('#srows [data-ev]').forEach(l=>l.onclick=e=>{e.preventDefault();document.querySelector('nav button[data-v=time]').click();showEvent(l.dataset.ev,true)});
+}
+['sq','sk','sa'].forEach(i=>document.getElementById(i).oninput=renderSources);
+
+applyTheme();renderEvents();renderSources();showPerson('rebecca');
+/* deep links: #time, #time/e18, #tree/rebecca, #map, #src */
+{const [v,id]=decodeURIComponent(location.hash.slice(1)).split('/');const t=document.querySelector(`nav button[data-v="${v}"]`);if(t)t.click();
+ if(v==='time'&&id&&E.some(e=>e.id===id))showEvent(id,true);if(v==='tree'&&id&&P[id])showPerson(id);}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>history.replaceState(null,'','#'+b.dataset.v)));
+const _se=showEvent;showEvent=(id,s)=>{_se(id,s);history.replaceState(null,'','#time/'+id)};
+const _sp=showPerson;showPerson=id=>{_sp(id);if(location.hash.startsWith('#tree')||location.hash==='')history.replaceState(null,'','#tree/'+id)};
+</script>
+</body>
+</html>
