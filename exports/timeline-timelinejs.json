@@ -1,0 +1,776 @@
+{
+ "title": {
+  "text": {
+   "headline": "From Robert \"King\" Carter to Rebecca Parke Farley Carter",
+   "text": "Land, business, office and inheritance, 1652-1863. Every slide lists its sources."
+  }
+ },
+ "events": [
+  {
+   "start_date": {
+    "year": 1652
+   },
+   "display_date": "1652–53",
+   "group": "land",
+   "text": {
+    "headline": "John Carter settles Corotoman",
+    "text": "<p>The immigrant John Carter, already holding land by patent and purchase in what became Lancaster County (1,300 acres acquired 1642), settles on the point between the Corotoman River and Carter's Creek.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK</a></p>"
+   },
+   "unique_id": "e01"
+  },
+  {
+   "start_date": {
+    "year": 1663
+   },
+   "display_date": "c. 1663/64",
+   "group": "family",
+   "text": {
+    "headline": "Robert Carter born at Corotoman",
+    "text": "<p>Son of John Carter and his fourth wife, Sarah Ludlow.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a></p>"
+   },
+   "unique_id": "e02"
+  },
+  {
+   "start_date": {
+    "year": 1669
+   },
+   "display_date": "Jan. 1669/70",
+   "group": "estate",
+   "text": {
+    "headline": "Father's will provides for Robert",
+    "text": "<p>John Carter dies; leaves Robert 1,000 acres on a branch of Corotoman, one-third of the personal estate, and a sixth of his books, and orders that he be taught English and Latin.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK</a><br><a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C23a09a.mod.html\">BERK-JC1WILL</a></p>"
+   },
+   "unique_id": "e03"
+  },
+  {
+   "start_date": {
+    "year": 1673
+   },
+   "display_date": "c. 1673–1679",
+   "group": "business",
+   "text": {
+    "headline": "Six years in London with merchant Arthur Bailey",
+    "text": "<p>Learns the English end of the tobacco trade, which he later used as a merchant-planter and consignor.</p><p><i>London, England · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK</a></p>"
+   },
+   "unique_id": "e04"
+  },
+  {
+   "start_date": {
+    "year": 1688
+   },
+   "display_date": "1688",
+   "group": "family",
+   "text": {
+    "headline": "Marries Judith Armistead",
+    "text": "<p>Of Gloucester County; four daughters and one son, John (the future Secretary).</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://archive.org/details/armisteadfamily100garb\">GARBER-1910</a></p>"
+   },
+   "unique_id": "e05"
+  },
+  {
+   "start_date": {
+    "year": 1690
+   },
+   "display_date": "1690",
+   "group": "land",
+   "text": {
+    "headline": "Inherits Corotoman from his half-brother",
+    "text": "<p>John Carter II dies; Robert inherits most of his estate including Corotoman, and later a younger half-brother's portion and management of his niece's estates.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://en.wikipedia.org/wiki/Corotoman\">WP-COROTOMAN</a></p>"
+   },
+   "unique_id": "e06"
+  },
+  {
+   "start_date": {
+    "year": 1691
+   },
+   "display_date": "Nov. 1690 – 10 June 1691",
+   "group": "politics",
+   "text": {
+    "headline": "Vestryman and justice of the peace",
+    "text": "<p>Vestryman of Christ Church Parish (Nov. 1690); Lancaster County justice (10 June 1691); burgess for Lancaster 1691, 1692, 1695–99.</p><p><i>Christ Church, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a></p>"
+   },
+   "unique_id": "e07"
+  },
+  {
+   "start_date": {
+    "year": 1695
+   },
+   "display_date": "1695",
+   "group": "politics",
+   "text": {
+    "headline": "Attacks the Northern Neck proprietors' agents",
+    "text": "<p>In the House of Burgesses, Carter leads a 'savage attack' on proprietary agents George Brent and William Fitzhugh over quit rents and escheats.</p><p><i>Williamsburg, Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK-NNP</a></p>"
+   },
+   "unique_id": "e08"
+  },
+  {
+   "start_date": {
+    "year": 1696,
+    "month": 9,
+    "day": 25
+   },
+   "display_date": "25 Sept. 1696",
+   "group": "politics",
+   "text": {
+    "headline": "Elected Speaker of the House of Burgesses",
+    "text": "<p>Presides 1696 and Oct. 1697.</p><p><i>Williamsburg, Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a></p>"
+   },
+   "unique_id": "e09"
+  },
+  {
+   "start_date": {
+    "year": 1699
+   },
+   "display_date": "1699–1705",
+   "group": "business",
+   "text": {
+    "headline": "Treasurer of the colony",
+    "text": "<p>Appointed treasurer by the House; holds the office until 1705.</p><p><i>Williamsburg, Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a></p>"
+   },
+   "unique_id": "e10"
+  },
+  {
+   "start_date": {
+    "year": 1700,
+    "month": 7,
+    "day": 10
+   },
+   "display_date": "10 July 1700",
+   "group": "politics",
+   "text": {
+    "headline": "Takes his seat on the Governor's Council",
+    "text": "<p>Approved by the Privy Council 14 Dec. 1699; serves until his death.</p><p><i>Williamsburg, Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a></p>"
+   },
+   "unique_id": "e11"
+  },
+  {
+   "start_date": {
+    "year": 1701
+   },
+   "display_date": "1701–1710",
+   "group": "estate",
+   "text": {
+    "headline": "Trustee of the Ralph Wormeley estate",
+    "text": "<p>His earliest surviving letters (53 items) concern managing the Rappahannock estates of his brother-in-law Ralph Wormeley of Rosegill.</p><p><i>Rosegill, Middlesex Co., Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK</a><br><a href=\"https://archive.org/details/jstor-1915531\">WMQ-1909-WORMELEY</a></p>"
+   },
+   "unique_id": "e12"
+  },
+  {
+   "start_date": {
+    "year": 1701,
+    "month": 4,
+    "day": 9
+   },
+   "display_date": "9 Apr. 1701",
+   "group": "family",
+   "text": {
+    "headline": "Marriage contract with Elizabeth Landon Willis",
+    "text": "<p>A wealthy widow; mother of Charles of Cleve, Landon and Robert Jr. The contract survives.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C01d09a.mod.html\">BERK-MARRIAGE1701</a><br><a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a></p>"
+   },
+   "unique_id": "e05b"
+  },
+  {
+   "start_date": {
+    "year": 1702
+   },
+   "display_date": "c. 1702",
+   "group": "land",
+   "text": {
+    "headline": "Becomes agent of the Northern Neck Proprietary",
+    "text": "<p>Recommended by London merchant Micajah Perry to Lord Fairfax. Soon has two friends patent about 13,500 acres that are transferred to him.</p><p><i>Northern Neck Proprietary (Rappahannock–Potomac), Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK-NNP</a><br><a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://en.wikipedia.org/wiki/Northern_Neck_Proprietary\">WP-NNP</a><br><a href=\"https://archive.org/details/jstor-1915885\">WMQ-1898-NN</a></p>"
+   },
+   "unique_id": "e13"
+  },
+  {
+   "start_date": {
+    "year": 1709
+   },
+   "display_date": "1709",
+   "group": "land",
+   "text": {
+    "headline": "912 acres on the Occoquan in a three-year-old son's name",
+    "text": "<p>Example of Carter patenting choice proprietary land in his children's names (Freeman, Washington, p. 489, as cited by Berkeley).</p><p><i>Occoquan River (Prince William/Fairfax), Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK-NNP</a></p>"
+   },
+   "unique_id": "e14"
+  },
+  {
+   "start_date": {
+    "year": 1711
+   },
+   "display_date": "1711/12",
+   "group": "land",
+   "text": {
+    "headline": "Loses the proprietary to Edmund Jenings",
+    "text": "<p>Lady Fairfax leases the proprietary to Jenings (deputy: Thomas Lee) for about £425 a year.</p><p><i>Northern Neck Proprietary (Rappahannock–Potomac), Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK-NNP</a><br><a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a></p>"
+   },
+   "unique_id": "e15"
+  },
+  {
+   "start_date": {
+    "year": 1720
+   },
+   "display_date": "c. 1720–1725",
+   "group": "building",
+   "text": {
+    "headline": "Builds the Corotoman mansion",
+    "text": "<p>Two-story brick house, 40 × 90 ft, marble-paved passage, arcaded river front; built by indentured English tradesmen, hired craftsmen, and enslaved carpenters and sawyers. More than 20 outbuildings including the Brick House Store, where imported goods were sold and bartered.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://www.dhr.virginia.gov/historic-registers/051-0034/\">DHR-COROTOMAN</a><br><a href=\"https://en.wikipedia.org/wiki/Corotoman\">WP-COROTOMAN</a><br><a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a></p>"
+   },
+   "unique_id": "e16"
+  },
+  {
+   "start_date": {
+    "year": 1720
+   },
+   "display_date": "1720–1721",
+   "group": "business",
+   "text": {
+    "headline": "Letterbook of commercial correspondence",
+    "text": "<p>Letters to London merchants on tobacco consignments and goods (Huntington Library letterbook; published by Wright 1940).</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://archive.org/details/lettersofrobertc0000loui\">WRIGHT-1940</a><br><a href=\"https://snaccooperative.org/vocab_administrator/resources/7088248\">HUNT-BROCK-NNP</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK</a></p>"
+   },
+   "unique_id": "e17"
+  },
+  {
+   "start_date": {
+    "year": 1722
+   },
+   "display_date": "27 June 1720 lease; 5 July 1721 power of attorney – 1732",
+   "group": "land",
+   "text": {
+    "headline": "Regains the proprietary; patents vast western tracts",
+    "text": "<p>A 27 June 1720 indenture lets the proprietary to Carter for six years; the 5 July 1721 power of attorney from Lord Fairfax and trustee William Cage gives him near-unlimited authority to grant land and collect Jenings's debts. He uses his surveyors' knowledge to patent the best land in his own and his children's names, and quietly surveys around the Brent Town tract to open land for grants.</p><p><i>Northern Neck Proprietary (Rappahannock–Potomac), Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK-NNP</a><br><a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://encyclopediavirginia.org/primary-documents/letter-from-robert-king-carter-to-william-cage-1724/\">EV-CAGE</a><br><a href=\"https://lva-virginia.libguides.com/land-grants/home\">LVA-NNGRANTS</a><br><a href=\"https://archive.org/details/jstor-4243784\">VMHB-1920-NNBOUND</a><br><a href=\"https://www.familysearch.org/en/search/catalog/414338\">FS-NNGRANTS</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C21g05b.mod.html\">BERK-POA1721</a></p>"
+   },
+   "unique_id": "e18"
+  },
+  {
+   "start_date": {
+    "year": 1722,
+    "month": 6,
+    "day": 21
+   },
+   "display_date": "21 June 1722",
+   "group": "business",
+   "text": {
+    "headline": "Buys the Secretary's office for his son John",
+    "text": "<p>The Secretary appointed every county clerk and collected fees from 60+ services including recording land patents; worth c. £1,800 a year by 1742.</p><p><i>Williamsburg, Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-john-1695-or-1696-1742/\">EV-JC</a><br><a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a></p>"
+   },
+   "unique_id": "e19"
+  },
+  {
+   "start_date": {
+    "year": 1723,
+    "month": 10,
+    "day": 3
+   },
+   "display_date": "3 Oct. 1723",
+   "group": "family",
+   "text": {
+    "headline": "John Carter marries Elizabeth Hill — Shirley enters the family",
+    "text": "<p>The marriage brings Shirley plantation, Charles City County.</p><p><i>Shirley, Charles City Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-john-1695-or-1696-1742/\">EV-JC</a><br><a href=\"https://en.wikipedia.org/wiki/Shirley_Plantation\">WP-SHIRLEY</a></p>"
+   },
+   "unique_id": "e20"
+  },
+  {
+   "start_date": {
+    "year": 1724,
+    "month": 7,
+    "day": 9
+   },
+   "display_date": "9 July 1724",
+   "group": "business",
+   "text": {
+    "headline": "Letter to William Cage on collecting from Jenings",
+    "text": "<p>Reports £200 more recovered for the Fairfax estate from Edmund Jenings, 'nothing less than hanging a severe law suit over his head'.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/primary-documents/letter-from-robert-king-carter-to-william-cage-1724/\">EV-CAGE</a></p>"
+   },
+   "unique_id": "e21"
+  },
+  {
+   "start_date": {
+    "year": 1726
+   },
+   "display_date": "Aug. 1726 – Sept. 1727",
+   "group": "politics",
+   "text": {
+    "headline": "Acting governor (President of the Council)",
+    "text": "<p>After Lt. Gov. Drysdale's death until Gooch arrives.</p><p><i>Williamsburg, Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C26i13a.mod.html\">BERK-PROCL1726</a></p>"
+   },
+   "unique_id": "e22"
+  },
+  {
+   "start_date": {
+    "year": 1726
+   },
+   "display_date": "Aug. 1726 (+ codicils to 1730)",
+   "group": "estate",
+   "text": {
+    "headline": "Writes his will",
+    "text": "<p>More than 18,000 words on 40 sheets; large landed estates for each son, bequests for daughters and grandchildren.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/html/RCwill.mod.html\">BERK-WILL</a><br><a href=\"https://archive.org/details/jstor-4242092\">VMHB-1898-WILL1</a><br><a href=\"https://archive.org/details/jstor-4242108\">VMHB-1898-WILL2</a></p>"
+   },
+   "unique_id": "e23"
+  },
+  {
+   "start_date": {
+    "year": 1727
+   },
+   "display_date": "1720s",
+   "group": "enslavement",
+   "text": {
+    "headline": "Acts as agent for slave traders",
+    "text": "<p>Earns commissions selling enslaved Africans from ships in the Rappahannock; also buys for his own quarters.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a></p>"
+   },
+   "unique_id": "e24"
+  },
+  {
+   "start_date": {
+    "year": 1727
+   },
+   "display_date": "Oct. 1727 – Nov. 1729",
+   "group": "land",
+   "text": {
+    "headline": "Survey parties sent to the Shenandoah",
+    "text": "<p>Carter pays for two trips by James Thomas with chain carriers, a marker, a pilot and an Indian interpreter — extending proprietary surveys west of the Blue Ridge.</p><p><i>Shenandoah Valley, west of the Blue Ridge (approx.) · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C29k25a.mod.html\">BERK-SHEN1729</a></p>"
+   },
+   "unique_id": "e23b"
+  },
+  {
+   "start_date": {
+    "year": 1728,
+    "month": 4,
+    "day": 16
+   },
+   "display_date": "16 Apr. 1728",
+   "group": "enslavement",
+   "text": {
+    "headline": "Count of enslaved people on the Lloyd estate",
+    "text": "<p>As manager of the estate of John Lloyd (widower of his niece), Carter receives his head overseer's count of 144 enslaved men, women, children and old people by quarter.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C28d16c.mod.html\">BERK-LLOYD1728</a></p>"
+   },
+   "unique_id": "e24b"
+  },
+  {
+   "start_date": {
+    "year": 1729
+   },
+   "display_date": "1729",
+   "group": "building",
+   "text": {
+    "headline": "Corotoman mansion burns",
+    "text": "<p>Never rebuilt; Carter lives in the 'Old House' until his death.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://www.dhr.virginia.gov/historic-registers/051-0034/\">DHR-COROTOMAN</a><br><a href=\"https://en.wikipedia.org/wiki/Corotoman\">WP-COROTOMAN</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/html/CD1723.mod.html\">BERK-DIARY</a></p>"
+   },
+   "unique_id": "e25"
+  },
+  {
+   "start_date": {
+    "year": 1730
+   },
+   "display_date": "c. 1730–1735",
+   "group": "building",
+   "text": {
+    "headline": "Builds the new Christ Church",
+    "text": "<p>Begun late in life as a family church; completed after his death.</p><p><i>Christ Church, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://www.dhr.virginia.gov/historic-registers/051-0004/\">DHR-CHRISTCH</a><br><a href=\"https://archive.org/details/robertkingcarter0000brow\">BROWN-2001</a><br><a href=\"https://en.wikipedia.org/wiki/Christ_Church_(Lancaster_County,_Virginia)\">WP-CHRISTCH</a></p>"
+   },
+   "unique_id": "e26"
+  },
+  {
+   "start_date": {
+    "year": 1731,
+    "month": 11,
+    "day": 4
+   },
+   "display_date": "4 Nov. 1731",
+   "group": "business",
+   "text": {
+    "headline": "Frying Pan copper mine partnership divided",
+    "text": "<p>Indenture among Robert Carter, his sons Robert Jr., Charles and John, and Judith Page settles the accounts of their Frying Pan copper-mining company and divides its lands into four parts.</p><p><i>Frying Pan tract (copper mine), Fairfax/Loudoun Co., Va. (approx.) · documented</i></p><p>Sources: <a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C31k04a.mod.html\">BERK-COPPER1731</a></p>"
+   },
+   "unique_id": "e26b"
+  },
+  {
+   "start_date": {
+    "year": 1732,
+    "month": 8,
+    "day": 4
+   },
+   "display_date": "4 Aug. 1732",
+   "group": "family",
+   "text": {
+    "headline": "Death of Robert \"King\" Carter",
+    "text": "<p>Buried at Christ Church. Holds at least 295,000 acres (Berkeley: 'well over 300,000').</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-robert-ca-1664-1732/\">EV-RKC</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/\">BERK</a><br><a href=\"https://en.wikipedia.org/wiki/Robert_Carter_I\">WP-RKC</a><br><a href=\"https://www.lva.virginia.gov/collections/dvb/\">DVB-3</a><br><a href=\"https://archive.org/details/virginiadynastie00dowd\">DOWDEY-1969</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C32obit.html\">BERK-OBIT</a></p>"
+   },
+   "unique_id": "e27"
+  },
+  {
+   "start_date": {
+    "year": 1732
+   },
+   "display_date": "1732",
+   "group": "land",
+   "text": {
+    "headline": "Corotoman passes to John Carter (Secretary)",
+    "text": "<p>John administers his father's enormous estate with his half-brothers, doing most of the work until 1742.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-john-1695-or-1696-1742/\">EV-JC</a><br><a href=\"https://archive.org/details/armisteadfamily100garb\">GARBER-1910</a><br><a href=\"https://archive.org/details/somecolonialmans00glen\">GLENN-1897</a></p>"
+   },
+   "unique_id": "e29"
+  },
+  {
+   "start_date": {
+    "year": 1733
+   },
+   "display_date": "1732–1733",
+   "group": "enslavement",
+   "text": {
+    "headline": "Estate inventory lists 734 enslaved people",
+    "text": "<p>Enumerated across his quarters and plantations, besides those already given to his children.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C33slaves.html\">BERK-SLAVES</a><br><a href=\"https://archive.org/details/jstor-4242135\">VMHB-1898-INV1</a><br><a href=\"https://archive.org/details/jstor-4242185\">VMHB-1899-INV3</a><br><a href=\"https://archive.org/details/jstor-4242161\">VMHB-1899-INV2</a><br><a href=\"https://archive.org/details/jstor-4242224\">VMHB-1899-INV4</a><br><a href=\"https://christchurch1735.org/robert-king-carter-papers/html/C33inven.mod.html\">BERK-INV</a></p>"
+   },
+   "unique_id": "e28"
+  },
+  {
+   "start_date": {
+    "year": 1738
+   },
+   "display_date": "c. 1738",
+   "group": "building",
+   "text": {
+    "headline": "Shirley mansion completed",
+    "text": "<p>John Carter's own estate reaches about 52,000 acres; he continues his father's mercantile and slave-trading business.</p><p><i>Shirley, Charles City Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-john-1695-or-1696-1742/\">EV-JC</a></p>"
+   },
+   "unique_id": "e30"
+  },
+  {
+   "start_date": {
+    "year": 1742,
+    "month": 7,
+    "day": 31
+   },
+   "display_date": "31 July 1742",
+   "group": "estate",
+   "text": {
+    "headline": "John Carter dies; Corotoman to his son Charles",
+    "text": "<p>Charles (b. 1732) inherits Corotoman.</p><p><i>Shirley, Charles City Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-john-1695-or-1696-1742/\">EV-JC</a><br><a href=\"https://encyclopediavirginia.org/entries/carter-charles-1732-1806/\">EV-CC</a></p>"
+   },
+   "unique_id": "e31"
+  },
+  {
+   "start_date": {
+    "year": 1748
+   },
+   "display_date": "1748",
+   "group": "family",
+   "text": {
+    "headline": "Elizabeth Hill Carter marries William Byrd III",
+    "text": "<p>Origin of the Byrd–Farley line that later intersects the Corotoman Carters.</p><p><i>Westover, Charles City Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-john-1695-or-1696-1742/\">EV-JC</a><br><a href=\"https://en.wikipedia.org/wiki/William_Byrd_III\">WP-BYRD3</a></p>"
+   },
+   "unique_id": "e32"
+  },
+  {
+   "start_date": {
+    "year": 1752
+   },
+   "display_date": "c. 1752–1775",
+   "group": "business",
+   "text": {
+    "headline": "Charles Carter manages Corotoman",
+    "text": "<p>Resides two decades; operates a large mill near Corotoman; lends substantial sums to other planters; buys Nanzatico (2,200 acres) from his cousin.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-charles-1732-1806/\">EV-CC</a><br><a href=\"https://en.wikipedia.org/wiki/Charles_Hill_Carter\">WP-CHC</a><br><a href=\"https://en.wikipedia.org/wiki/Nanzatico_(King_George,_Virginia)\">WP-NANZATICO</a></p>"
+   },
+   "unique_id": "e33"
+  },
+  {
+   "start_date": {
+    "year": 1755
+   },
+   "display_date": "mid-1750s",
+   "group": "family",
+   "text": {
+    "headline": "Charles Carter marries his cousin Mary Walker Carter",
+    "text": "<p>Daughter of Charles Carter of Cleve — joining two of King Carter's lines.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-charles-1732-1806/\">EV-CC</a><br><a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a></p>"
+   },
+   "unique_id": "e34"
+  },
+  {
+   "start_date": {
+    "year": 1758
+   },
+   "display_date": "1758–1776",
+   "group": "politics",
+   "text": {
+    "headline": "Charles Carter, burgess for Lancaster",
+    "text": "<p>Serves continuously to the Revolution; Revolutionary Conventions 1774–75.</p><p><i>Williamsburg, Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-charles-1732-1806/\">EV-CC</a></p>"
+   },
+   "unique_id": "e35"
+  },
+  {
+   "start_date": {
+    "year": 1761,
+    "month": 12,
+    "day": 27
+   },
+   "display_date": "27 Dec. 1761",
+   "group": "family",
+   "text": {
+    "headline": "George Carter born",
+    "text": "<p>Son of Charles and Mary Walker Carter.</p><p><i>Corotoman, Lancaster Co., Va. · reported</i></p><p>Sources: <a href=\"https://www.wikitree.com/wiki/Skipwith-167\">WT-LELIA</a><br><a href=\"https://en.wikipedia.org/wiki/Charles_Hill_Carter\">WP-CHC</a></p>"
+   },
+   "unique_id": "e36"
+  },
+  {
+   "start_date": {
+    "year": 1770,
+    "month": 1,
+    "day": 30
+   },
+   "display_date": "30 Jan. 1770",
+   "group": "family",
+   "text": {
+    "headline": "Mary Walker Carter dies",
+    "text": "<p>Buried in the Christ Church yard.</p><p><i>Christ Church, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-charles-1732-1806/\">EV-CC</a><br><a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a></p>"
+   },
+   "unique_id": "e37"
+  },
+  {
+   "start_date": {
+    "year": 1775
+   },
+   "display_date": "c. 1775",
+   "group": "land",
+   "text": {
+    "headline": "Charles Carter moves to Shirley",
+    "text": "<p>After the deaths of his mother and stepfather (1771); Corotoman later goes to his son George.</p><p><i>Shirley, Charles City Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-charles-1732-1806/\">EV-CC</a><br><a href=\"https://archive.org/details/armisteadfamily100garb\">GARBER-1910</a></p>"
+   },
+   "unique_id": "e38"
+  },
+  {
+   "start_date": {
+    "year": 1784
+   },
+   "display_date": "c. 1784",
+   "group": "family",
+   "text": {
+    "headline": "George Carter marries Lelia Skipwith",
+    "text": "<p>Daughter of Sir Peyton Skipwith.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://en.wikipedia.org/wiki/Charles_Hill_Carter\">WP-CHC</a><br><a href=\"https://www.wikitree.com/wiki/Skipwith-167\">WT-LELIA</a></p>"
+   },
+   "unique_id": "e39"
+  },
+  {
+   "start_date": {
+    "year": 1786
+   },
+   "display_date": "1786",
+   "group": "family",
+   "text": {
+    "headline": "Charles Carter (later Dr.) born",
+    "text": "<p>Son of George and Lelia; sister Mary Walker 'Polly' follows in 1788.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://www.geni.com/people/Charles-Carter/6000000001180223620\">GENI-CHARLES1786</a></p>"
+   },
+   "unique_id": "e40"
+  },
+  {
+   "start_date": {
+    "year": 1788
+   },
+   "display_date": "1788",
+   "group": "family",
+   "text": {
+    "headline": "George Carter dies",
+    "text": "<p>Leaves two young children; Corotoman descends to them.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://en.wikipedia.org/wiki/Charles_Hill_Carter\">WP-CHC</a><br><a href=\"https://archive.org/details/armisteadfamily100garb\">GARBER-1910</a></p>"
+   },
+   "unique_id": "e41"
+  },
+  {
+   "start_date": {
+    "year": 1791
+   },
+   "display_date": "Oct. 1791",
+   "group": "family",
+   "text": {
+    "headline": "Lelia marries St. George Tucker",
+    "text": "<p>Tucker becomes stepfather and adviser to the Corotoman heirs.</p><p><i>Williamsburg, Va. · documented</i></p><p>Sources: <a href=\"https://www.wikitree.com/wiki/Skipwith-167\">WT-LELIA</a><br><a href=\"https://scrcguides.libraries.wm.edu/repositories/2/resources/9703\">WM-TUCKERCOLEMAN</a></p>"
+   },
+   "unique_id": "e42"
+  },
+  {
+   "start_date": {
+    "year": 1794
+   },
+   "display_date": "1794",
+   "group": "family",
+   "text": {
+    "headline": "Rebecca Parke Farley marries Richard Corbin of Laneville",
+    "text": "<p>Granddaughter of William Byrd III and Elizabeth Hill Carter.</p><p><i>Laneville, King and Queen Co., Va. · documented</i></p><p>Sources: <a href=\"https://en.wikipedia.org/wiki/Richard_Corbin_(delegate)\">WP-CORBIN</a></p>"
+   },
+   "unique_id": "e43"
+  },
+  {
+   "start_date": {
+    "year": 1806
+   },
+   "display_date": "1806",
+   "group": "enslavement",
+   "text": {
+    "headline": "Edward Carter of Cloverland: estate inventory",
+    "text": "<p>Enslaved people named and appraised (total $11,975 for the first section), Prince William Will Book I.</p><p><i>Cloverland, Prince William Co., Va. (approx.) · documented</i></p><p>Sources: <a href=\"https://chnm.gmu.edu/probateinventory/pdfs/carter06.pdf\">GMU-EDWARD1806</a></p>"
+   },
+   "unique_id": "e44"
+  },
+  {
+   "start_date": {
+    "year": 1806,
+    "month": 6,
+    "day": 28
+   },
+   "display_date": "28 June 1806",
+   "group": "estate",
+   "text": {
+    "headline": "Charles Carter of Shirley dies",
+    "text": "<p>Will enumerates 13,000+ acres in 13 counties and at least 710 enslaved people.</p><p><i>Shirley, Charles City Co., Va. · documented</i></p><p>Sources: <a href=\"https://encyclopediavirginia.org/entries/carter-charles-1732-1806/\">EV-CC</a></p>"
+   },
+   "unique_id": "e45"
+  },
+  {
+   "start_date": {
+    "year": 1807
+   },
+   "display_date": "1807",
+   "group": "family",
+   "text": {
+    "headline": "Polly Carter marries Joseph C. Cabell",
+    "text": "<p></p><p><i>Edgewood, Nelson Co., Va. (Cabell home, approx.) · documented</i></p><p>Sources: <a href=\"https://en.wikipedia.org/wiki/Joseph_Carrington_Cabell\">WP-CABELL</a></p>"
+   },
+   "unique_id": "e46"
+  },
+  {
+   "start_date": {
+    "year": 1812,
+    "month": 8,
+    "day": 18
+   },
+   "display_date": "18 Aug. 1812",
+   "group": "land",
+   "text": {
+    "headline": "St. George Tucker writes to Charles Carter on dividing Corotoman",
+    "text": "<p>Catalog description: the Corotoman property and its division still to be made.</p><p><i>Corotoman, Lancaster Co., Va. · reported</i></p><p>Sources: <a href=\"https://scrcguides.libraries.wm.edu/repositories/2/archival_objects/601277\">WM-TC-1812</a></p>"
+   },
+   "unique_id": "e47"
+  },
+  {
+   "start_date": {
+    "year": 1817
+   },
+   "display_date": "c. 1816–1818",
+   "group": "family",
+   "text": {
+    "headline": "Rebecca Parke Farley Carter born",
+    "text": "<p>WikiTree c. 1816; Geni 1818, Lancaster Co.</p><p><i>Corotoman, Lancaster Co., Va. · conflicting</i></p><p>Sources: <a href=\"https://www.wikitree.com/wiki/Carter-1793\">WT-CHC</a><br><a href=\"https://www.geni.com/people/Charles-Carter/6000000001180223620\">GENI-CHARLES1786</a></p>"
+   },
+   "unique_id": "e48"
+  },
+  {
+   "start_date": {
+    "year": 1825,
+    "month": 11,
+    "day": 30
+   },
+   "display_date": "30 Nov. 1825",
+   "group": "family",
+   "text": {
+    "headline": "Dr. Charles Carter dies at Corotoman; Rebecca orphaned",
+    "text": "<p>Rebecca becomes heir of Corotoman.</p><p><i>Corotoman, Lancaster Co., Va. · reported</i></p><p>Sources: <a href=\"https://www.geni.com/people/Charles-Carter/6000000001180223620\">GENI-CHARLES1786</a><br><a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://www.wikitree.com/wiki/Skipwith-167\">WT-LELIA</a><br><a href=\"https://archive.org/details/armisteadfamily100garb\">GARBER-1910</a></p>"
+   },
+   "unique_id": "e49"
+  },
+  {
+   "start_date": {
+    "year": 1826
+   },
+   "display_date": "1826",
+   "group": "estate",
+   "text": {
+    "headline": "Sale of Carter's estate; Cabells oversee Corotoman",
+    "text": "<p>Accounts kept after the sale of Carter's estate in 1826 (VMHC); Cabell writes Tucker about the Corotoman corn crop (Jan. 1826).</p><p><i>Corotoman, Lancaster Co., Va. · reported</i></p><p>Sources: <a href=\"https://virginiahistory.org/research/research-resources/guides-researchers/cabell-family-currie-lydia-g-hinckley\">VMHC-CABELL</a><br><a href=\"https://scrcguides.libraries.wm.edu/repositories/2/archival_objects/603400\">WM-TC-1826</a></p>"
+   },
+   "unique_id": "e50"
+  },
+  {
+   "start_date": {
+    "year": 1830,
+    "month": 8,
+    "day": 3
+   },
+   "display_date": "3 Aug. 1830",
+   "group": "family",
+   "text": {
+    "headline": "Cabell to Madison: 'Mrs. Tucker & my niece'",
+    "text": "<p>The niece travelling with Lelia Tucker is unnamed; plausibly Rebecca.</p><p><i>Edgewood, Nelson Co., Va. (Cabell home, approx.) · hypothesis</i></p><p>Sources: <a href=\"https://founders.archives.gov/documents/Madison/99-02-02-2118\">FO-CABELL-1830</a></p>"
+   },
+   "unique_id": "e51"
+  },
+  {
+   "start_date": {
+    "year": 1836,
+    "month": 4,
+    "day": 6
+   },
+   "display_date": "6 Apr. 1836",
+   "group": "estate",
+   "text": {
+    "headline": "Guardianship accounts of 'Miss Carter'",
+    "text": "<p>Kept by Joseph C. Cabell (UVA Cabell family papers).</p><p><i>Edgewood, Nelson Co., Va. (Cabell home, approx.) · reported</i></p><p>Sources: <a href=\"https://small.library.virginia.edu/collections/featured/the-cabell-family-papers-2/digital-archive/papers-jc-cabell-family/\">UVA-CABELL</a></p>"
+   },
+   "unique_id": "e52"
+  },
+  {
+   "start_date": {
+    "year": 1836
+   },
+   "display_date": "1836",
+   "group": "land",
+   "text": {
+    "headline": "Christ Church leased to the Episcopal Church",
+    "text": "<p>The Red Book marks Dr. Charles Carter and Polly Cabell as the last of the family to own and live at Corotoman before this lease.</p><p><i>Christ Church, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a></p>"
+   },
+   "unique_id": "e53"
+  },
+  {
+   "start_date": {
+    "year": 1837
+   },
+   "display_date": "1837",
+   "group": "family",
+   "text": {
+    "headline": "Lelia Skipwith Carter Tucker dies",
+    "text": "<p>Buried at Edgewood, Nelson Co.</p><p><i>Edgewood, Nelson Co., Va. (Cabell home, approx.) · reported</i></p><p>Sources: <a href=\"https://www.findagrave.com/memorial/58167898/oratrix-lelia-carter_tucker\">FAG-LELIA</a><br><a href=\"https://www.wikitree.com/wiki/Skipwith-167\">WT-LELIA</a><br><a href=\"https://scrcguides.libraries.wm.edu/repositories/2/archival_objects/603272\">WM-TC-1825</a></p>"
+   },
+   "unique_id": "e54"
+  },
+  {
+   "start_date": {
+    "year": 1839
+   },
+   "display_date": "12 Oct., c. 1838–1839",
+   "group": "estate",
+   "text": {
+    "headline": "Rebecca dies at the Sweet Springs; Corotoman to Polly Cabell",
+    "text": "<p>Dies unmarried; buried in Nelson County; leaves Corotoman to her aunt Polly Cabell.</p><p><i>Sweet Springs (now Monroe Co., W.Va.) · reported</i></p><p>Sources: <a href=\"https://exhibits.hsl.virginia.edu/springs/sweet/index.html\">UVA-SWEETSPRINGS</a><br><a href=\"https://archive.org/details/armisteadfamily100garb\">GARBER-1910</a><br><a href=\"https://www.wikitree.com/wiki/Carter-1793\">WT-CHC</a><br><a href=\"https://cabell.com/graveyards/\">CABELL-GRAVES</a></p>"
+   },
+   "unique_id": "e55"
+  },
+  {
+   "start_date": {
+    "year": 1860
+   },
+   "display_date": "1860",
+   "group": "land",
+   "text": {
+    "headline": "Corotoman leaves the Carter family",
+    "text": "<p>Sold after Polly Cabell's death (1862 per Red Book dates; the Red Book timeline gives 1860 for the transfer). St. George Tucker is named by Garber/Robins as directing the sale — chronologically impossible (d. 1827), so likely a later Tucker.</p><p><i>Corotoman, Lancaster Co., Va. · conflicting</i></p><p>Sources: <a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a><br><a href=\"https://en.wikipedia.org/wiki/Corotoman\">WP-COROTOMAN</a><br><a href=\"https://archive.org/details/armisteadfamily100garb\">GARBER-1910</a></p>"
+   },
+   "unique_id": "e56"
+  },
+  {
+   "start_date": {
+    "year": 1863
+   },
+   "display_date": "1863",
+   "group": "enslavement",
+   "text": {
+    "headline": "Last section of the original Corotoman estate sold",
+    "text": "<p>For the enslaved community, Corotoman was 'both their prison and their home' for c. 130 years, until this sale coincided with the Emancipation Proclamation.</p><p><i>Corotoman, Lancaster Co., Va. · documented</i></p><p>Sources: <a href=\"https://www.christchurch1735.org/images/Red_Book_Web.pdf\">REDBOOK</a></p>"
+   },
+   "unique_id": "e57"
+  }
+ ]
+}

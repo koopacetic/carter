@@ -70,6 +70,7 @@ input[type=search],select{font:13px system-ui,sans-serif;padding:5px 8px;border:
 .ev a{color:var(--accent)}
 a.chip{text-decoration:none}
 .exports{font:12px system-ui,sans-serif;color:var(--muted)}
+button.chip{font:12px system-ui,sans-serif}
 .ev .more{float:right;color:var(--muted)}
 .ev .evsrc{margin-top:8px;font-size:13px}
 #map{height:560px;border-radius:8px;border:1px solid var(--line)}
@@ -102,7 +103,10 @@ td a{color:var(--accent)}
         <a class="chip" href="../exports/carter-lineage.ged" download title="GEDCOM 5.5.1 — imports into Ancestry, FamilySearch, Gramps, RootsMagic, MyHeritage">GEDCOM (.ged)</a>
         <a class="chip" href="../exports/lineage-people.csv" download>People CSV</a>
         <a class="chip" href="../exports/lineage-relationships.csv" download>Relationships CSV</a>
-        <a class="chip" href="../data/lineage.json" download>JSON</a></div>
+        <a class="chip" href="../data/lineage.json" download>JSON</a>
+        <button class="chip" id="tree-png" title="Picture of the tree as currently shown, 2× resolution">Image (PNG)</button>
+        <button class="chip" id="tree-svg" title="Scalable vector image of the tree, for print or editing">Image (SVG)</button>
+        <button class="chip" id="tree-print" title="White background, black-and-grey lines, no colour fills; 4× resolution (about 300 dpi at letter/A4 landscape)">Image for printing (PNG)</button></div>
       <div class="tree-wrap"><svg id="tree"></svg></div>
       <p class="note-box">Outlined in the accent colour, with heavier lines: Rebecca's proven ancestors, by two paths from King Carter. The Byrd–Farley–Corbin columns on the left are a <b>hypothesis</b> for her mother's family, shown dotted and not highlighted until a source confirms them. Scroll sideways, or use “Fit to width”.</p>
     </section>
@@ -110,7 +114,16 @@ td a{color:var(--accent)}
       <div class="controls" id="cat-chips"></div>
       <div class="controls"><input type="search" id="tq" placeholder="Search events…" aria-label="Search events">
         <select id="tp" aria-label="Filter by person"><option value="">All people</option></select>
-        <a class="chip" href="../exports/timeline-events.csv" download>Events CSV</a></div>
+</div>
+      <div class="controls exports">Export timeline:
+        <a class="chip" href="../exports/timeline-events.csv" download title="Spreadsheet: one row per event with place, coordinates, people and sources">CSV</a>
+        <a class="chip" href="../exports/timeline-events.json" download title="Events with full citations embedded">JSON</a>
+        <a class="chip" href="../exports/timeline-events.geojson" download title="For QGIS, geojson.io, Mapbox, Leaflet">GeoJSON</a>
+        <a class="chip" href="../exports/timeline-events.kml" download title="Opens in Google Earth with a time slider">KML</a>
+        <a class="chip" href="../exports/timeline-timelinejs.json" download title="Knight Lab TimelineJS slideshow format">TimelineJS</a>
+        <a class="chip" href="../docs/timeline.md" download title="Markdown table with linked sources">Markdown</a>
+        <button class="chip" id="tl-csv" title="Only the events matching the current filters and search">Filtered view (CSV)</button>
+        <button class="chip" id="strip-png" title="The overview strip as a picture">Strip image (PNG)</button></div>
       <div class="strip"><svg id="strip" height="70"></svg></div>
       <div id="events"></div>
     </section>
@@ -139,7 +152,7 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const CONF=['documented','reported','conflicting','hypothesis'];
 const confVar={documented:'--doc',reported:'--rep',conflicting:'--con',hypothesis:'--hyp'};
-const dash={documented:'',reported:'6 4',conflicting:'2 0',hypothesis:'2 4'};
+const dash={documented:'',reported:'6 4',conflicting:'9 3 2 3',hypothesis:'2 4'};
 
 /* theme */
 const th=document.getElementById('theme');
@@ -230,7 +243,7 @@ function drawTree(){
   svg.querySelectorAll('.node').forEach(g=>{g.onclick=()=>showPerson(g.dataset.id);g.onkeydown=e=>{if(e.key==='Enter')showPerson(g.dataset.id)}});
 }
 document.getElementById('fit').onclick=e=>{fit=!fit;e.currentTarget.setAttribute('aria-pressed',fit);drawTree()};
-document.getElementById('legend-conf').innerHTML=CONF.map(c=>`<span><span class="sw" style="border-color:var(${confVar[c]});border-top-style:${c==='documented'?'solid':c==='hypothesis'?'dotted':'dashed'}"></span>${c}</span>`).join('')+'<span>dashed horizontal = marriage</span>';
+document.getElementById('legend-conf').innerHTML=CONF.map(c=>`<span><svg width="26" height="6" aria-hidden="true"><line x1="0" x2="26" y1="3" y2="3" stroke="var(${confVar[c]})" stroke-width="2" stroke-dasharray="${dash[c]}"/></svg>${c}</span>`).join('')+'<span>dashed horizontal = marriage</span>';
 
 /* timeline */
 const cats=Object.keys(timeline.categories);const on=new Set(cats);let selEv=null;
@@ -288,6 +301,58 @@ function renderSources(){
   document.querySelectorAll('#srows [data-ev]').forEach(l=>l.onclick=e=>{e.preventDefault();document.querySelector('nav button[data-v=time]').click();showEvent(l.dataset.ev,true)});
 }
 ['sq','sk','sa'].forEach(i=>document.getElementById(i).oninput=renderSources);
+
+
+/* ---------- file/image export ---------- */
+function saveBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
+const STYLE_PROPS=['fill','stroke','stroke-width','stroke-dasharray','opacity','font-family','font-size','font-weight','letter-spacing','text-transform'];
+/* clone an on-screen SVG with computed styles inlined, plus a title/caption band, so it renders the same anywhere */
+function standaloneSVG(svg,title,caption,legend,print){
+  const vb=svg.viewBox.baseVal;const w=vb&&vb.width?vb.width:svg.clientWidth,h=vb&&vb.height?vb.height:svg.clientHeight;
+  const top=legend?70:48,bottom=40;
+  const clone=svg.cloneNode(true);
+  const src=svg.querySelectorAll('*'),dst=clone.querySelectorAll('*');
+  src.forEach((el,i)=>{const cs=getComputedStyle(el);const st=STYLE_PROPS.map(p=>{let v=cs.getPropertyValue(p);if(p==='text-transform'&&v==='uppercase'&&dst[i].textContent)dst[i].textContent=dst[i].textContent.toUpperCase();return p==='text-transform'?'':`${p}:${v}`}).filter(Boolean).join(';');dst[i].setAttribute('style',print?printStyle(el,st):st);dst[i].removeAttribute('class')});
+  const ns='http://www.w3.org/2000/svg',out=document.createElementNS(ns,'svg');
+  out.setAttribute('xmlns',ns);out.setAttribute('width',w);out.setAttribute('height',h+top+bottom);out.setAttribute('viewBox',`0 0 ${w} ${h+top+bottom}`);
+  const bg=print?'#ffffff':css('--bg'),ink=print?'#000000':css('--ink'),mut=print?'#444444':css('--muted');
+  let head=`<rect width="${w}" height="${h+top+bottom}" fill="${bg}"/><text x="16" y="28" style="font:600 18px Georgia,serif;fill:${ink}">${esc(title)}</text>`;
+  if(legend)head+=CONF.map((c,i)=>`<line x1="${16+i*130}" x2="${40+i*130}" y1="50" y2="50" style="stroke:${print?'#000':css(confVar[c])};stroke-width:2;stroke-dasharray:${dash[c]||'none'}"/><text x="${46+i*130}" y="54" style="font:12px system-ui,sans-serif;fill:${mut}">${c}</text>`).join('');
+  if(legend&&print)head+=`<text x="${16+4*130}" y="54" style="font:12px system-ui,sans-serif;fill:#444">dots:</text>`+[['documented','#000','#000',''],['reported','#fff','#000',''],['conflicting','#9a9a9a','#000',''],['hypothesis','#fff','#000','1.5 1.5']].map(([n,f,s,d],i)=>`<circle cx="${16+4*130+46+i*100}" cy="50" r="4" style="fill:${f};stroke:${s};stroke-dasharray:${d||'none'}"/><text x="${16+4*130+54+i*100}" y="54" style="font:12px system-ui,sans-serif;fill:#444">${n}</text>`).join('');
+  out.innerHTML=head+`<g transform="translate(0,${top})">${clone.innerHTML}</g><text x="16" y="${h+top+bottom-14}" style="font:11px system-ui,sans-serif;fill:${mut}">${esc(caption)}</text>`;
+  return {svg:new XMLSerializer().serializeToString(out),w,h:h+top+bottom};
+}
+/* print mode: white paper, black/grey ink, no fills; confidence stays legible through dash patterns */
+function printStyle(el,st){
+  const tag=el.tagName.toLowerCase(),onPath=!!el.closest('.node.path'),w=parseFloat(getComputedStyle(el).strokeWidth)||1;
+  st=st.replace(/fill:[^;]*/,'').replace(/stroke:[^;]*/,'').replace(/opacity:[^;]*/,'');
+  if(tag==='rect')return st+`;fill:#ffffff;stroke:${onPath?'#000000':'#9a9a9a'};stroke-width:${onPath?1.6:1}`;
+  if(tag==='text')return st+(el.classList.contains('nm')?';fill:#000000':';fill:#444444');
+  if(tag==='circle'){const c=P[el.closest('.node')?.dataset.id]?.confidence;   /* black = documented, hollow = reported, grey = conflicting, dotted ring = hypothesis */
+    return st+({documented:';fill:#000000;stroke:#000000',reported:';fill:#ffffff;stroke:#000000;stroke-width:1.2',conflicting:';fill:#9a9a9a;stroke:#000000',hypothesis:';fill:#ffffff;stroke:#000000;stroke-dasharray:1.5 1.5'}[c]||';fill:none;stroke:#555')}
+  if(tag==='path'||tag==='line')return st+`;fill:none;stroke:${w>2?'#000000':'#777777'}`;
+  return st;
+}
+function svgToPng(s,name,scale=2){
+  const img=new Image();const url=URL.createObjectURL(new Blob([s.svg],{type:'image/svg+xml'}));
+  img.onload=()=>{const c=document.createElement('canvas');c.width=s.w*scale;c.height=s.h*scale;const x=c.getContext('2d');x.scale(scale,scale);x.drawImage(img,0,0);URL.revokeObjectURL(url);c.toBlob(b=>saveBlob(b,name),'image/png')};
+  img.src=url;
+}
+const CAP='Sources for every person and event: data/sources.json · Carter research collection';
+const treeImage=print=>{const was=fit,sel=selected;if(was)fit=false;if(print)selected=null;if(was||print)drawTree();
+  const s=standaloneSVG(document.getElementById('tree'),'Robert "King" Carter → Rebecca Parke Farley Carter: lineage',CAP+(print?' · heavy outline and lines = proven ancestors of Rebecca':' · outlined = proven ancestors of Rebecca'),true,print);
+  fit=was;selected=sel;if(was||print)drawTree();return s};
+document.getElementById('tree-svg').onclick=()=>saveBlob(new Blob([treeImage().svg],{type:'image/svg+xml'}),'carter-lineage.svg');
+document.getElementById('tree-png').onclick=()=>svgToPng(treeImage(),'carter-lineage.png');
+document.getElementById('tree-print').onclick=()=>svgToPng(treeImage(true),'carter-lineage-print.png',4);
+document.getElementById('strip-png').onclick=()=>{const cats=[...on].join(', ');svgToPng(standaloneSVG(document.getElementById('strip'),'Carter timeline, 1640–1870',`${visible().length} events · categories: ${cats} · ${CAP}`),'carter-timeline-strip.png',3)};
+const csvCell=v=>{v=String(v??'');return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+document.getElementById('tl-csv').onclick=()=>{
+  const head=['id','year','date','category','title','text','place','lat','lon','people','confidence','source_ids','source_citations','source_files','source_urls'];
+  const rows=visible().map(e=>{const pl=timeline.places[e.place];const ss=e.sources.map(i=>S[i]);
+    return [e.id,e.year,e.date,e.category,e.title,e.text,pl.name,pl.lat,pl.lon,e.people.map(p=>P[p].name).join('; '),e.confidence,e.sources.join('; '),ss.map(s=>s.citation).join(' | '),ss.map(s=>s.local||'').join('; '),ss.map(s=>s.url||'').join('; ')].map(csvCell).join(',')});
+  saveBlob(new Blob(['﻿'+[head.join(','),...rows].join('\r\n')],{type:'text/csv'}),'carter-timeline-filtered.csv');
+};
 
 applyTheme();renderEvents();renderSources();showPerson('rebecca');
 /* deep links: #time, #time/e18, #tree/rebecca, #map, #src */

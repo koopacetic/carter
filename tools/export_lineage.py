@@ -269,5 +269,64 @@ write_csv("sources.csv",
             "citation": s["citation"], "url": s.get("url") or "", "local_file": s.get("local") or "",
             "note": s.get("note") or ""} for s in sources["sources"]])
 
+# ---- timeline file formats ----
+def place(e):
+    return timeline["places"][e["place"]]
+
+
+def src_list(ids):
+    return [{"id": i, "citation": S[i]["citation"], "url": S[i].get("url") or "", "local_file": S[i].get("local") or ""} for i in ids]
+
+
+events = sorted(timeline["events"], key=lambda e: e["year"])
+full = [{**e, "place_name": place(e)["name"], "lat": place(e)["lat"], "lon": place(e)["lon"],
+         "people_names": [P[p]["name"] for p in e["people"]], "sources_full": src_list(e["sources"])} for e in events]
+with open(os.path.join(OUT, "timeline-events.json"), "w", encoding="utf-8") as f:
+    json.dump({"title": "Robert 'King' Carter to Rebecca Parke Farley Carter, 1652-1863",
+               "categories": timeline["categories"], "events": full}, f, indent=1, ensure_ascii=False)
+
+# GeoJSON (QGIS, Leaflet, Mapbox, geojson.io)
+with open(os.path.join(OUT, "timeline-events.geojson"), "w", encoding="utf-8") as f:
+    json.dump({"type": "FeatureCollection", "features": [
+        {"type": "Feature", "geometry": {"type": "Point", "coordinates": [x["lon"], x["lat"]]},
+         "properties": {k: x[k] for k in ("id", "year", "date", "category", "title", "text", "place_name", "confidence")}
+         | {"people": "; ".join(x["people_names"]), "sources": "; ".join(e["sources"])}}
+        for x, e in zip(full, events)]}, f, indent=1, ensure_ascii=False)
+
+# KML (Google Earth): one placemark per event, with a TimeStamp so the time slider works
+def kesc(s):
+    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+kml = ['<?xml version="1.0" encoding="UTF-8"?>', '<kml xmlns="http://www.opengis.net/kml/2.2"><Document>',
+       "<name>Carter timeline, 1652-1863</name>"]
+for x in full:
+    cites = "<br/>".join(f'{kesc(s["id"])}: {kesc(s["citation"])}' for s in x["sources_full"])
+    kml.append(f"<Placemark><name>{kesc(x['date'])}: {kesc(x['title'])}</name>"
+               f"<TimeStamp><when>{int(x['year'])}</when></TimeStamp>"
+               f"<description><![CDATA[<p>{x['text']}</p><p><b>Place:</b> {x['place_name']}<br/><b>Confidence:</b> {x['confidence']}</p><p><b>Sources</b><br/>{cites}</p>]]></description>"
+               f"<Point><coordinates>{x['lon']},{x['lat']},0</coordinates></Point></Placemark>")
+kml.append("</Document></kml>")
+with open(os.path.join(OUT, "timeline-events.kml"), "w", encoding="utf-8") as f:
+    f.write("\n".join(kml))
+
+# Knight Lab TimelineJS JSON (https://timeline.knightlab.com) - load via its embed generator or JS API
+tjs = {"title": {"text": {"headline": "From Robert \"King\" Carter to Rebecca Parke Farley Carter",
+                          "text": "Land, business, office and inheritance, 1652-1863. Every slide lists its sources."}},
+       "events": []}
+for x in full:
+    y = int(x["year"])
+    m = re.match(r"(\d{1,2}) ([A-Za-z]{3})[a-z]*\.? (\d{4})$", x["date"])
+    start = {"year": y}
+    if m and m.group(2).lower() in MONTH_NAMES:
+        start = {"year": int(m.group(3)), "month": MONTH_NAMES[m.group(2).lower()] + 1, "day": int(m.group(1))}
+    cites = "<br>".join(f'<a href="{s["url"]}">{s["id"]}</a>' if s["url"] else s["id"] for s in x["sources_full"])
+    tjs["events"].append({"start_date": start, "display_date": x["date"], "group": x["category"],
+                          "text": {"headline": x["title"],
+                                   "text": f"<p>{x['text']}</p><p><i>{x['place_name']} · {x['confidence']}</i></p><p>Sources: {cites}</p>"},
+                          "unique_id": x["id"]})
+with open(os.path.join(OUT, "timeline-timelinejs.json"), "w", encoding="utf-8") as f:
+    json.dump(tjs, f, indent=1, ensure_ascii=False)
+
 print(f"exports: carter-lineage.ged ({len(lineage['people'])} INDI, {len(fams)} FAM, {len(sources['sources'])} SOUR), "
-      "lineage-people.csv, lineage-relationships.csv, timeline-events.csv, sources.csv")
+      "lineage-people.csv, lineage-relationships.csv, timeline-events.{csv,json,geojson,kml}, timeline-timelinejs.json, sources.csv")

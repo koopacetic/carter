@@ -1,0 +1,1347 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e01",
+    "year": 1652,
+    "date": "1652–53",
+    "category": "land",
+    "title": "John Carter settles Corotoman",
+    "text": "The immigrant John Carter, already holding land by patent and purchase in what became Lancaster County (1,300 acres acquired 1642), settles on the point between the Corotoman River and Carter's Creek.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "John Carter (the immigrant)",
+    "sources": "REDBOOK; BERK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e02",
+    "year": 1663,
+    "date": "c. 1663/64",
+    "category": "family",
+    "title": "Robert Carter born at Corotoman",
+    "text": "Son of John Carter and his fourth wife, Sarah Ludlow.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC; REDBOOK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e03",
+    "year": 1669,
+    "date": "Jan. 1669/70",
+    "category": "estate",
+    "title": "Father's will provides for Robert",
+    "text": "John Carter dies; leaves Robert 1,000 acres on a branch of Corotoman, one-third of the personal estate, and a sixth of his books, and orders that he be taught English and Latin.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "John Carter (the immigrant); Robert \"King\" Carter",
+    "sources": "BERK; EV-RKC; BERK-JC1WILL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.128,
+     51.507
+    ]
+   },
+   "properties": {
+    "id": "e04",
+    "year": 1673,
+    "date": "c. 1673–1679",
+    "category": "business",
+    "title": "Six years in London with merchant Arthur Bailey",
+    "text": "Learns the English end of the tobacco trade, which he later used as a merchant-planter and consignor.",
+    "place_name": "London, England",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC; BERK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e05",
+    "year": 1688,
+    "date": "1688",
+    "category": "family",
+    "title": "Marries Judith Armistead",
+    "text": "Of Gloucester County; four daughters and one son, John (the future Secretary).",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter; Judith Armistead Carter",
+    "sources": "EV-RKC; GARBER-1910"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e06",
+    "year": 1690,
+    "date": "1690",
+    "category": "land",
+    "title": "Inherits Corotoman from his half-brother",
+    "text": "John Carter II dies; Robert inherits most of his estate including Corotoman, and later a younger half-brother's portion and management of his niece's estates.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC; REDBOOK; WP-COROTOMAN"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.419,
+     37.652
+    ]
+   },
+   "properties": {
+    "id": "e07",
+    "year": 1691,
+    "date": "Nov. 1690 – 10 June 1691",
+    "category": "politics",
+    "title": "Vestryman and justice of the peace",
+    "text": "Vestryman of Christ Church Parish (Nov. 1690); Lancaster County justice (10 June 1691); burgess for Lancaster 1691, 1692, 1695–99.",
+    "place_name": "Christ Church, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.707,
+     37.271
+    ]
+   },
+   "properties": {
+    "id": "e08",
+    "year": 1695,
+    "date": "1695",
+    "category": "politics",
+    "title": "Attacks the Northern Neck proprietors' agents",
+    "text": "In the House of Burgesses, Carter leads a 'savage attack' on proprietary agents George Brent and William Fitzhugh over quit rents and escheats.",
+    "place_name": "Williamsburg, Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "BERK-NNP"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.707,
+     37.271
+    ]
+   },
+   "properties": {
+    "id": "e09",
+    "year": 1696,
+    "date": "25 Sept. 1696",
+    "category": "politics",
+    "title": "Elected Speaker of the House of Burgesses",
+    "text": "Presides 1696 and Oct. 1697.",
+    "place_name": "Williamsburg, Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.707,
+     37.271
+    ]
+   },
+   "properties": {
+    "id": "e10",
+    "year": 1699,
+    "date": "1699–1705",
+    "category": "business",
+    "title": "Treasurer of the colony",
+    "text": "Appointed treasurer by the House; holds the office until 1705.",
+    "place_name": "Williamsburg, Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.707,
+     37.271
+    ]
+   },
+   "properties": {
+    "id": "e11",
+    "year": 1700,
+    "date": "10 July 1700",
+    "category": "politics",
+    "title": "Takes his seat on the Governor's Council",
+    "text": "Approved by the Privy Council 14 Dec. 1699; serves until his death.",
+    "place_name": "Williamsburg, Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.56,
+     37.617
+    ]
+   },
+   "properties": {
+    "id": "e12",
+    "year": 1701,
+    "date": "1701–1710",
+    "category": "estate",
+    "title": "Trustee of the Ralph Wormeley estate",
+    "text": "His earliest surviving letters (53 items) concern managing the Rappahannock estates of his brother-in-law Ralph Wormeley of Rosegill.",
+    "place_name": "Rosegill, Middlesex Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "BERK; WMQ-1909-WORMELEY"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e05b",
+    "year": 1701.3,
+    "date": "9 Apr. 1701",
+    "category": "family",
+    "title": "Marriage contract with Elizabeth Landon Willis",
+    "text": "A wealthy widow; mother of Charles of Cleve, Landon and Robert Jr. The contract survives.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter; Elizabeth Landon Willis Carter",
+    "sources": "BERK-MARRIAGE1701; EV-RKC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.3,
+     38.3
+    ]
+   },
+   "properties": {
+    "id": "e13",
+    "year": 1702,
+    "date": "c. 1702",
+    "category": "land",
+    "title": "Becomes agent of the Northern Neck Proprietary",
+    "text": "Recommended by London merchant Micajah Perry to Lord Fairfax. Soon has two friends patent about 13,500 acres that are transferred to him.",
+    "place_name": "Northern Neck Proprietary (Rappahannock–Potomac), Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "BERK-NNP; EV-RKC; WP-NNP; WMQ-1898-NN"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.26,
+     38.683
+    ]
+   },
+   "properties": {
+    "id": "e14",
+    "year": 1709,
+    "date": "1709",
+    "category": "land",
+    "title": "912 acres on the Occoquan in a three-year-old son's name",
+    "text": "Example of Carter patenting choice proprietary land in his children's names (Freeman, Washington, p. 489, as cited by Berkeley).",
+    "place_name": "Occoquan River (Prince William/Fairfax), Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "BERK-NNP"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.3,
+     38.3
+    ]
+   },
+   "properties": {
+    "id": "e15",
+    "year": 1711,
+    "date": "1711/12",
+    "category": "land",
+    "title": "Loses the proprietary to Edmund Jenings",
+    "text": "Lady Fairfax leases the proprietary to Jenings (deputy: Thomas Lee) for about £425 a year.",
+    "place_name": "Northern Neck Proprietary (Rappahannock–Potomac), Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "BERK-NNP; EV-RKC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e16",
+    "year": 1720,
+    "date": "c. 1720–1725",
+    "category": "building",
+    "title": "Builds the Corotoman mansion",
+    "text": "Two-story brick house, 40 × 90 ft, marble-paved passage, arcaded river front; built by indentured English tradesmen, hired craftsmen, and enslaved carpenters and sawyers. More than 20 outbuildings including the Brick House Store, where imported goods were sold and bartered.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "REDBOOK; DHR-COROTOMAN; WP-COROTOMAN; EV-RKC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e17",
+    "year": 1720.5,
+    "date": "1720–1721",
+    "category": "business",
+    "title": "Letterbook of commercial correspondence",
+    "text": "Letters to London merchants on tobacco consignments and goods (Huntington Library letterbook; published by Wright 1940).",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "WRIGHT-1940; HUNT-BROCK-NNP; BERK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.3,
+     38.3
+    ]
+   },
+   "properties": {
+    "id": "e18",
+    "year": 1722,
+    "date": "27 June 1720 lease; 5 July 1721 power of attorney – 1732",
+    "category": "land",
+    "title": "Regains the proprietary; patents vast western tracts",
+    "text": "A 27 June 1720 indenture lets the proprietary to Carter for six years; the 5 July 1721 power of attorney from Lord Fairfax and trustee William Cage gives him near-unlimited authority to grant land and collect Jenings's debts. He uses his surveyors' knowledge to patent the best land in his own and his children's names, and quietly surveys around the Brent Town tract to open land for grants.",
+    "place_name": "Northern Neck Proprietary (Rappahannock–Potomac), Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "BERK-NNP; EV-RKC; EV-CAGE; LVA-NNGRANTS; VMHB-1920-NNBOUND; FS-NNGRANTS; BERK-POA1721"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.707,
+     37.271
+    ]
+   },
+   "properties": {
+    "id": "e19",
+    "year": 1722.5,
+    "date": "21 June 1722",
+    "category": "business",
+    "title": "Buys the Secretary's office for his son John",
+    "text": "The Secretary appointed every county clerk and collected fees from 60+ services including recording land patents; worth c. £1,800 a year by 1742.",
+    "place_name": "Williamsburg, Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter; John Carter (\"Secretary\")",
+    "sources": "EV-JC; EV-RKC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.258,
+     37.345
+    ]
+   },
+   "properties": {
+    "id": "e20",
+    "year": 1723,
+    "date": "3 Oct. 1723",
+    "category": "family",
+    "title": "John Carter marries Elizabeth Hill — Shirley enters the family",
+    "text": "The marriage brings Shirley plantation, Charles City County.",
+    "place_name": "Shirley, Charles City Co., Va.",
+    "confidence": "documented",
+    "people": "John Carter (\"Secretary\"); Elizabeth Hill Carter (later Cocke)",
+    "sources": "EV-JC; WP-SHIRLEY"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e21",
+    "year": 1724,
+    "date": "9 July 1724",
+    "category": "business",
+    "title": "Letter to William Cage on collecting from Jenings",
+    "text": "Reports £200 more recovered for the Fairfax estate from Edmund Jenings, 'nothing less than hanging a severe law suit over his head'.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-CAGE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.707,
+     37.271
+    ]
+   },
+   "properties": {
+    "id": "e22",
+    "year": 1726,
+    "date": "Aug. 1726 – Sept. 1727",
+    "category": "politics",
+    "title": "Acting governor (President of the Council)",
+    "text": "After Lt. Gov. Drysdale's death until Gooch arrives.",
+    "place_name": "Williamsburg, Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC; BERK-PROCL1726"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e23",
+    "year": 1726.6,
+    "date": "Aug. 1726 (+ codicils to 1730)",
+    "category": "estate",
+    "title": "Writes his will",
+    "text": "More than 18,000 words on 40 sheets; large landed estates for each son, bequests for daughters and grandchildren.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC; BERK-WILL; VMHB-1898-WILL1; VMHB-1898-WILL2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e24",
+    "year": 1727,
+    "date": "1720s",
+    "category": "enslavement",
+    "title": "Acts as agent for slave traders",
+    "text": "Earns commissions selling enslaved Africans from ships in the Rappahannock; also buys for his own quarters.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC; REDBOOK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.19,
+     38.92
+    ]
+   },
+   "properties": {
+    "id": "e23b",
+    "year": 1727.8,
+    "date": "Oct. 1727 – Nov. 1729",
+    "category": "land",
+    "title": "Survey parties sent to the Shenandoah",
+    "text": "Carter pays for two trips by James Thomas with chain carriers, a marker, a pilot and an Indian interpreter — extending proprietary surveys west of the Blue Ridge.",
+    "place_name": "Shenandoah Valley, west of the Blue Ridge (approx.)",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "BERK-SHEN1729"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e24b",
+    "year": 1728.3,
+    "date": "16 Apr. 1728",
+    "category": "enslavement",
+    "title": "Count of enslaved people on the Lloyd estate",
+    "text": "As manager of the estate of John Lloyd (widower of his niece), Carter receives his head overseer's count of 144 enslaved men, women, children and old people by quarter.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "BERK-LLOYD1728"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e25",
+    "year": 1729,
+    "date": "1729",
+    "category": "building",
+    "title": "Corotoman mansion burns",
+    "text": "Never rebuilt; Carter lives in the 'Old House' until his death.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "REDBOOK; DHR-COROTOMAN; WP-COROTOMAN; BERK-DIARY"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.419,
+     37.652
+    ]
+   },
+   "properties": {
+    "id": "e26",
+    "year": 1730,
+    "date": "c. 1730–1735",
+    "category": "building",
+    "title": "Builds the new Christ Church",
+    "text": "Begun late in life as a family church; completed after his death.",
+    "place_name": "Christ Church, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC; REDBOOK; DHR-CHRISTCH; BROWN-2001; WP-CHRISTCH"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.39,
+     38.955
+    ]
+   },
+   "properties": {
+    "id": "e26b",
+    "year": 1731.8,
+    "date": "4 Nov. 1731",
+    "category": "business",
+    "title": "Frying Pan copper mine partnership divided",
+    "text": "Indenture among Robert Carter, his sons Robert Jr., Charles and John, and Judith Page settles the accounts of their Frying Pan copper-mining company and divides its lands into four parts.",
+    "place_name": "Frying Pan tract (copper mine), Fairfax/Loudoun Co., Va. (approx.)",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter; John Carter (\"Secretary\"); Charles Carter of Cleve",
+    "sources": "BERK-COPPER1731"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e27",
+    "year": 1732,
+    "date": "4 Aug. 1732",
+    "category": "family",
+    "title": "Death of Robert \"King\" Carter",
+    "text": "Buried at Christ Church. Holds at least 295,000 acres (Berkeley: 'well over 300,000').",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "EV-RKC; BERK; WP-RKC; DVB-3; DOWDEY-1969; BERK-OBIT"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e29",
+    "year": 1732.8,
+    "date": "1732",
+    "category": "land",
+    "title": "Corotoman passes to John Carter (Secretary)",
+    "text": "John administers his father's enormous estate with his half-brothers, doing most of the work until 1742.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "John Carter (\"Secretary\")",
+    "sources": "EV-JC; GARBER-1910; GLENN-1897"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e28",
+    "year": 1733,
+    "date": "1732–1733",
+    "category": "enslavement",
+    "title": "Estate inventory lists 734 enslaved people",
+    "text": "Enumerated across his quarters and plantations, besides those already given to his children.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Robert \"King\" Carter",
+    "sources": "REDBOOK; BERK-SLAVES; VMHB-1898-INV1; VMHB-1899-INV3; VMHB-1899-INV2; VMHB-1899-INV4; BERK-INV"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.258,
+     37.345
+    ]
+   },
+   "properties": {
+    "id": "e30",
+    "year": 1738,
+    "date": "c. 1738",
+    "category": "building",
+    "title": "Shirley mansion completed",
+    "text": "John Carter's own estate reaches about 52,000 acres; he continues his father's mercantile and slave-trading business.",
+    "place_name": "Shirley, Charles City Co., Va.",
+    "confidence": "documented",
+    "people": "John Carter (\"Secretary\")",
+    "sources": "EV-JC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.258,
+     37.345
+    ]
+   },
+   "properties": {
+    "id": "e31",
+    "year": 1742,
+    "date": "31 July 1742",
+    "category": "estate",
+    "title": "John Carter dies; Corotoman to his son Charles",
+    "text": "Charles (b. 1732) inherits Corotoman.",
+    "place_name": "Shirley, Charles City Co., Va.",
+    "confidence": "documented",
+    "people": "John Carter (\"Secretary\"); Charles (Hill) Carter of Corotoman and Shirley",
+    "sources": "EV-JC; EV-CC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.149,
+     37.312
+    ]
+   },
+   "properties": {
+    "id": "e32",
+    "year": 1748,
+    "date": "1748",
+    "category": "family",
+    "title": "Elizabeth Hill Carter marries William Byrd III",
+    "text": "Origin of the Byrd–Farley line that later intersects the Corotoman Carters.",
+    "place_name": "Westover, Charles City Co., Va.",
+    "confidence": "documented",
+    "people": "Elizabeth Hill Carter Byrd; William Byrd III",
+    "sources": "EV-JC; WP-BYRD3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e33",
+    "year": 1752,
+    "date": "c. 1752–1775",
+    "category": "business",
+    "title": "Charles Carter manages Corotoman",
+    "text": "Resides two decades; operates a large mill near Corotoman; lends substantial sums to other planters; buys Nanzatico (2,200 acres) from his cousin.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Charles (Hill) Carter of Corotoman and Shirley",
+    "sources": "EV-CC; WP-CHC; WP-NANZATICO"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e34",
+    "year": 1755,
+    "date": "mid-1750s",
+    "category": "family",
+    "title": "Charles Carter marries his cousin Mary Walker Carter",
+    "text": "Daughter of Charles Carter of Cleve — joining two of King Carter's lines.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Charles (Hill) Carter of Corotoman and Shirley; Mary Walker Carter",
+    "sources": "EV-CC; REDBOOK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.707,
+     37.271
+    ]
+   },
+   "properties": {
+    "id": "e35",
+    "year": 1758,
+    "date": "1758–1776",
+    "category": "politics",
+    "title": "Charles Carter, burgess for Lancaster",
+    "text": "Serves continuously to the Revolution; Revolutionary Conventions 1774–75.",
+    "place_name": "Williamsburg, Va.",
+    "confidence": "documented",
+    "people": "Charles (Hill) Carter of Corotoman and Shirley",
+    "sources": "EV-CC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e36",
+    "year": 1761,
+    "date": "27 Dec. 1761",
+    "category": "family",
+    "title": "George Carter born",
+    "text": "Son of Charles and Mary Walker Carter.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "reported",
+    "people": "George Carter of Corotoman",
+    "sources": "WT-LELIA; WP-CHC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.419,
+     37.652
+    ]
+   },
+   "properties": {
+    "id": "e37",
+    "year": 1770,
+    "date": "30 Jan. 1770",
+    "category": "family",
+    "title": "Mary Walker Carter dies",
+    "text": "Buried in the Christ Church yard.",
+    "place_name": "Christ Church, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Mary Walker Carter",
+    "sources": "EV-CC; REDBOOK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.258,
+     37.345
+    ]
+   },
+   "properties": {
+    "id": "e38",
+    "year": 1775,
+    "date": "c. 1775",
+    "category": "land",
+    "title": "Charles Carter moves to Shirley",
+    "text": "After the deaths of his mother and stepfather (1771); Corotoman later goes to his son George.",
+    "place_name": "Shirley, Charles City Co., Va.",
+    "confidence": "documented",
+    "people": "Charles (Hill) Carter of Corotoman and Shirley",
+    "sources": "EV-CC; GARBER-1910"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e39",
+    "year": 1784,
+    "date": "c. 1784",
+    "category": "family",
+    "title": "George Carter marries Lelia Skipwith",
+    "text": "Daughter of Sir Peyton Skipwith.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "George Carter of Corotoman; Lelia Skipwith Carter Tucker",
+    "sources": "WP-CHC; WT-LELIA"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e40",
+    "year": 1786,
+    "date": "1786",
+    "category": "family",
+    "title": "Charles Carter (later Dr.) born",
+    "text": "Son of George and Lelia; sister Mary Walker 'Polly' follows in 1788.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Dr. Charles Carter of Corotoman",
+    "sources": "REDBOOK; GENI-CHARLES1786"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e41",
+    "year": 1788,
+    "date": "1788",
+    "category": "family",
+    "title": "George Carter dies",
+    "text": "Leaves two young children; Corotoman descends to them.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "George Carter of Corotoman",
+    "sources": "WP-CHC; GARBER-1910"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.707,
+     37.271
+    ]
+   },
+   "properties": {
+    "id": "e42",
+    "year": 1791,
+    "date": "Oct. 1791",
+    "category": "family",
+    "title": "Lelia marries St. George Tucker",
+    "text": "Tucker becomes stepfather and adviser to the Corotoman heirs.",
+    "place_name": "Williamsburg, Va.",
+    "confidence": "documented",
+    "people": "Lelia Skipwith Carter Tucker",
+    "sources": "WT-LELIA; WM-TUCKERCOLEMAN"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.9,
+     37.7
+    ]
+   },
+   "properties": {
+    "id": "e43",
+    "year": 1794,
+    "date": "1794",
+    "category": "family",
+    "title": "Rebecca Parke Farley marries Richard Corbin of Laneville",
+    "text": "Granddaughter of William Byrd III and Elizabeth Hill Carter.",
+    "place_name": "Laneville, King and Queen Co., Va.",
+    "confidence": "documented",
+    "people": "Rebecca Parke Farley Corbin; Richard Corbin of Laneville",
+    "sources": "WP-CORBIN"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.55,
+     38.75
+    ]
+   },
+   "properties": {
+    "id": "e44",
+    "year": 1806,
+    "date": "1806",
+    "category": "enslavement",
+    "title": "Edward Carter of Cloverland: estate inventory",
+    "text": "Enslaved people named and appraised (total $11,975 for the first section), Prince William Will Book I.",
+    "place_name": "Cloverland, Prince William Co., Va. (approx.)",
+    "confidence": "documented",
+    "people": "Edward Carter of Cloverland",
+    "sources": "GMU-EDWARD1806"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.258,
+     37.345
+    ]
+   },
+   "properties": {
+    "id": "e45",
+    "year": 1806.5,
+    "date": "28 June 1806",
+    "category": "estate",
+    "title": "Charles Carter of Shirley dies",
+    "text": "Will enumerates 13,000+ acres in 13 counties and at least 710 enslaved people.",
+    "place_name": "Shirley, Charles City Co., Va.",
+    "confidence": "documented",
+    "people": "Charles (Hill) Carter of Corotoman and Shirley",
+    "sources": "EV-CC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.79,
+     37.68
+    ]
+   },
+   "properties": {
+    "id": "e46",
+    "year": 1807,
+    "date": "1807",
+    "category": "family",
+    "title": "Polly Carter marries Joseph C. Cabell",
+    "text": "",
+    "place_name": "Edgewood, Nelson Co., Va. (Cabell home, approx.)",
+    "confidence": "documented",
+    "people": "Mary Walker \"Polly\" Carter Cabell; Joseph Carrington Cabell",
+    "sources": "WP-CABELL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e47",
+    "year": 1812,
+    "date": "18 Aug. 1812",
+    "category": "land",
+    "title": "St. George Tucker writes to Charles Carter on dividing Corotoman",
+    "text": "Catalog description: the Corotoman property and its division still to be made.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "reported",
+    "people": "Dr. Charles Carter of Corotoman; Lelia Skipwith Carter Tucker",
+    "sources": "WM-TC-1812"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e48",
+    "year": 1817,
+    "date": "c. 1816–1818",
+    "category": "family",
+    "title": "Rebecca Parke Farley Carter born",
+    "text": "WikiTree c. 1816; Geni 1818, Lancaster Co.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "conflicting",
+    "people": "Rebecca Parke Farley Carter (\"Parke\"); Dr. Charles Carter of Corotoman; Elizabeth Farley [Corbin?] Carter",
+    "sources": "WT-CHC; GENI-CHARLES1786"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e49",
+    "year": 1825,
+    "date": "30 Nov. 1825",
+    "category": "family",
+    "title": "Dr. Charles Carter dies at Corotoman; Rebecca orphaned",
+    "text": "Rebecca becomes heir of Corotoman.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "reported",
+    "people": "Dr. Charles Carter of Corotoman; Rebecca Parke Farley Carter (\"Parke\")",
+    "sources": "GENI-CHARLES1786; REDBOOK; WT-LELIA; GARBER-1910"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e50",
+    "year": 1826,
+    "date": "1826",
+    "category": "estate",
+    "title": "Sale of Carter's estate; Cabells oversee Corotoman",
+    "text": "Accounts kept after the sale of Carter's estate in 1826 (VMHC); Cabell writes Tucker about the Corotoman corn crop (Jan. 1826).",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "reported",
+    "people": "Joseph Carrington Cabell; Mary Walker \"Polly\" Carter Cabell",
+    "sources": "VMHC-CABELL; WM-TC-1826"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.79,
+     37.68
+    ]
+   },
+   "properties": {
+    "id": "e51",
+    "year": 1830,
+    "date": "3 Aug. 1830",
+    "category": "family",
+    "title": "Cabell to Madison: 'Mrs. Tucker & my niece'",
+    "text": "The niece travelling with Lelia Tucker is unnamed; plausibly Rebecca.",
+    "place_name": "Edgewood, Nelson Co., Va. (Cabell home, approx.)",
+    "confidence": "hypothesis",
+    "people": "Joseph Carrington Cabell; Lelia Skipwith Carter Tucker; Rebecca Parke Farley Carter (\"Parke\")",
+    "sources": "FO-CABELL-1830"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.79,
+     37.68
+    ]
+   },
+   "properties": {
+    "id": "e52",
+    "year": 1836,
+    "date": "6 Apr. 1836",
+    "category": "estate",
+    "title": "Guardianship accounts of 'Miss Carter'",
+    "text": "Kept by Joseph C. Cabell (UVA Cabell family papers).",
+    "place_name": "Edgewood, Nelson Co., Va. (Cabell home, approx.)",
+    "confidence": "reported",
+    "people": "Joseph Carrington Cabell; Rebecca Parke Farley Carter (\"Parke\")",
+    "sources": "UVA-CABELL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.419,
+     37.652
+    ]
+   },
+   "properties": {
+    "id": "e53",
+    "year": 1836.5,
+    "date": "1836",
+    "category": "land",
+    "title": "Christ Church leased to the Episcopal Church",
+    "text": "The Red Book marks Dr. Charles Carter and Polly Cabell as the last of the family to own and live at Corotoman before this lease.",
+    "place_name": "Christ Church, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "Mary Walker \"Polly\" Carter Cabell; Dr. Charles Carter of Corotoman",
+    "sources": "REDBOOK"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.79,
+     37.68
+    ]
+   },
+   "properties": {
+    "id": "e54",
+    "year": 1837,
+    "date": "1837",
+    "category": "family",
+    "title": "Lelia Skipwith Carter Tucker dies",
+    "text": "Buried at Edgewood, Nelson Co.",
+    "place_name": "Edgewood, Nelson Co., Va. (Cabell home, approx.)",
+    "confidence": "reported",
+    "people": "Lelia Skipwith Carter Tucker",
+    "sources": "FAG-LELIA; WT-LELIA; WM-TC-1825"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.239,
+     37.627
+    ]
+   },
+   "properties": {
+    "id": "e55",
+    "year": 1839,
+    "date": "12 Oct., c. 1838–1839",
+    "category": "estate",
+    "title": "Rebecca dies at the Sweet Springs; Corotoman to Polly Cabell",
+    "text": "Dies unmarried; buried in Nelson County; leaves Corotoman to her aunt Polly Cabell.",
+    "place_name": "Sweet Springs (now Monroe Co., W.Va.)",
+    "confidence": "reported",
+    "people": "Rebecca Parke Farley Carter (\"Parke\"); Mary Walker \"Polly\" Carter Cabell",
+    "sources": "UVA-SWEETSPRINGS; GARBER-1910; WT-CHC; CABELL-GRAVES"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e56",
+    "year": 1860,
+    "date": "1860",
+    "category": "land",
+    "title": "Corotoman leaves the Carter family",
+    "text": "Sold after Polly Cabell's death (1862 per Red Book dates; the Red Book timeline gives 1860 for the transfer). St. George Tucker is named by Garber/Robins as directing the sale — chronologically impossible (d. 1827), so likely a later Tucker.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "conflicting",
+    "people": "Mary Walker \"Polly\" Carter Cabell",
+    "sources": "REDBOOK; WP-COROTOMAN; GARBER-1910"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.433,
+     37.632
+    ]
+   },
+   "properties": {
+    "id": "e57",
+    "year": 1863,
+    "date": "1863",
+    "category": "enslavement",
+    "title": "Last section of the original Corotoman estate sold",
+    "text": "For the enslaved community, Corotoman was 'both their prison and their home' for c. 130 years, until this sale coincided with the Emancipation Proclamation.",
+    "place_name": "Corotoman, Lancaster Co., Va.",
+    "confidence": "documented",
+    "people": "",
+    "sources": "REDBOOK"
+   }
+  }
+ ]
+}
